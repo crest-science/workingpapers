@@ -1,0 +1,213 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Corinne Autant-Bernard
+Author-Name: James Lesage
+Author-Name: Nadine Massard
+Title: Special Issue AES: Spatial Econometrics, Innovative Networks and Growth
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:1-7
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 1-7
+File-URL: http://www.jstor.org/stable/27650039
+File-Format: text/html
+Abstract: During the past decade, a rapidly expanding literature has appeared focusing on the relation between innovation and growth. Studies in the literature on economic geography and innovation have focused on the spatial dimension of the relation between innovation and growth (see BALWIN et al. [2001] or BALDWIN and MARTIN [2004] for a review). This literature provides some motivation for regional inequalities as a striking and persistent feature of both developed and less developed economies.
+A number of different theoretical frameworks have been developed to analyse the geographical dimension of innovation and its implications for regional growth. Beyond essentially theoretical literature regarding: clusters and other regional or localized systems of innovation and the cumulative causality of regional agglomeration economics as it relates to the theory of endogenous growth, there are a growing number of related empirical studies that have followed several paths of exploration.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Badi H. Baltagi
+Author-Name: Peter Egger
+Author-Name: Michael Pfaffermayr
+Title: A Monte Carlo Study for Pure and Pretest Estimators of a Panel Data Model with Spatially Autocorrelated Disturbances
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:11-38
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 11-38
+File-URL: http://www.jstor.org/stable/27650040
+File-Format: text/html
+Abstract: This paper examines the consequences of model misspecification using a panel data model with spatially autocorrelated disturbances. The performance of several maximum likelihood estimators assuming different specifications for this model are compared using Monte Carlo experiments. These include (i) MLE of a random effects model that ignore the spatial correlation; (ii) MLE described in Anselin [1988] which assumes that the individual effects are not spatially autocorrelated; (iii) MLE described in Kapoor, et al. [2006] which assumes that both the individual effects and the remainder error are governed by the same spatial autocorelation; (iv) MLE described in Baltagi, et al. [2006] which allows the spatial correlation parameter for the individual effects to be different from that of the remainder error term. The latter model encompasses the other models and allows the researcher to test these specifications as restrictions on the general model using LM and LR tests. In fact, based on these tests, we suggest a pretest estimator which is shown to perform well in Monte Carlo experiments, ranking a close second to the true MLE in mean squared error performance.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bernard Fingleton
+Author-Name: Julie Le Gallo
+Title: Finite Sample Properties of Estimators of Spatial Models with Autoregressive, or Moving Average, Disturbances and System Feedback
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:39-62
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 39-62
+File-URL: http://www.jstor.org/stable/27650041
+File-Format: text/html
+Abstract: This paper extends Kelejian and Prucha's [1998] feasible generalized spatial two-stage least squares (FGS2SLS) estimator to account for endogenous variables due to system feedback, given an autoregressive or a moving average error process. An empirical example illustrating the different estimators is proposed. The finite sample properties of the estimators are investigated by means of Monte-Carlo simulations depending of the sample size, the weights matrix, the presence of cross-equation correlation and the nature of the instruments.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Corinne Autant-Bernard
+Author-Name: James Lesage
+Author-Name: Olivier Parent
+Title: Firm Innovation Strategies: a Spatial Cohort Multinomial Probit Approach
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:63-80
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 63-80
+File-URL: http://www.jstor.org/stable/27650042
+File-Format: text/html
+Abstract: This paper presents a multinomial extension of the binary probit model that allows for inter firm utility based on a spatially defined cohort of firms. Extending the class of Bayesian spatial logit/probit models, we investigate how firms  decisions  regarding innovation strategies are related to a spatially defined cohort of nearby firms' strategy choices. The results suggest that  firms  choice of innovation strategies are similar to those made by firms located nearby in space.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Attila Varga
+Title: From the Geography of Innovation to Development Policy Analysis: The GMR-approach
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:83-101
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 83-101
+File-URL: http://www.jstor.org/stable/27650043
+File-Format: text/html
+Abstract: Most policy evaluation models do not incorporate geography which is in contradiction with the increased interest in agglomeration effects (such as localized knowledge spillovers) in economics. This paper explains the manner how the geography of innovation literature contributes to develop models to be used for assessing regional, macro and interregional impacts of development policy interventions. The case of the paper is the GMR-Hungary model. Policy simulation results demonstrate the power of such a modeling approach.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Valerien O. Pede
+Author-Name: Raymond J. G. M. Florax
+Author-Name: Henri L. F. De Groot
+Title: Technological Leadership, Human Capital and Economic Growth: a Spatial Econometric Analysis for US Counties, 1969-2003
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:103-124
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 103-124
+File-URL: http://www.jstor.org/stable/27650044
+File-Format: text/html
+Abstract: This paper uses exploratory and spatial econometric data analysis techniques to investigate the role of space, technological leadership, and human capital for the growth of U.S. counties. We investigate a simple neoclassical-inspired growth model and compare it to a spatial version of an endogenous growth model allowing for "domestic" investment in human capital and catch-up to the technology leader, and find that human capital strongly contributes to growth in a neoclassical setting, but much less so in an endogenous setting. In the latter, the catch-up term and physical capital dominate in comparison to "domestic" human capital effects.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Martin Andersson
+Author-Name: Urban Grasjo
+Author-Name: Charlie Karlsson
+Title: Human Capital and Productivity in a Spatial Economic System - Relating the Extent of Spatial Dependence to Localities' Position
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:125-143
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 125-143
+File-URL: http://www.jstor.org/stable/27650045
+File-Format: text/html
+Abstract: Focusing on the role of human capital for productivity, a locality's position in a hierarchical spatial economic system is likely to alter the importance of the human capital in surrounding localities for its productivity level. By estimating a spatial cross-regressive model on Swedish municipal data, we show that the relative importance of external  human capital for localities with low position in a hierarchy is significantly larger than for localities with high position.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jacques Mairesse
+Author-Name: Benoît Mulkay
+Title: An Exploration of Local R&D Spillovers in France
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:145-166
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 145-166
+File-URL: http://www.jstor.org/stable/27650046
+File-Format: text/html
+Abstract: This paper is an attempt to assess the existence and magnitude of local research spillovers in France. We rely on the model of an extended production function (Cobb-Douglas and Trans log) with both local and neighborhood R&D capital stocks. We estimate this model on 312 employment areas as of 1999, first for the whole economy, then separately for five large manufacturing industries. The estimated elasticities of productivity with respect to R&D capital are significant and plausible, both with in own-area and across neighboring areas as well as within own-industry, but they are weaker across different industries.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Myriam Abdelmoula
+Author-Name: Georges Bresson
+Title: Spatial and Technological Spillovers in European Patenting Activities: a Dynamic Count Panel Data Model
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:167-194
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 167-194
+File-URL: http://www.jstor.org/stable/27650047
+File-Format: text/html
+Abstract: We explore the impact of spatial and technological R&D spillovers on the innovative activities in Europe. We consider a linear feedback model to explain the dynamics of count data processes relative to patents and R&D expenditures. Estimations are made on a panel data set relative to public and private sectors in 113 regions of 9 European countries over the period 1995-2002. According to the geographical and technological distances among regions, we show that spillovers effects are different.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Najoua Boufaden
+Author-Name: Anne Plunket
+Title: Proximity and Innovation: Do Biotechnology Firms Located in the Paris Region Benefit from Localized Technological Externalities ?
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:197-220
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 197-220
+File-URL: http://www.jstor.org/stable/27650048
+File-Format: text/html
+Abstract: This paper investigates the existence and characteristics of localized knowledge extemalities within the Paris region, lle-de-France, across biotechnology firms using business level data between 2000 and 2005. We test the combined effect of geographic and technological proximity on the firms' patent application level. Our results highlight and specify the role of geographic proximity for technologically related firms: knowledge spillovers are stronger when firms are located close to innovative neighbors specialized in the same technological domains.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Emilie-Pauline Gallie
+Author-Name: Diègo Legros
+Title: Spatial Spillovers in France: a Study on Individual Count Data at the City Level
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:221-246
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 221-246
+File-URL: http://www.jstor.org/stable/27650049
+File-Format: text/html
+Abstract: Our study aims to measure the effects of spatial R&D spillovers on firms' patent production at the city level. We use an original method to estimate the spatial dimension of spillovers using count data. The method, based on a generalized cross entropy approach, allows us to test spatial auto-correlation. The main result is that when there are local spillovers, their impact on knowledge production is different according to the geographical area and the sector.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Francesco Aiello
+Author-Name: Paola Cardamone
+Title: Again on the Impact of R&D Spillovers at Firm Level in Italy
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:247-271
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 247-271
+File-URL: http://www.jstor.org/stable/27650050
+File-Format: text/html
+Abstract: This paper provides a systematic empirical investigation of the effect of R&D Spillovers on firms' production in Italy. Using panel data for manufacturing firms over the period 1998-2003, we estimate a system of equations based on a translog production function. The analysis indicates that firms' production is positively affected by the external technology they absorb. This result is robust to the method used to weight the flows of innovation across firms. Moreover, there is evidence in our sample that R&D spillovers and firms 'technological capital are Morishima complements. The complementarity is high for small firms and in the centre and south of Italy.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Nicolas Carayol
+Author-Name: Pascale Roux
+Title: The Strategic Formation of Interindividual Collaboration Networks. Evidence from Co-invention Patterns
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:275-301
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 275-301
+File-URL: http://www.jstor.org/stable/27650051
+File-Format: text/html
+Abstract: This paper contributes to an emerging literature aiming to understand the behavioral patterns that lead to the formation of social networks. We introduce a strategic model of inter-individual collaborations formation which is a variation of the Connections model. Heterogeneous agents benefit from knowledge spillovers flowing through the network and bear the costs of maintaining their direct links which increase with geographic distance. We show that this simple model generates emergent networks that share the main structural properties observed in most real social networks. Moreover, we bring the model to co-invention networks data and find that the model fits quite well the data through the various structural measures used. In particular, it provides a consistent explanation of the observed asymmetry in the distribution of neighborhood sizes and of the high concentration of connections in local areas while some distant connections are formed.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Julio M. Rosa
+Author-Name: Pierre Mohnen
+Title: Knowledge Transfers between Canadian Business Enterprises and Universities: Does Distance Matter?
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:303-323
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 303-323
+File-URL: http://www.jstor.org/stable/27650052
+File-Format: text/html
+Abstract: We use data from the 1997 to 2001 surveys on Research and Development in Canadian Industry to examine whether knowledge flows from universities to enterprises decrease with distance. It is found that a 10% increase in distance decreases the proportion of total R&D paid to a university by 1.4 percent for enterprises that do not report any codified transfer of knowledge flow, and by half as much for enterprises that report codified knowledge flows.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Sandra Philippen
+Author-Name: Massimo Riccaboni
+Title: Radical Innovation and Network Evolution. The Effect of the Genomic Revolution on the Evolution of the Pharmaceutical R&D Network
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:325-350
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 325-350
+File-URL: http://www.jstor.org/stable/27650053
+File-Format: text/html
+Abstract: This paper uses longitudinal data to examine how a radical technological innovation affects alliance formation of firms and subsequent network structures. We find that it requires radical technological change for firms to leave their embedded path of existing alliances and form new alliances with new partners. While new partners are mostly found through the firms'existing network, network, we provide some insight into "distant" link formation with unknown partners, which together create a small-world network structure
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Caroline Hussler
+Author-Name: Patrick Ronde
+Title: Explaining the Geography of Copatenting in the Scientific Community: a Social Network Analysis
+Handle: RePEc:adr:anecst:y:2007:i:87-88:p:351-372
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 87-88
+Pages: 351-372
+File-URL: http://www.jstor.org/stable/27650054
+File-Format: text/html
+Abstract: Based on micro data on the networks of innovation of a French science university, we empirically test whether or not technological knowledge created by academic scientists diffuses in a larger geographic area when the scientists who take part in this technology transfer have a more far-reaching social network. We only find partial network effects, the spatial diffusion of technological knowledge not being significantly and homogeneously influenced by the researchers' positions within the network of science.
+

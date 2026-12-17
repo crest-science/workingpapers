@@ -1,0 +1,155 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alain Trognon
+Title: L'Héterogénéité en économétrie / Heterogeneity in Econometrics
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:1-15
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 1-15
+File-URL: http://www.jstor.org/stable/20075804
+File-Format: text/html
+Abstract: Du 12 au 14 juin 1989, la conférence internationale consacrée à L'HÉTÉROGÉNÉITÉ EN ÉCONOMÉTRIE a réuni à Paris dans les locaux de l'ENSAE une cinquantaine de chercheurs. Vingt-six communications venant des centres de recherches les plus réputés en économétrie y ont été présentées. Ce numéro spécial apporte au travers d'une sélection de onze articles un bilan des travaux les plus récents dans ce domaine.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Luc Bauwens
+Author-Name: Michel Lubrano
+Title: Bayesian Diagnostics for Heterogeneity
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:17-40
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 17-40
+File-URL: http://www.jstor.org/stable/20075805
+File-Format: text/html
+Abstract: In this paper we examine the problem of testing for heterogeneity and heterosckedasticity in a Bayesian framework. We first show that a model with random coefficients is identical to a model with heteroskedastic residuals. We then consider two approaches for testing. The first one is concerned with the point of view of misspecification. The original model is homoskedastic. One is willing to detect any departure from homoskedasticity. We propose diagnostics based on the examination of the Bayesian residuals, after stressing the differences between classical and Bayesian residuals. In the second approach, the starting point is a precise form of the alternative hypothesis, and the model for inference is heteroskedastic. A test for homoskedasticity is then a test for a parameter restriction. This can be done by looking at highest posterior probability regions or by the use of the posterior odds ratio. As a joint product, we develop the posterior analysis of a heteroskedastic regression model for several classes of prior distributions.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Nicole M. Fortin
+Title: Fonctions de production et biais d'agrégation
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:41-68
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 41-68
+File-URL: http://www.jstor.org/stable/20075806
+File-Format: text/html
+Abstract: This paper considers the aggregation of production functions within a stochastic framework where both the technological parameters and the factor inputs are thought to be probabilistically distributed across firms. The corresponding "true" aggregate production function expressed in moments form is compared with the macro function of choice. This comparison either yields an aggregation bias in total output, if the macro function is fully specified, or allows the relation between exact aggregation macro parameters and their micro foundations to be established, if not.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Gouriéroux
+Author-Name: Alain Monfort
+Title: Simulation Based Inference in Models with Heterogeneity
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:69-107
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 69-107
+File-URL: http://www.jstor.org/stable/20075807
+File-Format: text/html
+Abstract: In this paper we discuss the usefulness, for models with heterogeneity, of simulation techniques in inference procedures, like maximum likelihood method, generalized moments method or pseudo maximum likelihood methods. These procedures are studied from the point of view of consistency, asymptotic normality, convergence rates and possible asymptotic bias. We carefully distinguish the case where the simulations are different for all the observations from the case where they are identical.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Richard Blundell
+Author-Name: Richard J. Smith
+Title: Conditions initiales et estimation efficace dans les modéles dynamiques sur données de panel : une application au comportement d'investissement des entreprises
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:109-123
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 109-123
+File-URL: http://www.jstor.org/stable/20075808
+File-Format: text/html
+Abstract: This paper provides a methodology for efficient estimation of dynamic panel data models under different assumptions concerning initial conditions and variance assumptions. In the analysis of panel data models that may involve lagged dependent variables, concerns about the initial conditions reflect the fact that most panel data sets have a relatively small time series dimension. Our model specification is a linear first-order dynamic model in which there are assumed to exist an identifying subset of strictly exogenous regressors. Under all but the most trivial assumption concerning the initial conditions the standard GLS procedure is inconsistent. We argue that our approach provides a natural procedure for testing assumptions concerning the process underlying the initial conditions. The methodology is applied to the estimation of a dynamic model of investment behaviour using panel data.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Richard J. Smith
+Author-Name: Timo Terasvirta
+Title: Testing Linearity of Economic Time Series against Cyclical Asymmetry
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:125-142
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 125-142
+File-URL: http://www.jstor.org/stable/20075809
+File-Format: text/html
+Abstract: In this paper we study the possible asymmetry of business cycles using time series techniques. The hypothesis of linearity is tested against various forms of nonlinearity, some of which are capable of representing processes generating nonsymmetric cycles. Quarterly unemployment and industrial production series are used as business cycle indicators, and the data consists of 13 OECD countries. The test results indicate that many macroeconomic time series are nonlinear and may be asymmetric
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Herman J. Bierens
+Title: Least Squares Estimation of Linear and Nonlinear ARMAX Models under Data Heterogeneity
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:143-169
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 143-169
+File-URL: http://www.jstor.org/stable/20075810
+File-Format: text/html
+Abstract: In this paper we consider the asymptotic properties of least squares estimators of the parameters of linear and nonlinear ARMAX models under data heterogeneity, where we allow the X-variables to be stochastic time series themselves, possibly depending on lagged dependent variables. These results are obtained by a further elaboration of the results in Bierens [1984, 1987].
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Russell Davidson
+Author-Name: James Mackinnon
+Title: Une nouvelle forme du test de la matrice d'information
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:171-192
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 171-192
+File-URL: http://www.jstor.org/stable/20075811
+File-Format: text/html
+Abstract: We develop a new form of the information matrix test for a wide variety of statistical models, and present full details for the special case of univariate nonlinear regression models. Chesher (1984) showed that the implicit alternative of the information matrix test is a model with random parameter variation. We exploit this fact by constructing the test against an explicit alternative of this type. The new test is computed using a double-length artificial regression, instead of the more conventional outer product of the gradient regression, which although easy to use, is known to give test statistics with distributions very far from the asymptotic nominal distribution even in rather large samples. The new form on the other hand performs remarkably well, at least in the context of regressions models. Some approximate finite-sample distribution are calculated and lend support to the use of the new form of the test.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: François Laisney
+Author-Name: Michael Lechner
+Author-Name: Steinar Strom
+Title: Lessons from Specification Tests for a Labour Supply Model
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:193-217
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 193-217
+File-URL: http://www.jstor.org/stable/20075812
+File-Format: text/html
+Abstract: This paper investigates the properties of Box-Cox specifications for the labour supply of married women in France, estimated in four stages involving two dichotomous models, a regression with selectivity correction, and the calculation of sample means. Previous estimates implied wage elasticities high enough to be seriously questioned. We re-estimate the model with a more flexible stochastic specification and allow for some variation in the preference parameters across individuals. Furthermove, we account for a certain kind of heteroscedasticity. We submit all steps of the estimation to specification tests using among others LM tests against heteroscedasticity and misspecification of the distribution, information matrix tests, Andrews' X-tests, Vuong's LR-test for non-nested alternatives. Although we do find somewhat lower elasticities the detected heteroscedasticity or parameter stability problems appear to be serious enough to caution against use of these models for policy simulation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Robin L. Lumsdaine
+Author-Name: James H. Stock
+Author-Name: David A. Wise
+Title: Fenêtres et retraites
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:219-242
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 219-242
+File-URL: http://www.jstor.org/stable/20075813
+File-Format: text/html
+Abstract: The typical defined benefit pension plan provides substantial incentives to retire early, often as young as 55. In addition, in recent years many firms have offered "window" plans that provide further incentives to retire. Window plans provide special bonuses to a specific group of workers-often defined by age, occupational group, or even a division within the firm-if the worker retires within a specified period of time, typically a year or less. This paper presents estimates of the retirement effects of such window plans, based on the experience of a large Fortune 500 firm.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Joop Hartog
+Author-Name: Hans Van Ophem
+Title: Wages and Measurement Errors
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:243-256
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 243-256
+File-URL: http://www.jstor.org/stable/20075814
+File-Format: text/html
+Abstract: In this paper two wage observations which relate to the same point in time will be compared and the differences analyzed. The OSA-labor market survey contains information about wages received in April 1985 as reported in April 1985 and as reported in October 1986 by the same respondents. Large differences appear to exist. This paper intends to investigate whether these differences are random, by developing and estimating a maximum likelihood model. The estimation results indicate that the differences are not random. In particular, changes in the individual's labor market position seem to be important in the explanation of the observed differences. This conclusion casts strong doubt on the quality of wage variables as reported from the memories of individuals.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Antoine Moreau
+Author-Name: Michael Visser
+Title: Durée du chômage des jeunes en France
+Handle: RePEc:adr:anecst:y:1991:i:20-21:p:257-278
+Journal: Annals Of Economics and Statistics
+Year: 1991
+Issue: 20-21
+Pages: 257-278
+File-URL: http://www.jstor.org/stable/20075815
+File-Format: text/html
+Abstract: We estimate a stationary job search model on a sample of young french unemployed. We give estimates for the structural parameters (mean duration between offers, acceptance probabilities) and the reservation wages distribution, using all the restrictions implied by the search theory. Estimation results of a Cox Model with piece-wise constant hazard don't allow to reject the stationarity assumption.
+

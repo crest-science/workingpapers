@@ -1,0 +1,446 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Benoît Schmutz
+Author-Email: alain.monfort@ensae.fr
+Author-Workplace-Name: Ecole Polytechnique and CREST
+Author-Name: Modibo Sidibé
+Author-Email: modibo.sidibe@duke.edu
+Author-Workplace-Name: Duke University
+Title: Search and Zipf: A model of Frictional Spatial Equilibrium
+Abstract: This paper proposes a theory of cities based on a general equilibrium search and matching model where heterogeneous firms and workers continuously decide where to locate within a set of imperfectly connected local labor markets and engage in wage bargaining using both local and remote match opportunities as threat points. The model allows us to introduce the structural origins of workers’ sorting, firms’ selection and matching-based agglomeration economies into a unified framework and discuss their relationship with the city size distribution. Simulations show that power laws in city size do not require increasing returns to scale in matching or production, but may simply result from the combination of imperfect labor mobility, positive assortative matching between labor and capital, and agglomeration economies in the matching between workers and firms. By-products include sufficient statistics to identify sorting and agglomeration using city-level variation and a rationale for the geographic diversity of urban networks.
+Classification-JEL: R1; J2; J3; J6.
+Keywords: city size; local labor market; frictions; on-the-job search; migration
+Length: 32 pages
+Creation-Date: 2021-01-04
+Number: 2021-01
+File-URL: https://crest.science/RePEc/wpstorage/2021-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 427849 bytes
+Handle: RePEc:crs:wpaper:2021-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Thierry Madiès
+Author-Email: thierry.madies@unifr.ch
+Author-Workplace-Name: Université de Fribourg
+Author-Name: Ornella Tarola
+Author-Email: ornella.tarola@uniroma1.it
+Author-Workplace-Name: DISSE, University of Rome La Sapienza
+Author-Name: Emmanuelle Taugourdeau
+Author-Email: emmanuelle.taugourdeau@ensae.fr
+Author-Workplace-Name: CNRS, CREST, ENS Paris-Saclay
+Title: Tax haven, pollution haven or both?
+Abstract: This paper studies the interplay between a poor and a rich country when they sequentially compete over corporate taxes and environmental regulations to attract imperfectly mobile firms. Countries have also different environmental awareness. We show that the poor country generally undercuts the corporate tax set by the rich country. The poor country chooses to be both a tax and pollution haven when it is less environmentally concerned than the rich country and capital integration is low. The rich country has never an incentive to be both a tax haven a pollution haven. Interestingly, at equilibrium, the poor country rarely does better in terms of welfare than the rich country. Finally we find that higher capital mobility narrows the tax gap between the rich and the poor country but does not affect the optimal environmental policy: tax competition immunizes countries against the detrimental effect of globalization on environmental standards.
+Classification-JEL: H2, R3,R5,Q5.
+Keywords: Tax Competition, Capital Integration, Cross-border Pollution, Environmental Standards
+Length: 28 pages
+Creation-Date: 2021-01-08
+Number: 2021-02
+File-URL: https://crest.science/RePEc/wpstorage/2021-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 476488 bytes
+Handle: RePEc:crs:wpaper:2021-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Léa Bou Sleiman
+Author-Email: lea.bousleiman@ensae.fr
+Author-Workplace-Name: Ecole Polytechnique and CREST
+Title: Are car-free centers detrimental to the periphery? Evidence from the pedestrianization of the Parisian riverbank
+Abstract: This paper evaluates the impact of the downtown "Georges Pompidou" riverbank closure in 2016 on the Parisian ring road traffic conditions. Using high-resolution hourly data and a difference-in-difference design, I show that the closure increased the probability of congestion on ring road lanes with the same flow direction as the riverbank by 15%, translating into an additional 2 minutes spent on a 10 km trip. Train use and pollution data suggest that (i) only a small fraction of affected commuters switched to public transportation and (ii) a majority of affected residents suffered from a decrease in air quality.
+Length: 60 pages
+Creation-Date: 2021-02-08
+Number: 2021-03
+File-URL: https://crest.science/RePEc/wpstorage/2021-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 9910227 bytes
+Handle: RePEc:crs:wpaper:2021-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST
+Author-Name: Frédérique Savignac
+Author-Email: frederique.savignac@banque-france.fr
+Author-Workplace-Name: Banque de France
+Title: Intergenerational Homeownership in France over the 20th Century
+Abstract: We estimate the intergenerational correlation in homeownership status between two generations for cohorts covering the 20th century. First, we find higher intergenerational correlation in France compared to previous results obtained for the U.K. for similar cohorts. Second, the intergenerational correlation is increasing across cohorts, with a relatively stable probability of being a homeowner for children of homeowners over time, and a decreasing probability for children whose parents were not homeowners. Third, the effect of parents’ tenure status is persistent over the children’s life cycle. Fourth, when isolating two subpopulations based on the receipt of intergenerational transfers, we find significant intergenerational correlation in tenure status for children who did not receive any gift or inheritance, as well as for children who received intergenerational transfers, suggesting that other factors such as intergenerational income correlation or the transmission of preferences might also explain this intergenerational correlation.
+Classification-JEL: G51, J62, R21.
+Keywords: housing, intergenerational wealth mobility, cohorts
+Length: 36 pages
+Creation-Date: 2021-02-25
+Number: 2021-04
+File-URL: https://crest.science/RePEc/wpstorage/2021-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1425119 bytes
+Handle: RePEc:crs:wpaper:2021-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stefano Grassi
+Author-Email: stefano.grassi@uniroma2.it
+Author-Workplace-Name: University of Rome Tor Vergata and CREATES - Aarhus University
+Author-Name: Francesco Violante
+Author-Email: francesco.violante@ensae.fr
+Author-Workplace-Name: CREST, GENES, ENSAE Paris, Institut Polytechnique de Paris and CREATES - Aarhus University
+Title: Asset Pricing Using Block-Cholesky GARCH and Time-Varying Betas
+Abstract: Starting from the Cholesky-GARCH model, recently proposed by Darolles, Francq, and Laurent (2018), the paper introduces the Block-Cholesky GARCH (BC-GARCH). This new model adapts in a natural way to the asset pricing framework. After deriving conditions for stationarity, uniform invertibility and beta tracking, we investigate the finite sample properties of a variety of maximum likelihood estimators suited for the BC-GARCH by means of an extensive Monte Carlo experiment. We illustrate the usefulness of the BC-GARCH in two empirical applications. The first tests for the presence of beta spillovers in a bivariate system in the context of the Fama and French (1993) three factor framework. The second empirical application consists of a large scale exercise exploring the cross-sectional variation of expected returns for 40 industry portfolios.
+Classification-JEL: C12, C22, C58, G12, G13.
+Keywords: Cholesky decomposition, Multivariate GARCH, Asset Pricing, Time Varying Beta, Two Pass Regression.
+Length: 50 pages
+Creation-Date: 2021-03-03
+Number: 2021-05
+File-URL: https://crest.science/RePEc/wpstorage/2021-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 4658330 bytes
+Handle: RePEc:crs:wpaper:2021-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Andrea Fronzetti Colladon
+Author-Email:
+Author-Workplace-Name: University of Perugia
+Author-Name: Stefano Grassi
+Author-Email: stefano.grassi@uniroma2.it
+Author-Workplace-Name: University of Rome Tor Vergata
+Author-Name: Francesco Ravazzolo
+Author-Email:
+Author-Workplace-Name: Free University of Bozen—Bolzano and CAMP, BI Norwegian Business School
+Author-Name: Francesco Violante
+Author-Email: francesco.violante@ensae.fr
+Author-Workplace-Name: CREST, GENES, ENSAE Paris, Institut Polytechnique de Paris and CREATES - Aarhus University
+Title: Forecasting financial markets with semantic network analysis in the COVID—19 crisis
+Abstract: This paper uses a new textual data index for predicting stock market data. The index is applied to a large set of news to evaluate the importance of one or more general economic related keywords appearing in the text. The index assesses the importance of the economic related keywords, based on their frequency of use and semantic network position. We apply it to the Italian press and construct indices to predict Italian stock and bond market returns and volatilities in a recent sample period, including the COVID—19 crisis. The evidence ShOWS that the index captures the different phases of financial time series well. Moreover, results indicate strong evidence of predictability for bond market data, both returns and volatilities, Short and long maturities, and stock market volatility.
+Classification-JEL:
+Keywords:
+Length: 16 pages
+Creation-Date: 2021-03-03
+Number: 2021-06
+File-URL: https://crest.science/RePEc/wpstorage/2021-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3377659 bytes
+Handle: RePEc:crs:wpaper:2021-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Lea Ellwardt
+Author-Email:
+Author-Workplace-Name: Institute of Sociology and Social Psychology, University of Cologne, Germany
+Author-Name: Patrick Präg
+Author-Email: patrick.prag@ensae.fr
+Author-Workplace-Name: CREST, CNRS, École polytechnique, Institut Polytechnique de Paris
+Title: Heterogeneous Mental Health Development During the COVID-19 Pandemic in the United Kingdom
+Abstract: Aim: The COVID-19 pandemic and the mitigation measures by governments have upended the economic and social lives of many, leading to widespread psychological distress. However, how distress developed during the pandemic and who was most affected is poorly understood. We explore heterogeneity in trajectories of psychological distress during the first six months of the pandemic in the United Kingdom and relate this heterogeneity to socio-demographic and health factors. Subjects and Methods: We analyze six waves of longitudinal, nationally representative survey data from the UK Household Longitudinal Study (N = 15,218), covering the first lockdown in 2020. First, latent class mixture modelling (LCCM) is used to identify trajectories of psychological distress. Second, associations of the trajectories with covariates are tested with multinomial logistic regressions. Results: We find four different trajectories of distress: continuously low, continuously moderate, temporarily elevated, and continuously elevated distress. One-fifth of the population experienced severely elevated risks of distress. Long-term exposure was highest among younger people, women, those who lost income, and those with previous health conditions or COVID-19 symptoms. Conclusion: Given the threat of persistent stress on health, policy measures should be sensitized to the unintended yet far-reaching consequences of non-pharmaceutical interventions.
+Classification-JEL:
+Keywords:
+Length: 17 pages
+Creation-Date: 2021-03-15
+Number: 2021-07
+File-URL: https://crest.science/RePEc/wpstorage/2021-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 261525 bytes
+Handle: RePEc:crs:wpaper:2021-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Margarita Kirneva
+Author-Email: margarita.kirneva@ensae.fr
+Author-Workplace-Name: CREST, CNRS, Ecole Polytechnique
+Author-Name: Matias Nunez
+Author-Email: matias.nunez@ensae.fr
+Author-Workplace-Name: CREST, CNRS, Ecole Polytechnique
+Title: Voting by Simultaneous Vetoes
+Abstract: We design voting mechanisms in which every Nash equilibrium is coalition proof, preventing the well known coordination failures of usual voting systems. In each of these simultaneous mechanisms, each voter has the right to select a list of alternatives to veto, and the winner is selected randomly from the nonvetoed alternatives. For each specification of the veto rights, we show that each of these mechanisms implements a veto by random priority rule introduced by Moulin[1981]. We then discuss necessary conditions for arbitrary mechanisms to satisfy implementation in both Nash and coalition proof and show that the existence of veto rights in the mechanism is unavoidableto achieve this demanding implementation notion.
+Classification-JEL: D71, D72.
+Keywords: Implementation, Voting, Vetoes, Coalition Formation, Efficiency.
+Length: 49 pages
+Creation-Date: 2021-06-03
+Number: 2021-08
+File-URL: https://crest.science/RePEc/wpstorage/2021-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 515175 bytes
+Handle: RePEc:crs:wpaper:2021-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Julien Combe
+Author-Email: julien.combe@polytechnique.edu
+Author-Workplace-Name: CREST, Ecole Polytechnique, France
+Author-Name: Jan Christoph Schlegel
+Author-Email: jansc@alumni.ethz.ch
+Author-Workplace-Name: City, University of London, United Kingdom
+Title: Reallocation with Priorities
+Abstract: We consider a reallocation problem with priorities where each agent is initially endowed with a house and is willing to exchange it but each house has a priority ordering over the agents of the market. In this setting, it is well known that there is no individually rational and stable mechanism. As a result, the literature has introduced a modified stability notion called µ0-stability. In contrast to college admission problems, in which priorities are present but there is no initial endowment, we show that the modified Deferred Acceptance mechanism identified in the literature is not the only individually rational, strategy-proof and µ0-stable mechanism. By introducing a new axiom called the independence of irrelevant agents and using the standard axiom of unanimity, we show that the modified Deferred Acceptance mechanism is the unique mechanism that is individually rational, strategy-proof, µ0-stable, unanimous and independent of irrelevant agents.
+Classification-JEL: C78, D47.
+Keywords: Matching, Housing Market, Reallocation, Stability, Priorities.
+Length: 23 pages
+Creation-Date: 2021-06-03
+Number: 2021-09
+File-URL: https://crest.science/RePEc/wpstorage/2021-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 524523 bytes
+Handle: RePEc:crs:wpaper:2021-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Philippe Choné
+Author-Email: philippe.chone@ensae.fr
+Author-Workplace-Name: CREST-ENSAE, Institut Polytechnique de Paris, France
+Author-Name: Francis Kramarz
+Author-Email: francis.kramarz@ensae.fr
+Author-Workplace-Name: Department of Economics, Uppsala University, Sweden
+Title: Matching Workers' Skills and Firms' Technologies: From Bundling to Unbundling
+Abstract: How are workers matched to their employing firms when workers have multi-dimensional skills and firms differ in the importance of each such skill for their production function? When workers' skills cannot be unpacked and sold separately on skill-specific markets, the implicit price of each skill varies across firms. The wage function is shown to be log-additive in worker's quality and a firm-specific effect that reflects the firm's chosen aggregate mix of skills and the associated equilibrium matching. When individual skills can be purchased thanks to new technologies and increasing access to outsourcing, temp agencies and other pro-market institutions, firms reinforce their hires of skills in which they have a comparative advantage yielding a more polarized matching equilibrium. Generalist workers - endowed with a balanced set of skills - are shown to benefit whereas specialists are negatively affected by markets opening. We also examine the case when workers or firms pay a fee to an unbundling platform. Then we discuss the empirical content of our model and present some empirical evidence based on this content, using Swedish data sources on workers' skills and their employing firm and occupation. We conclude by pointing connections between our contribution and various literatures.
+Classification-JEL: D20, D40, D51, J20, J24, J30.
+Keywords: bundling; multidimensional skills; matching ; sorting; heterogeneous firms; polarization.
+Length: 80 pages
+Creation-Date: 2021-07-20
+Number: 2021-10
+File-URL: https://crest.science/RePEc/wpstorage/2021-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 955985 bytes
+Handle: RePEc:crs:wpaper:2021-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Julien Combe
+Author-Email: julien.combe@polytechnique.edu
+Author-Workplace-Name: CREST-Ecole polytechnique, France
+Author-Name: Vladyslav Nora
+Author-Email: vladyslav.nora@nu.edu.kz
+Author-Workplace-Name: Economics department, Nazarbayev University
+Author-Name: Olivier Tercieux
+Author-Email: tercieux@pse.ens.fr
+Author-Workplace-Name: Paris School of Economics ,France
+Title: Dynamic assignment without money: Optimality of spot mechanisms
+Abstract: We study a large market model of dynamic matching with no monetary transfers and a continuum of agents. Time is discrete and horizon finite. Agents are in the market from the first date and, at each date, have to be assigned items (or bundles of items). When the social planner can only elicit ordinal preferences of agents over the sequences of items, we prove that, under a mild regularity assumption, incentive compatible and ordinally efficient allocation rules coincide with spot mechanisms. A spot mechanism specifies “virtual prices” for items at each date and, at the beginning of time, for each agent, randomly selects a budget of virtual money according to a (potentially non-uniform) distribution over [0,1]. Then, at each date, the agent is allocated the item of his choice among the affordable ones. Spot mechanisms impose a linear structure on prices and, perhaps surprisingly, our result shows that this linear structure is what is needed when one requires incentive compatibility and ordinal efficiency. When the social planner can elicit cardinal preferences, we prove that, under a similar regularity assumption, incentive compatible and Pareto efficient mechanisms coincide with a class of mechanisms we call Spot Menu of Random Budgets mechanisms. These mechanisms are similar to spot mechanisms except that, at the beginning of the time, each agent must pick a distribution in a menu. This distribution is used to initially draw the agent's budget of virtual money.
+Classification-JEL:
+Keywords:
+Length: 36 pages
+Creation-Date: 2021-07-27
+Number: 2021-11
+File-URL: https://crest.science/RePEc/wpstorage/2021-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 828177 bytes
+Handle: RePEc:crs:wpaper:2021-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Heloise Clolery
+Author-Email: heloise.clolery@polytechnique.edu
+Author-Workplace-Name: CREST-Ecole polytechnique, France
+Title: Legislators in the Crossfire: The Effect of Transparency on Parliamentary Voting
+Abstract: Legislators are agents who serve two different principals: their constituents and their Party. Legislators are caught in the crossfire if their Party leaders' position contradicts the electorate's interests. Legislators care about their reputation with both principals as they are career-motivated. Making their votes public increases the incentive to use voting for reputation-building, and therefore distortion in group decision-making. This paper first shows that reputational concerns drive the decision to participate in a vote. Second, the French transparency reform of 2014 provides a quasi-natural setting for a Difference-in-Differences analysis. Greater transparency has led to less participation and more alignment to the Party line. As such, knowing that their behavior is more easily observable, legislators prefer not to take sides, and additional information benefits Party leaders more than constituents in the short term. The effect size is sufficient to switch results in 12 percent of the vote outcomes.
+Classification-JEL: D72, D82, H11
+Keywords: Voting, Transparency, Party discipline, Principal agent
+Length: 40 pages
+Creation-Date: 2021-08-24
+Number: 2021-12
+File-URL: https://crest.science/RePEc/wpstorage/2021-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 900711 bytes
+Handle: RePEc:crs:wpaper:2021-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Fabien Perez
+Author-Email: fabien.perez@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, INSEE
+Author-Name: Guillaume Hollard
+Author-Email: guillaume.hollard@polytechnique.edu
+Author-Workplace-Name: CREST, EcolePolytechnique, CNRS
+Author-Name: Radu Vranceanu
+Author-Email: vranceanu@essec.edu
+Author-Workplace-Name: ESSEC Business School and THEMA
+Title: How Serious is the Measurement-Error Problem in Risk-Aversion Tasks?
+Abstract: This paper analyzes within-session test/retest data from four different tasks used to elicit risk attitudes. Maximum-likelihood and non-parametric estimations on 16 datasets reveal that, irrespective of the task, measurement error accounts for approximately 50% of the variance of the observed variable capturing risk attitudes. The consequences of this large noise element are evaluated by means of simulations. First, as predicted by theory, the coefficient on the risk measure in univariate OLS regressions is attenuated to approximately half of its true value, irrespective of the sample size. Second, the risk-attitude measure may spuriously appear to be insignificant, especially in small samples. Unlike the measurement error arising from within-individual variability, rounding has little influence on significance and biases. In the last part, we show that instrumental-variable estimation and the ORIV method, developed by Gillen et al. (2019), both of which require test/retest data, can eliminate the attenuation bias, but do not fully solve the insignificance problem in small samples. Increasing the number of observations to N=500 removes most of the insignificance issues.
+Classification-JEL: C18, C26, C91, D81
+Keywords: Measurement error, Risk-aversion, Test/retest, ORIV, Sample size
+Length: 31 pages
+Creation-Date: 2021-07-08
+Number: 2021-13
+File-URL: https://crest.science/RePEc/wpstorage/2021-13.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 524466 bytes
+Handle: RePEc:crs:wpaper:2021-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Enzo Dia
+Author-Email: enzo.dia@unimib.it
+Author-Workplace-Name: Universita degli Studi di Milano Bicocca
+Author-Name: Jacques Melitz
+Author-Email: J.Melitz@hw.ac.uk
+Author-Workplace-Name: CREST, CEPII, Heriot-Watt University
+Title: The impact of common law on the volume of legal services: An international study
+Abstract: We show that the heavy use of legal services relativeto output in the US is not a peculiarity of the country but applies to common law countries in general. It stems largely from better ability to contract and easier access to justice. Yet in close association, common law also opens significantly more room for rent-seeking by lawyers than civil law. There by the costs could outweigh the benefits. Both real GDP per capita and openness emerge as further factors making room for lawyers.
+Classification-JEL: K15, K00
+Keywords: Common law, civil law, rent-seeking, openness
+Length: 45 pages
+Creation-Date: 2021-09-20
+Number: 2021-14
+File-URL: https://crest.science/RePEc/wpstorage/2021-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1753192 bytes
+Handle: RePEc:crs:wpaper:2021-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-Ensai and Université du Littoral Côte d’Opale, France
+Author-Name: Michael B. Devereux
+Author-Email: michael.devereux@ubc.ca
+Author-Workplace-Name: Vancouver School of Economics, University of British Columbia, Canada
+Author-Name: Aurélien Eyquem
+Author-Email: aurelien.eyquem@univ-lyon2.fr
+Author-Workplace-Name: Université Lumière Lyon2, France
+Title: Trade Wars, Currency Wars
+Abstract: Countries distort trade patterns (‘trade wars’) to gain strategic advantage relative to one another. At the same time, monetary policies are set independently and have spillover effects on partner countries (‘currency wars’). We combine these two scenarios, and show that they interact in deep and interesting ways. The stance of monetary policy has substantial effects on the equilibrium degree of protection in a Nash equilibrium of the monetary and trade policy game. Trade wars lead to higher equilibrium inflation rates. Cooperation in monetary policy leads to both higher inflation and greater degree of trade protection. By contrast, when monetary policy is constrained by pegged exchange rates or the zero lower bound on interest rates, equilibrium tariffs are lower. Finally, when one country has the dominant currency in trade, it gains a large advantage in a trade war.
+Classification-JEL: F30, F40, F41
+Keywords: Protectionism, Currency Wars, Trade Wars
+Length: 50 pages
+Creation-Date: 2021-09-19
+Number: 2021-15
+File-URL: https://crest.science/RePEc/wpstorage/2021-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 528210 bytes
+Handle: RePEc:crs:wpaper:2021-15
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-Ensai and ULCO, France
+Author-Name: David L. Fuller
+Author-Email: fullerd@uwosh.edu
+Author-Workplace-Name: University of Wisconsin-Oshkosh, USA
+Author-Name: Nicolas Lepage-Saucier
+Author-Email: nicolas.lepage-saucier@ut-capitole.fr
+Author-Workplace-Name: Toulouse School of Economics, France
+Title: Household Income, Liquidity, and Optimal Unemployment Insurance
+Abstract: We examine the optimal provision of unemployment insurance (UI) benefits in a directed search model with matching frictions. Workers have differing levels of liquidity to smooth consumption during an unemployment spell. The model allows workers to choose between paying a fixed cost to collect the government provided UI benefits, or to forgo this scheme. Non-collectors do not receive liquid UI benefits, but do experience a shorter expected unemployment duration. Using data from the SIPP and a Mixed Proportional Hazard (MPH) model, we estimate jointly the decision to collect UI benefits and the risk of going back to work, which yields several novel results with policy implications. Households with lower liquidity are less likely to opt into the government UI scheme, as the need to find a job quickly outweighs the short-lived liquidity provided by UI benefits. The MPH estimation also finds that collecting benefits significantly lengthens the duration of unemployment. The model is calibrated to the empirical results. The optimal policy in the calibrated economy features a relatively high replacement rate and short potential duration.
+Classification-JEL: E61, J32, J64, J65
+Keywords: unemployment insurance, liquidity, moral hazard, search, calibration
+Length: 44 pages
+Creation-Date: 2021-09-17
+Number: 2021-16
+File-URL: https://crest.science/RePEc/wpstorage/2021-16.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 700637 bytes
+Handle: RePEc:crs:wpaper:2021-16
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-Ensai and ULCO, France
+Author-Name: Aurélien Eyquem
+Author-Email: aurelien.eyquem@univ-lyon2.fr
+Author-Workplace-Name: Université Lumière Lyon2, France
+Title: The Dispersion of Mark-ups in an Open Economy
+Abstract: We introduce heterogeneous mark-ups through Bertrand competition in a two-country model with endogenous firms' entry and tradability à la Ghironi and Melitz (2005). Bertrand competition generates a distribution of mark-ups according to which firms that are larger and more productive charge lower prices, attract larger market shares and extract larger mark-ups. First, we characterize first-best allocations and their implementation. We find that they are independent from the degree of mark-ups' heterogeneity, suppress the dispersion of mark-ups and imply zero distortions on labor as well as substantial subsidies to preserve firm's incentives to enter. Second, second-best alternative policies with a restricted number ofi nstruments and a balanced budget significantly reduce the potential welfare gains from fiscal policies. Third, the total welfare losses from passive policies are lower under heterogeneous mark-ups than under homogeneous mark-ups: while th edispersion of mark-ups has negative effects on the intensive margin, output per firm, it also raises expected profits for potential entrants and raises the extensive margin, the number of firms in both domestic and export markets, pushing them closer to their efficient levels. Fourth, we also investigate the dynamic properties of allocations under passive and optimal policies considering aggregate productivity shocks and trade liberalization experiments.
+Classification-JEL: D4, E20, E32
+Keywords: Heterogeneous firms, Endogenous Entry, Open economy, Strategic pricing, Optimal taxation
+Length: 37 pages
+Creation-Date: 2021-06-15
+Number: 2021-17
+File-URL: https://crest.science/RePEc/wpstorage/2021-17.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2315259 bytes
+Handle: RePEc:crs:wpaper:2021-17
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Francis Kramarz
+Author-Email: francis.kramarz@ensae.fr
+Author-Workplace-Name: CREST-ENSAE, Institut Polytechnique de Paris
+Author-Name: Elio Nimier-David
+Author-Email: elio.nimier-david@ensae.fr
+Author-Workplace-Name: CREST-ENSAE, Institut Polytechnique de Paris
+Author-Name: Thomas Delemotte
+Author-Email: thomas.delemotte@ensae.fr
+Author-Workplace-Name: CREST-ENSAE, Institut Polytechnique de Paris
+Title: Inequality and Earnings Dynamics in France: National Policies and Local Consequences
+Abstract: This paper provides new stylized facts about labor earnings inequality and dynamics in France for the period 1991-2016. Using Linked Employer-Employee Data, we show that (i) Labor inequality in France is low compared to other developed countries and has been decreasing until the financial crisis of 2009 and increasing since then. (ii) Women experienced high earnings growth, in particular at the bottom of the distribution, in contrast to the stability observed for men. Both result from a decrease in labor costs at the minimum wage and an increase in the hourly minimum in the aftermath of the 35h work week policy. (iii) Top earnings (top 5 and 1%) grew moderately while very top earnings (top 1 and .01%) experienced a much higher growth. (iv) Inequality between and within cohorts follow the same U-shaped pattern as global inequality: it decreased before 2009 and then increased until 2016. (v) Individual earnings mobility is stable between 1991 and 2016, and very low at the top of the distribution. (vi) The distribution of earnings grow this negative lyskewed, leptokurtic, andvaries with age. Then, studying earnings dispersion both within and between territories, we document strong differences across cities as well as between urban and rural areas, even after controlling for observable characteristics. We also observe a continuous decrease in earnings inequality between cities as well as between rural and urban territories. However, the higher price increases in rural territories attenuates this convergence. Finally, we document a strong reduction in inequality within rural and remote territories, again driven by changes at the bottom of the wage distribution.
+Classification-JEL:
+Keywords:
+Length: 85 pages
+Creation-Date: 2021-10-29
+Number: 2021-18
+File-URL: https://crest.science/RePEc/wpstorage/2021-18.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 7125316 bytes
+Handle: RePEc:crs:wpaper:2021-18
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jean-Baptiste Michau
+Author-Email: jean-baptiste.michau@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique, France
+Title: Open Economy Secular Stagnation and Financial Integration
+Abstract: What is the optimal policy response to secular stagnation within a small open economy? Secular stagnation is characterized by a persistent lack of demand, resulting in under-employment. Within a small open economy, the degree of financial integration determines the nature of the secular stagnation equilibrium. Under perfect capital mobility, stagnation is due to downward nominal wage rigidities; while under financial autarky, it is due to an excessively high real interest rate. I characterize the planners optimal allocation of resources and solve for the tax policy that implements it within a stagnating economy. Under perfect financial integration, payroll taxes should be falling and labor income taxes rising such as to relax the downward nominal wage rigidity; while under financial autarky, the opposite policy should be implemented such as to generate inflation. Alternatively, full employment can be achieved by setting a sufficiently inflation target and by relying on an exchange rate policy to import inflation from abroad. Policy options are more limited under a fixed exchange rate regime, where effciency can either be reached through a coordinated policy response or by abandoning the peg.
+Classification-JEL: E31, E63, F38, F41
+Keywords: Financial integration, Liquidity trap, Secular stagnation
+Length: 52 pages
+Creation-Date: 2021-11-02
+Number: 2021-19
+File-URL: https://crest.science/RePEc/wpstorage/2021-19.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 535037 bytes
+Handle: RePEc:crs:wpaper:2021-19
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre-Edouard Collignon
+Author-Email: pierre-edouard.collignon@polytechnique.edu
+Author-Workplace-Name: CREST-Ecolepolytechnique, France
+Title: No Regret Fiscal Reforms
+Abstract: How should fiscal policy react to shocks ex-post while preserving incentives to work and save ex-ante? The standard solution involves a commitment to a contingent policy, whereby the initial government sets all the policies for all future states of the world. Contingent policies are unrealistic. As an alternative, I introduce ”No Regret Fiscal Reforms”: the government has the discretion to change its fiscal policy provided households do not regret their past decisions. Hence flexibility is provided and incentives to work and save are preserved. Such reforms can be achieved by changing taxes on both capital and labor such that wealth effects exactly compensate substitution effects. In a representative agent framework, I study how a benevolent government uses No Regret fiscal reforms and I make comparisons to the optimal contingent policy. Both approaches yield very similar policies and allocations but No Regret reforms entail a small welfare loss. Second, I consider robustness to Near-Rational Expectations i.e the government is uncertain of the households’ beliefs about the distribution of shocks and implements a policy robust to this uncertainty. No Regret fiscal reforms are fully robust to this departure from rational expectations. Finally, I characterize No Regret fiscal reforms with wealth and skill heterogeneity.
+Classification-JEL: E61, E62, H21, H63
+Keywords: Ramsey model, stochastic publics pending, fiscal rule, discretion
+Length: 44 pages
+Creation-Date: 2021-11-08
+Number: 2021-20
+File-URL: https://crest.science/RePEc/wpstorage/2021-20.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 728715 bytes
+Handle: RePEc:crs:wpaper:2021-20
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre-Edouard Collignon
+Author-Email: pierre-edouard.collignon@polytechnique.edu
+Author-Workplace-Name: CREST-Ecolepolytechnique, France
+Title: When is a life worth living? A dynastic efficiency criterion for fertility
+Abstract: This paper extends the Pareto efficiency to setups with endogenous fertility. Adding an extra child will be a social improvement if her life is worth living. For any criterion for lives worth living, an allocation is efficient when it is Pareto efficient (i.e. with a fixed population) and when no one with a life (not) worth living can be added (removed) without reducing someone’s well-being. I also define the ALW(All LivesWorth Living) equity criterion which requires that all agents have lives worth living. The first welfare theorem stands and I connect with results in the literature (e.g. Golosov, Jones, and Tertilt (2007)). Furthermore, I show that binding constraints on bequests are not necessarily inefficient. Criteria for lives worth living necessarily convey value judgements. As a benchmark, I propose a Dynastic criterion relying solely on parents’ revealed preferences: a child’s life is worth living when, ceteris paribus, her altruistic parent is better off with her being born. Then, setting constraints on bequests exactly such that parents may be paid back for the raising costs implies that the equilibrium is efficient and that all children have lives worth living. Finally, putting these concepts at work, I explore real world policy implications. I show that 1) direct population control (e.g. China’s one-child policy) may be efficient and 2) with external effects to childbearing, Pigouvian taxes restore efficiency.
+Classification-JEL: D61, H21, J13
+Keywords: Pareto efficiency, fertility, altruism, bequests
+Length: 41 pages
+Creation-Date: 2021-10-27
+Number: 2021-21
+File-URL: https://crest.science/RePEc/wpstorage/2021-21.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 582860 bytes
+Handle: RePEc:crs:wpaper:2021-21
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Olivier Gossner
+Author-Email: olivier.gossner@polytechnique.edu
+Author-Workplace-Name: CNRS-CREST, Ecole Polytechnique and London School of Economics
+Author-Name: Michael Florig
+Author-Email: michael@florig.net
+Author-Workplace-Name: Economics Department, Ecole Polytechnique
+Title: Market equilibrium with management costs and implications for insurance accounting
+Abstract: We study a general equilibrium model with uncertainty where agents incur costs for managing a risky assets. The equilibrium price, as characterized via a (risk neutral) probability measure on the state space is employed for valuation in several regulatory accounting regimes such as Solvency II for the European Economic Area, SST for Switzerland, BSCR for Bermuda and going forward under IFRS17. We find that the valuation approach used in practice under these accounting regimes is missing a correction term by ignoring that not only the insurance business to be valued is incurring investment management costs, but also other insurers, and more generally market participants as well are incurring such costs. For insurers subject to Solvency II regulation, we estimate the value of the correction term to be of the order of € 150 billion or 2% of insurer's investments.
+Classification-JEL:
+Keywords:
+Length: 17 pages
+Creation-Date: 2021-11-14
+Number: 2021-22
+File-URL: https://crest.science/RePEc/wpstorage/2021-22.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 585721 bytes
+Handle: RePEc:crs:wpaper:2021-22

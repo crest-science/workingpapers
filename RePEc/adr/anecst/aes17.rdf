@@ -1,0 +1,116 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Luc Arrondel
+Author-Name: André Masson
+Title: Hypothèse du cycle de vie, diversification et composition du patrimoine: France 1986
+Handle: RePEc:adr:anecst:y:1990:i:17:p:1-45
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 1-45
+File-URL: http://www.jstor.org/stable/20075771
+File-Format: text/html
+Abstract: This paper proposes different tests of the life cycle hypothesis, concerning the determinants of household portfolio choices. The theoretical approach is based upon the intertemporal portfolio choice model and focuses on market imperfections and the following duality of needs: lifecycle consumption vs. bequest or other wealth holding motives. Data come from the cross-sectional INSEE survey "Actifs financiers" of 1986. The econometric and statistical analysis notably reveals the predominant role of the level of wealth on portfolio diversification and the existence of life cycle effects on the ownership of given assets. Finally, a study of the simultaneous ownership of assets leads to a sketchy typology of the households according to the combination of assets held.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pierre-André Chiappori
+Author-Name: Ines Macho-Stadler
+Title: Contrats de travail répétés: le rôle de la mémoire
+Handle: RePEc:adr:anecst:y:1990:i:17:p:47-70
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 47-70
+File-URL: http://www.jstor.org/stable/20075772
+File-Format: text/html
+Abstract: We consider a repeated moral hazard model. We make two assumptions, which are specific of labor markets (no-commitment from the agent, accumulation of human capital). The optimal contract may be with or without memory, depending on parameters. In particular, there is no memory for "high enough" reservation utilities.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Dominique Lacaze
+Title: Optimisation du système productif et calcul de prix fictifs
+Handle: RePEc:adr:anecst:y:1990:i:17:p:71-95
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 71-95
+File-URL: http://www.jstor.org/stable/20075773
+File-Format: text/html
+Abstract: In this paper, we define, for an open economy, optimization models which allow the numerical determination of an equilibrium shadow price system. Our modelization, albeit minimal, is efficient due to certain specific features: first, separating between old and new capital each with a specific remuneration mechanism; second, fixing exogeneously the wage rate by variation of employment; third, using data extracted from econometric models. The derived shadow prices are within reasonnable margins with some exceptions. By comparison to an econometric determination, price differentials result here essentially from profit setting mechanisms, especially in sectors where prices are controlled.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Pierre Laffargue
+Title: Résolution d'un modèle macroéconomique avec anticipations rationnelles
+Handle: RePEc:adr:anecst:y:1990:i:17:p:97-119
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 97-119
+File-URL: http://www.jstor.org/stable/20075774
+File-Format: text/html
+Abstract: The simulation of a model with rational expectations requires the solution of a system of difference equations with initial and terminal conditions over an infinite time period. This paper first considers the linear case and investigates the kind of errors which result from the substitution of a finite horizon to the infinite one. The results which are found are applied to the evaluation of the various methods of choice of this horizon and the terminal conditions which are related to it, when the model is nonlinear. Then the paper gives a short review of the methods of simulation which are currently used in macroeconomics. Finally it presents a method of relaxation which has not been used yet in economics: this method rests upon the algorithm of Newton-Raphson and the triangulation of a large matrix by Gauss' elimination.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Guy Devezeaux De Lavergne
+Author-Name: Marc Ivaldi
+Author-Name: Norbert Ladoux
+Title: La forme flexible de Fourier: une évaluation sur données macroéconomiques
+Handle: RePEc:adr:anecst:y:1990:i:17:p:121-144
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 121-144
+File-URL: http://www.jstor.org/stable/20075775
+File-Format: text/html
+Abstract: We estimate Translog and Fourier forms for three sectors of the French economy. The hypothesis that the former can be reduced to the latter is highly rejected. We show that the hypothesis of an endogenous technical change drops the autocorrelation of the disturbances in the Fourier case only. Finally we compute asymptotic confidence intervals of the elasticities of substitution for each year of our sample. Contrary to the Translog case, the results confirm that the evolutions of the Fourier elasticities have an economic sense.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pierre Claverie
+Author-Name: Daniel Szpiro
+Author-Name: Richard Topol
+Title: Identification des modèles à fonction de transfert: la méthode Padé-transformée en Z
+Handle: RePEc:adr:anecst:y:1990:i:17:p:145-161
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 145-161
+File-URL: http://www.jstor.org/stable/20075776
+File-Format: text/html
+Abstract: We present and discuss the padé z-transform method for the identification of a transfer function model; an application is given with the geometric lag model, the ratios of which can be real and/or complex numbers. The method consists first in considering the z-transform of the transfer function model, which is numerically calculated by a Taylor expansion about a point ?? which can be equal to, or different from, zero. By contrast, the Box and Jenkins, Corner, and Lii methods rely on the implicit ??. An advantage of the method is this new degree of freedom which may improve the accuracy of the results. Second, to identify and estimate the model, this z-transform is analyzed by the use of the padé approximant technique: namely the search of a bloc of stable padé approximants. If the transfer function is rational, then the degrees and the coefficients of the polynomials are obtained. In the case of a lag distribution which is a linear combination of elementary geometric distributions, of the method gives estimates of the number of elementary distributions, of the corresponding ratios and coefficients: the functional form of the lag distribution is fully identified and estimated. Monte Carlo simulations are run to check the limits and qualities of the method : satisfactory results are obtained, with a better accuracy for choice  different from zero.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Gouriéroux
+Author-Name: Irina Peaucelle
+Title: Hétérogénéité - 1. Etude des biais d'estimation dans le cas linéaire
+Handle: RePEc:adr:anecst:y:1990:i:17:p:163-183
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 163-183
+File-URL: http://www.jstor.org/stable/20075777
+File-Format: text/html
+Abstract: In the case of panel data, the introduced explanatory variables are often not sufficient for describing all the individual caracteristics and it may be useful to consider relations with individual varying coefficients. When this heterogeneity is even partially omitted, the estimated parameters may or not have some interpretations in terms of the associated disaggregated parameters. In this paper we analyse the existence and the importance of heterogeneity biases for linear models.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Gouriéroux
+Title: Hétérogénéité - 2. Etude des biais de représentativité (sous l'hypothèse d'exogénéité faible)
+Handle: RePEc:adr:anecst:y:1990:i:17:p:185-204
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 185-204
+File-URL: http://www.jstor.org/stable/20075778
+File-Format: text/html
+Abstract: In microeconomic, the individual differences are taken into account by the introduction of explanatory variables but also by means of the parameters of interest. This parameter of heterogeneity is in general described by the p.d.f. of the parameter among the individuals (heterogeneity distribution) and it is often assumed that it is independent on the values of the explanatory variables (Assumption of weak exogeneity). Then we replace the initial disaggregate model by the model integrated with respect to the heterogeneity distribution (The so-called representative model). The aim of this paper is to discuss the biases, which are consequences of a direct use of the representative model, as if heterogeneity was absent. We establish in particular that this usual practice leads to an overestimation of the substitution phenomenas in consumption or production models, to an overestimation of the effect of technical progress. On the other hand the biases may be neglected if we are interested in determining cost functions.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Theo Dijkstra
+Author-Name: Tom Wansbeek
+Title: Comment on 'Instrumental Variables and Maximum Likelihood'
+Handle: RePEc:adr:anecst:y:1990:i:17:p:205-209
+Journal: Annals Of Economics and Statistics
+Year: 1990
+Issue: 17
+Pages: 205-209
+File-URL: http://www.jstor.org/stable/20075779
+File-Format: text/html
+Abstract: Holly and Magnus [1988] show that the IV estimator in a linear equation is asymptotically as efficient as the ML estimator in the model that is obtained by "completing" this equation to a complete equations system. Their proof is long and involves many matrix manipulations. A simpler approach is provided here.
+

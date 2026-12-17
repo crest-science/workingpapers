@@ -1,0 +1,135 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Éric Jondeau
+Author-Name: Roland Ricart
+Title: La théorie des anticipations de la structure par terme : test à partir de titres publics français
+Handle: RePEc:adr:anecst:y:1998:i:52:p:1-22
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 1-22
+File-URL: http://www.jstor.org/stable/20076149
+File-Format: text/html
+Abstract: This paper focuses on the expectations hypothesis of the term structure on long-term government bonds. Adopting the approach proposed by Campbell and Shiller [1991], we obtain ambiguous results, similar to the puzzle highlighted by these authors with US data. Analyzing stationarity of excess returns and error-correction models gives more details on these results: the expectations hypothesis is broadly accepted when holding returns are considered whereas it is systematically rejected for rollover returns.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: François Longin
+Title: Value at Risk : Une nouvelle approche fondée sur les valeurs extrêmes
+Handle: RePEc:adr:anecst:y:1998:i:52:p:23-51
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 23-51
+File-URL: http://www.jstor.org/stable/20076150
+File-Format: text/html
+Abstract: This paper presents extreme value theory and its application to the computation of the value at risk of a position. This statistical theory allows quantification of the behavior of extreme moveme nts in prices and rates such that a new measure for catastrophe or bankruptcy risk can be defined. Empirically, it is shown that the Fréchet distribution models this type of movement well. Extreme movements are associated with both little tremors like market adjustments or corrections during ordinary periods, and also earthquake-like stock market crashes, bond market collapses or foreign exchange crises observed during extraordinary periods. The approach based on extreme values then covers market conditions ranging from the usual environemnt considered by the existing VaR methods to the financial crises which are the focus of stress testing. The approach based on extreme values is then applied to a position in the French stock market using extreme value theory which characterizes the limit distribution of extreme returns. This method is then compared to different methods of the traditional approach which describe the statistical behavior of all returns (the historic distribution, the normal distribution and conditional processes like the GARCH process or the exponential weighted moving average used in RiskMetrics(tm) used to describe the variance). These empirical results allow to evaluate the French regulation on market risks.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Fabienne Rosenwald
+Title: L'influence des montants émis sur le taux des certificats de dépôts
+Handle: RePEc:adr:anecst:y:1998:i:52:p:53-76
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 53-76
+File-URL: http://www.jstor.org/stable/20076151
+File-Format: text/html
+Abstract: In order to understand the transmission mechanism of different shocks we need to know whether the supply of CDs (certificates of deposits) available to any bank is perfectly elastic at the current rate, i.e. whether a bank can issue as many CDs as it wants without paying any premium. In this paper we use data on the French CDs market in order to study the sensibility of the CD's rate to the amount issued. We use data on the CDs issued by 400 banks during 38 months. The estimation of the elasticity of the CD's rate to the amount issued is then based on Panel data. It has to take into account the endogeneity of the regressor and possible selection biases (some banks do not issue CDs every month). So the model is estimated in first differences by using instrumental variables and GMM (generalized method of moments). The estimation reveals a significant elasticity of the rate to the issued amount, but this elasticity is economically relatively weak.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Basil A. Dalamagas
+Title: Testing the Validity of the Laffer-Curve Hypothesis
+Handle: RePEc:adr:anecst:y:1998:i:52:p:77-102
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 77-102
+File-URL: http://www.jstor.org/stable/20076152
+File-Format: text/html
+Abstract: In a simple macromodel of endogenous growth for 13 OECD countries, the effects of deficit financed tax cuts on output and tax revenue are examined and certain widely assumed properties of the Laffer curve are shown to hold for a portion only of the sample countries. The shape of the Laffer curve is shown to be closely associated with both the theoretical underpinnings of the crowding out hypothesis and the literature on the disincentive effects of taxation; i.e., a permanent reduction in average tax rate is strong enough (insufficient) to allow the government debt to be paid off in the long run without the need for subsequent tax increases mainly in highly taxed economies (economies with crowding out performance).
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Daniel Laskar
+Title: Coopération monétaire partielle
+Handle: RePEc:adr:anecst:y:1998:i:52:p:103-136
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 103-136
+File-URL: http://www.jstor.org/stable/20076153
+File-Format: text/html
+Abstract: The paper extends Rogoff's argument on counterproductive international monetary cooperation to the case of more than two countries and underlines that it can lead to an argument in favor of a partial monetary cooperation, i.e. between only a subset of countries. First, in a n-country model where each cooperative bloc contains the same number of countries, it is shown that partial cooperation realizes a trade-off between the cost of increased expected inflation and the gain of a better response to shocks. Second, in the three-country case, where the core is taken as the solution concept, it is also shown that "free riding" is being facilitated.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Eric Giraud-Heraud
+Author-Name: Hakim Hammoudi
+Author-Name: Alessandra Schiavina
+Title: Capital humain, mobilité du capital et commerce international
+Handle: RePEc:adr:anecst:y:1998:i:52:p:137-161
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 137-161
+File-URL: http://www.jstor.org/stable/20076154
+File-Format: text/html
+Abstract: We propose an analysis of international competion where a limited number of countries decide to cooperate on exchanges of an homogeneous good. We explain the reasons why such an agreement can be sustainable only if the cartel set up an importation tarif. However, the cartellisation, even with this trade restriction, improve the surplus of outside countries. We conclude the paper by an illustration with the Common Agricultural Policy within the European Union.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pierre Villa
+Title: Union douanière et coordination des échanges
+Handle: RePEc:adr:anecst:y:1998:i:52:p:163-201
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 163-201
+File-URL: http://www.jstor.org/stable/20076155
+File-Format: text/html
+Abstract: The outsourcing of activities have been taking a peculiar shape recently. Human capital has remote control of the factories which are produced according to the local technology, and it defines the home technology in which it commits these factories and is committed itself. We introduce this idea in a hierarchical model of international trade with two countries, three factors and two final goods: the traditional one produced with labour and capital and the modern one produced with a non traded intermediate good and human capital. Usual statements in international economics are modified because of three properties: (1) physical capital movements are complementary to the outsourcing of human capital; (2) the outsourcing of human capital can reverse the direction of the trade stream (3) welfare is related to a "subrogate" trade, which is obtained in reallocating production to countries according to their factor endowments.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pascal Belan
+Title: Transferts intergénérationnels : étude dans une petite économie ouverte
+Handle: RePEc:adr:anecst:y:1998:i:52:p:203-223
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 203-223
+File-URL: http://www.jstor.org/stable/20076156
+File-Format: text/html
+Abstract: We consider an overlapping generations model of small open economy with Harrod neutral technical progress. If the interest rate is less than the growth rate, intergenerational public transfers increase welfare of some generations and reduce welfare of others. Then, we consider a central planner who maximises an intertemporal social welfare function defined as a discounted sum of generational utilities. In many cases, the optimal path entails a new repartition of technical progress between generations. More precisely, the optimal growth rate of consumptions could be higher or lower than technical progress growth rate. If it's lower, first generations benefits of a technical progress that occurs in the future. This entails an important borrowing which have to be returned by transfers from the young to the old. These transfers grow permanently and, in long run, become higher than wages. On the other hand, if optimal consumptions and technical progress growth rates are equal, intergenerational transfers that allow a decentralization of the optimal path can be from the young to the old or the old to the young.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Luc Schneider
+Title: Transition et stabilité politique d'un système redistributif
+Handle: RePEc:adr:anecst:y:1998:i:52:p:225-247
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 225-247
+File-URL: http://www.jstor.org/stable/20076157
+File-Format: text/html
+Abstract: In a simple overlapping generation model, transitional effects play a crucial part in the way a democracy chooses its level of income redistribution. This may explain some apparent inconsistencies such as policy reversals, long lasting instability, or overstability of suboptimal systems. Stable tax systems are almost always suboptimal. We also find that a democracy may exhibit a bias toward redistributional extremism.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Xavier Fairise
+Title: Dynamique comparative et substitution intertemporelle. Une analyse dans les modèles de cycle de vie et d'équilibre intertemporel
+Handle: RePEc:adr:anecst:y:1998:i:52:p:249-281
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 249-281
+File-URL: http://www.jstor.org/stable/20076158
+File-Format: text/html
+Abstract: The aim of this article is to characterize the intertemporal substitution effects in the dynamical general equilibrium framework of the canonical real business cycle model. Precisely, we propose to extend the Lambda constant comparative dynamic results of the life cycle literature to a general equilibrium framework. This allows us to determine to what extent the frischian labor supply elasticity (the effect of a wage variation on the labor supply, the marginal utility of wealth Lambda being constant) used to characterize the intertemporal substitution effect in life cycle models also characterizes such an effect in real business cycle models.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Myriam Zamiti
+Title: Composition optimale du panier de devises dans un contexte de flottement généralisé
+Handle: RePEc:adr:anecst:y:1998:i:52:p:283-292
+Journal: Annals Of Economics and Statistics
+Year: 1998
+Issue: 52
+Pages: 283-292
+File-URL: http://www.jstor.org/stable/20076159
+File-Format: text/html
+Abstract: If a small country chooses to peg its exchange rate against some weighted average of foreign currencies -- a currency basket, the question immediately arises as to how should these weights be chosen. To analyse this problem requires the introduction of some optimality criteria which we take to be the stabilization of the elasticity-weighted real effective exchange rate about its equilibrium. The analysis is based on the work of Lipschitz and Sundararajan (1980). However, we revise and extend their analysis by taking into account the effects of some correlations between exchange rate and price movements which have been ignored.
+

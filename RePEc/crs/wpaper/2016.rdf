@@ -1,0 +1,996 @@
+﻿Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Yang Lu 
+Author-Name-First: Yang 
+Author-Name-Last: Lu 
+Author-Email: luyang000278@gmail.com 
+Author-Workplace-Name: Aix-Marseille University 
+Title: A Flexible State-Space Model with Application to Stochastic Volatility 
+Abstract: We introduce a general state-space (or latent factor) model for time series and panel data. The state process has a polynomial expansion based dynamics that can approximate any Markov dynamics arbitrarily well, and has a latent, endogenous switching regime interpretation. The resulting state-space model is associated with simulation-free, recursive formulas for prediction and  ltering, as well as the maximum composite likelihood estimation method, with an extremely low computational cost. When applied to the stochastic volatility (SV) of asset returns, the model can capture, in a uni ed framework, stylized facts such as heavy tailed return, volatility feedback, as well as time irreversibility. The methodology is illustrated using Apple stock return data, which con rms the improvement of our model with respect to a benchmark SV model. 
+Length: 52 
+Creation-Date: 2016-11 
+File-URL: https://crest.science/RePEc/wpstorage/2016-39.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-39 
+Classification-JEL: C32, C14 
+Keywords: Endogenous regime switching, polynomial expansion, composite likelihood, time irreversibility, volatility feedback, copula.
+Handle: RePEc:crs:wpaper:2016-39
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Dominique Joye 
+Author-Name-First: Dominique 
+Author-Name-Last: Joye 
+Author-Email:  
+Author-Name: Gunn Elisabeth Birkelund 
+Author-Name-First: Gunn Elisabeth 
+Author-Name-Last: Birkelund 
+Author-Email:  
+Author-Name: Yannick Lemel 
+Author-Name-First: Yannick 
+Author-Name-Last: Lemel 
+Author-Email:  
+Title: Travelling with Albert Gi? Comparing Nominal, Ordinal and Interval Approaches in Comparative Studies of Social and Cultural Spaces 
+Abstract: In this paper we re-introduce the Gi?-framework which allows us to compare different methodological designs applied to the same data. Our empirical case is based on Pierre Bourdieu’s homology hypothesis, developed in " La Distinction" , postulating a correspondence between a " social space" (defined by variables describing economic and cultural capital) and a "cultural space" (defined by variables describing cultural preferences and tastes).Using data from three countries, France, as in " La Distinction," and Norway and Switzerland as contrasting countries, we evaluate the strength of the relationship between social and cultural spaces.. Substantially, we ?nd that the structures in the three countries share a lot of similarities. Methodologically, we test the impact of the level of measurement attributed to the variables, from interval to nominal, to see which measurement properties are the most important in the models used. We also question the established research praxis on the direction of the analyses of the relationship b etween cultural and social spaces: Instead of regarding one of these spaces as the " target" – we prefer, in line with the idea of homology, to consider symmetry between these spaces, using canonical correlation analysis. In other words, we discuss how far methodology and measurement matter when discussing social and cultural spaces. 
+Length: 31 
+Creation-Date: 2016-08 
+File-URL: https://crest.science/RePEc/wpstorage/2016-38.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-38 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2016-38
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Klenio Barbosa 
+Author-Name-First: Klenio 
+Author-Name-Last: Barbosa 
+Author-Email: klenio.barbosa@fgv.br 
+Author-Workplace-Name: Sao Paulo School of Economics, FGV 
+Author-Name: Pierre Boyer 
+Author-Name-First: Pierre 
+Author-Name-Last: Boyer 
+Author-Email: pierre.boyer@polytechnique.edu 
+Author-Workplace-Name: CREST, Ecole Polytechnique, Université Paris Saclay 
+Title: Discrimination in Dynamic Procurement Design with Learning-by-doing 
+Abstract: We study the long-run impact of procurement discrimination on market structure and future competition in industries where learning-by-doing makes incumbent  firms more efficient over time. We consider a sequential procurement design problem in which local and global  firms compete for public good provision. Both  firms benefit from learningby-doing if they provide the public good in the previous period, but global  firms only may be able to transfer learning-by-doing from different markets. We show when the optimal procurement has to be biased in favor of the local  firm even when all  firms are symmetric with respect to their initial cost distribution. 
+Length: 50 
+Creation-Date: 2016-11 
+File-URL: https://crest.science/RePEc/wpstorage/2016-37.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-37 
+Classification-JEL:  
+Keywords: Discrimination; Dynamic Procurement; Local versus Global Firms; Learningby-doing
+Handle: RePEc:crs:wpaper:2016-37
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Pierre-Philippe Combes 
+Author-Name-First: Pierre-Philippe 
+Author-Name-Last: Combes 
+Author-Email: ppcombes@gmail.com 
+Author-Workplace-Name: Aix-Marseille University, CNRS, EHESS 
+Author-Name: Benoît Schmutz 
+Author-Name-First: Benoît 
+Author-Name-Last: Schmutz 
+Author-Email: benoit.schmutz@howard.edu 
+Author-Workplace-Name: Aix-Marseille University, CNRS, EHESS 
+Author-Name: Bruno Decreuse 
+Author-Name-First: Bruno 
+Author-Name-Last: Decreuse 
+Author-Email: decreuse@univ-amu.fr 
+Author-Workplace-Name: CREST, Howard University 
+Author-Name: Alain Trannoy 
+Author-Name-First: Alain 
+Author-Name-Last: Trannoy 
+Author-Email: alain.trannoy@univ-amu.fr 
+Author-Workplace-Name: Aix-Marseille University, CNRS, EHESS 
+Title: Neighbor Discrimination Theory and evidence from the French rental market 
+Abstract: This paper describes a novel concept of customer discrimination in the housing market, neighbor discrimination. We build up a matching model with ethnic externalities where landlords differ in the number of apartments they own within the same building. Larger landlords discriminate more often only if some tenants are prejudiced against the minority group. Testing the null hypothesis whereby minority tenants are equally likely to have a large landlord provides a natural test for the existence of neighbor discrimination. In an empirical application, we show that this null hypothesis is rejected for African immigrants in the French private rental market. We then show that the local proportion of large landlords is positively correlated with African tenants’ probability of being con?ned to public housing projects, whereas this is not the case of other demographic groups. 
+Length: 55 
+Creation-Date: 2016-10 
+File-URL: https://crest.science/RePEc/wpstorage/2016-36.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-36 
+Classification-JEL: R21, J71 
+Keywords: Customer Discrimination, Matching frictions, Neighborhood Externalities, Housing Market
+Handle: RePEc:crs:wpaper:2016-36
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: ENSAE-CREST 
+Author-Name: Clément Florentin 
+Author-Name-First: Clément 
+Author-Name-Last: Florentin 
+Author-Email: clement.florentin@ensae.fr 
+Author-Workplace-Name: ENSAE 
+Title: Multi-factor Granularity Adjustments for Market and Counterparty Risks 
+Abstract: We propose several multi-factor families of models for large portfolios of ?nancial assets. The goal is to evaluate their market risk and/or their counterparty risk quantitatively. Explicit closed-form formulas of granularity adjustments are provided, to approximate their value-at-risks. We prove the relevance of such analytic approximations through simulations. 
+Length: 33 
+Creation-Date: 2016-10 
+File-URL: https://crest.science/RePEc/wpstorage/2016-35.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-35 
+Classification-JEL:  
+Keywords: Granularity adjustments, value-at-risk, counterparty risk, market risk, elliptical distributions.
+Handle: RePEc:crs:wpaper:2016-35
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: ENSAE-CREST 
+Author-Name: Olivier Guéant 
+Author-Name-First: Olivier 
+Author-Name-Last: Guéant 
+Author-Email: olivier.gueant@ensae.fr 
+Author-Workplace-Name: ENSAE-CREST 
+Author-Name: Jiang Pu 
+Author-Name-First: Jiang 
+Author-Name-Last: Pu 
+Author-Email:  
+Author-Workplace-Name: LPMA, Université Paris-Diderot 
+Title: The behavior of dealers and clients on the European corporate bond market: the case of Multi-Dealer-to-Client platforms 
+Abstract: For the last two decades, most  nancial markets have undergone an evolution toward electroni cation. The market for corporate bonds is one of the last ma jor  nancial markets to follow this unavoidable path. Traditionally quote-driven ( i.e., dealer-driven) rather than order-driven, the market for corporate bonds is still mainly dominated by voice trading, but a lot of electronic platforms have emerged. These electronic platforms make it possible for buy-side agents to simultaneously request several dealers for quotes, or even directly trade with other buy-siders. The research presented in this article is based on a large proprietary database of requests for quotes (RFQ) sent, through the multi-dealer-to-client (MD2C) platform operated by Bloomberg Fixed Income Trading, to one of the ma jor liquidity providers in European corporate bonds. Our goal is (i) to model the RFQ process on these platforms and the resulting competition between dealers, and (ii) to use our model in order to implicit from the RFQ database the behavior of both dealers and clients on MD2C platforms. 
+Length: 34 
+Creation-Date: 2016-10 
+File-URL: https://crest.science/RePEc/wpstorage/2016-34.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-34 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2016-34
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Eric Renault 
+Author-Name-First: Eric 
+Author-Name-Last: Renault 
+Author-Email: Eric_Renault@brown.edu 
+Author-Workplace-Name: Brown University 
+Title: Consistent Pseudo-Maximum Likelihood Estimators 
+Abstract: This paper provides an updated survey of the literature on consistent pseudo maximum likelihood (PML) estimators. We emphasize the role of the white noise assumptions on the set of pseudo distributions leading to consistent estimators. Stronger these assumptions, larger the set of consistent PML estimators. We also illustrate the importance of these PML approaches in big data environment.
+The development of the literature on PML estimators would not have been so e cient without the modern proof of consistency of extremum estimators introduced at the end of the sixties by Jennrich and Malinvaud. We also discuss this proof and replace it in an historical perspective. 
+Length: 42 
+Creation-Date: 2016-09 
+File-URL: https://crest.science/RePEc/wpstorage/2016-33.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-33 
+Classification-JEL:  
+Keywords: Pseudo-Likelihood, Composite Pseudo-Likelihood, Consistency, Big Data, ARCH Model, Normalized Data, Lie Group.
+Handle: RePEc:crs:wpaper:2016-33
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST,Banque de France 
+Title: Composite Indirect Inference with Application to Corporate Risks 
+Abstract: It is frequent to deal with parametric models which are di cult to analyze, due to the large number of data and/or parameters, complicated nonlinearities, or unobservable variables. The aim of this paper is to explain how to analyze such models by means of a set of simpli ed models, called instrumental models, and how to combine these instrumental models in an optimal way. In this respect our paper provides a bridge between the econometric literature on indirect inference and the statistical literature on composite likelihood. The composite indirect inference principle is illustrated by an application to the analysis of corporate risks. 
+Length: 35 
+Creation-Date: 2016-10 
+File-URL: https://crest.science/RePEc/wpstorage/2016-32.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-32 
+Classification-JEL:  
+Keywords: Indirect Inference, Composite Likelihood, Instrumental Model, Pseudo Maximum Likelihood, Yule-Walker Equation, Corporate Risk, Basel Regulation, Asymptotic Single Risk Factor.
+Handle: RePEc:crs:wpaper:2016-32
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Author-Name: Joann Jasiak 
+Author-Name-First: Joann 
+Author-Name-Last: Jasiak 
+Author-Email: jasiakj@yorku.ca 
+Author-Workplace-Name: York University 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Stationary Bubble Equilibria in Rational Expectation Models 
+Abstract: A linear rational expectation model with current expectations can admit a unique linear stationary dynamic equilibrium for a set of specific parameter values. This paper shows that a multiplicity of stationary dynamic equilibria may arise due to the existence of nonlinear stationary equilibria. These nonlinear equilibria can display bubbles and/or volatility induced mean reversion, consistently with the self-fulfilling prophecies that characterize the rational expectation equilibria. The stationary nonlinear dynamic equilibria require a revised approach in the identification issue, in the impulse response analysis in rational expectation models, or in the test of the present value model that are also discussed in this paper. 
+Length: 100 
+Creation-Date: 2016-10 
+File-URL: https://crest.science/RePEc/wpstorage/2016-31.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-31 
+Classification-JEL:  
+Keywords: Rational Expectation, Equilibrium, Stationary Martingale, Speculative Bubble, Volatility Induced Mean-Reversion, Stochastic Economy, Transversality Condition, Identi cation, Present Value Model.
+Handle: RePEc:crs:wpaper:2016-31
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Ivaylo Petev
+Author-Name-First: Ivaylo
+Author-Name-Last: Petev 
+Author-Email: Ivaylo.petev@ensae.fr
+Author-Workplace-Name: CREST, CNRS, ENSAE, Université Paris-Saclay
+Author-Name: Philippe Coulangeon
+Author-Name-First: Philippe
+Author-Name-Last: Coulangeon
+Author-Email: philippe.coulangeon@sciencespo.fr
+Author-Workplace-Name: OSC, CNRS, Sciences Po 
+Title: Greening lifestyles with good intentions: Cross-country evidence on the association between intention to act and environmentally significant actions 
+Abstract: In a context of heightened awareness of the dangers of climate change, the environmental impact of contemporary lifestyles has come under increasing scrutiny. Previous research has built solid evidence on the considerable potential individuals possess to intervene, their widespread willingness to do so but also the sizeable barriers they face to reduce their environmental footprint. In this study we investigate whether pro-environmental attitudes can serve as potent drivers of individual actions with consequential environmental impact. Bridging across work in several disciplines, we address directly the association between intent to act and a range of actions and scale up the analysis to a cross-country setting using European Union data and multilevel latent class models. We find a strong, positive association which holds beyond standard sociodemographic and country-level controls. We interpret the robustness of the intent-actions association as a positive signal on its likelihood to foster behavioral change with high environmental impact. A country's economic development and affluence affect the association whereas sociodemographic differences exhibit considerable variability on both intent and actions and are generally contingent on contextual factors. This, we argue, is evidence of the limits of mitigation strategies that focus exclusively on behavioral change without consideration of countrylevel characteristics. 
+Length: 39
+Creation-Date: 2016-09
+File-URL: https://crest.science/RePEc/wpstorage/2016-30.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-30 
+Classification-JEL:
+Keywords: attitudes, actions, environmentalism, multilevel models, cross-country data
+Handle: RePEc:crs:wpaper:2016-30
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Benoît Schmutz
+Author-Name-First: Benoît
+Author-Name-Last: Schmutz
+Author-Email: benoit.schmutz@howard.edu
+Author-Workplace-Name: Howard University and CREST
+Author-Name: Modibo Sidibé
+Author-Name-First: Modibo
+Author-Name-Last: Sidibé
+Author-Email: modibo.sidibe@duke.edu
+Author-Workplace-Name: Duke University and CREST
+Title: Frictional spatial equilibrium
+Abstract: We study the properties of spatial equilibrium in an economy where locations have heterogeneous endowments and the labour market is subject to matching frictions. Both workers and firms make endogenous location decisions, which, in turn, determine the spatial distribution of unemployment, wage and firm density, as well as city population. We explain why diverse urban configurations may coexist in a country without any impediment to labour mobility, and in particular, why homogeneous workers, free to move at will, may be subject to spatial stickiness while welfare is not equalized across space. We also introduce a typology of cities based on the productivity of their local amenities, which describes the comovement of local economic outcomes and we show that the introduction of commercial real estate induces an asymmetry between urban decline and urban growth. Positive (negative) productivity shocks are more (less) likely to increase (decrease) population than rent, rent than wages, and wages than employment.
+Length: 20
+Creation-Date: 2016-09
+File-URL: https://crest.science/RePEc/wpstorage/2016-29.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-29
+Classification-JEL: J61, R12
+Keywords: amenities, search frictions, spatial equilibrium.
+Handle: RePEc:crs:wpaper:2016-29
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Abel François 
+Author-Name-First: Abel 
+Author-Name-Last: François 
+Author-Email: abel.francois@univ-lille1.fr 
+Author-Workplace-Name: University of Lille 1, Télécom ParisTech 
+Author-Name: Michael Visser 
+Author-Name-First: Michael 
+Author-Name-Last: Visser 
+Author-Email: michael.visser@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, CRED 
+Author-Name: Lionel WILNER 
+Author-Name-First: Lionel 
+Author-Name-Last: Wilner 
+Author-Email: lionel.wilner@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE 
+Title: Campaign spending and legislative election outcomes: Exploiting the French political financing reforms of the mid-1990s 
+Abstract: This paper studies the impact of campaign spending on votes in French legislative elections. We exploit the political  nancing reforms which were adopted in France in the mid-1990s. Under the new laws, spending limits were reduced, legal persons were no longer allowed to  finance candidates, and the maximal amount of personal expenditures reimbursed by the State was augmented. We have data on two consecutive elections (one before and one after the reforms) and focus on candidates who competed in both of them. We find that the difference in candidates' campaign expenses across elections is strongly affected by the reforms. We then estimate a structural vote equation using panel data to control for unobserved characteristics of candidates. Spending has a statistically signi cant effect, but only for challengers. 
+Length: 36 
+Creation-Date: 2016-08 
+File-URL: https://crest.science/RePEc/wpstorage/2016-28.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-28 
+Classification-JEL: C23, D72 
+Keywords: Campaign Spending; Elections; Political Financing Reforms
+Handle: RePEc:crs:wpaper:2016-28
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Alessandro Iaria 
+Author-Name-First: Alessandro 
+Author-Name-Last: Iaria 
+Author-Email: Alessandro.iaria@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE 
+Author-Name: Fabian Waldinger 
+Author-Name-First: Fabian 
+Author-Name-Last: Waldinger 
+Author-Email: f.waldinger@lse.ac.uk
+Author-Workplace-Name: University of Warwick 
+Title: Frontier Knowledge and the Creation of Ideas: Evidence from the Collapse of International Science in the Wake of World War I 
+Abstract: We quantify how access to frontier knowledge a effects the creation of ideas. We show that citing frontier knowledge is correlated with producing high-quality papers. Because this correlation may be driven by unobserved factors, we identify the causal effect of frontier knowledge by analyzing a sudden collapse of international scientific cooperation. We show that World War I and the subsequent boycott against Central scientists severely reduced the dissemination of international knowledge, including knowledge at the scientific frontier. We then estimate how the reduction of international knowledge  flows affected the productivity of scientists. Specifically, we compare productivity changes for scientists who relied on frontier knowledge from abroad, to changes for scientists who relied on frontier knowledge from home. After 1914, scientists who relied on frontier knowledge from abroad published fewer papers in top science journals and produced less Nobel Prize-nominated research. Our results indicate that access to the very best research, the top 1%, is essential for scientific progress. 
+Length: 75 
+Creation-Date: 2016-08 
+File-URL: https://crest.science/RePEc/wpstorage/2016-27.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-27 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2016-27
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Linnemer
+Author-Name-First: Laurent
+Author-Name-Last: Linnemer
+Author-Email: laurent.linnemer@ensae.fr
+Author-Workplace-Name: CREST (ENSAE)
+Author-Name: Michael Visser
+Author-Name-First: Michael
+Author-Name-Last: Visser
+Author-Email: michael.visser@ensae.fr
+Author-Workplace-Name: CREST (ENSAE) and CRED-University of Paris 2
+Title: The Most Cited Articles from the Top-5 Journals (1991-2015)
+Abstract: This report documents what are the most cited articles published in the top-5 economics journals during the period 1991-2015. EconLit is used to collect bibliographic information about these articles, and we gathered yearly citations for each paper through the Web of Science database. We present different sorts of citation lists. Our most basic one ranks articles on the basis of the cumulated number of citations received between year of publication and 2015. To facilitate the comparison of articles of different ages, we also consider rankings by subperiods, and on the basis of normalized citations per year. Finally we report lists by field of economic research, as defined by the JEL codes of the papers. The report contains Internet links to all articles, allowing an easy and direct access to arguably the most influential economics literature published in the last 25 years.
+Length: 39
+Creation-Date: 2016-07 
+File-URL: https://crest.science/RePEc/wpstorage/2016-26.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-26 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2016-26
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Ineke Nagel 
+Author-Name-First: Ineke 
+Author-Name-Last: Nagel 
+Author-Email: f.a.nagel@vu.nl 
+Author-Workplace-Name: Faculty of Social Sciences in Amsterdam 
+Author-Name: Yannick Lemel 
+Author-Name-First: Yannick 
+Author-Name-Last: Lemel 
+Author-Email: lemel@ense.fr 
+Author-Workplace-Name: CREST, GEMASS 
+Title: The Effects of Parents’ Lifestyle on Their Children’s Status Attainment and Lifestyle in the Netherlands 
+Abstract: According to the French sociologist Pierre Bourdieu, parents transmit the taste patterns and lifestyle of their social status group to their children. These taste patterns and lifestyles are assumed to support or to frustrate them in their career and in the maintenance of their social position in their further life course. Therefore, the lifestyle of the parents would strongly contribute to the persistence of social inequality.
+In this paper, we examine to what extent parents have affected the status attainment of their adult children through the cultural and economic dimensions of their lifestyle when their child was growing up, and to what extent they actually have passed their lifestyle on to their adult children. We also examine whether the reproduction process occurs more strongly in the cultural or in the economic dimension of social stratification. The data, collected in 2000, refer to a sample of 399 young Dutch adults aged between 20 and 40 who have been interviewed on a broad range of lifestyle characteristics derived from Bourdieu’s book ‘Distinction’. Also their parents have reported independently on the lifestyle in the parental family at the time their child was around 12 years of age. The data on both parents and their grown-up children offer a unique opportunity to study the role of lifestyles in the intergenerational reproduction of social inequalities.
+We conclude that parents pass their lifestyle on to their children. Children who were raised with a more cultural lifestyle have, as adults, a more cultural lifestyle themselves, and those who were raised with a more economic lifestyle have more economic lifestyle in their adult life. We also find that both the cultural and the economic dimensions of the parents’ lifestyle lead to advantages in education, occupation and income of their adult children. As such, the cultural and economic lifestyle of the parents is one mechanism by which parents pass on their social status position to their children. We also find some indications that in the intergenerational transmission of social status the cultural status dimension is more important than the economic dimension. 
+Length: 31 
+Creation-Date: 2016-06 
+File-URL: https://crest.science/RePEc/wpstorage/2016-25.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-25 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2016-25
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Arthur Cazaubiel 
+Author-Name-First: Arthur 
+Author-Name-Last: Cazaubiel 
+Author-Email: arthur.cazaubiel@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Obfuscation Incentives of a Monopoly in a Dynamic Framework 
+Abstract: Obfuscation is a well-known strategy developed by ?rms to lower the intensity of competition. We develop here a theoretical framework extending this result to a monopoly controlling consumer’s search costs. In a dynamic structure where the future of the monopoly is today’s competitor, as phrased by Coase’s conjecture, obfuscating some products today turns clients into myopic consumers. This myopia generates higher pro?t through an optimal price discrimination. Introducing some correlation between the valuations of the goods, we are able to describe more complex but realistic equilibria. Interestingly, there exists a correlation value above which obfuscation is no longer pro?table. 
+Length: 34 
+Creation-Date: 2016-06 
+File-URL: https://crest.science/RePEc/wpstorage/2016-24.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-24 
+Classification-JEL: L12, D21, D42, D83, D92 
+Keywords: Coase’s conjecture, multiproduct-?rm, monopoly, obfuscation, intertemporal price discrimination, sequential search model
+Handle: RePEc:crs:wpaper:2016-24
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jérémy L'Hour 
+Author-Name-First: Jérémy 
+Author-Name-Last: L'Hour 
+Author-Email: jeremy.l.hour@ensae.fr 
+Author-Workplace-Name: ENSAE ParisTech, CREST 
+Title: Distinguishing the Confounding Factors: Policy Evaluation, High-Dimension and Variable Selection 
+Abstract: Variable selection is an important question for policy evaluation when identification of the treatment effect relies on a conditional-on-observables strategy. Recent advances in variable selection methods, such as the Lasso, have been deemed useful for the econometrics of policy evaluation. The Lasso approach focuses on the computational feasibility of exhaustive model selection borrowing from procedures developed in a high-dimensional context. However, it has been seldom applied in policy evaluation works because it raises other di culties such as the choice of a parameter that sets the trade-o
+ between  t and sparsity. Two Lasso-based treatment e
+ect estimators are reviewed and compared on an empirical application, on which they perform well. This paper also illustrates the pitfalls of variable selection in a policy evaluation context. 
+Length: 42 
+Creation-Date: 2016-06 
+File-URL: https://crest.science/RePEc/wpstorage/2016-23.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-23 
+Classification-JEL: C01, C21, C52, C55 
+Keywords: treatment effect, variable selection, policy evaluation, semi-parametric estimation, high-dimension
+Handle: RePEc:crs:wpaper:2016-23
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Luca Anderlini 
+Author-Name-First: Luca 
+Author-Name-Last: Anderlini 
+Author-Email: alessandro.riboni@polytechnique.edu 
+Author-Workplace-Name: Georgetown University 
+Author-Name: Leonardo Felli 
+Author-Name-First: Leonardo 
+Author-Name-Last: Felli 
+Author-Email:  
+Author-Workplace-Name: London School of Economics 
+Author-Name: Alessandro Riboni 
+Author-Name-First: Alessandro 
+Author-Name-Last: Riboni 
+Author-Email:  
+Author-Workplace-Name: CREST, Ecole Polytechnique 
+Title: Legal Efficiency and Consistency 
+Abstract: We consider a stylized model of judicial decision making under common and civil law to study whether and why legal institutions affect economic outcomes. Judges are of two types: some judges are conservative and mechanically follow the precedent or the statute, while others maximize social welfare. The civil law and common law traditions have different centers of authority (legislatures vs. judges), but they also differ with respect to the timing of legal decisions (ex-ante vs. ex-post).
+As a motivating example, we study the enforcement of property rights in courts. We analyze the efficiency and consistency of courts' decisions in both legal systems.
+We  find that legal certainty is higher under common law than under civil law. We show that common law achieves higher expected welfare than civil law regime when the proportion of conservative judges is neither too low nor too high, and judges are sufficiently forward looking. In changing economic environments, civil law courts do not respond to economic shocks. Conversely, common law courts change the law only if shocks are persistent. Shock persistence is what makes common law more likely to dominate civil law because of its greater adaptability. 
+Length: 41 
+Creation-Date: 2016-05 
+File-URL: https://crest.science/RePEc/wpstorage/2016-22.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-22 
+Classification-JEL: D23, D86, C79, K12, K13 
+Keywords: Property Right Protection, Legal Origin, Time-Inconsistency, Investment, Legal Adaptability.
+Handle: RePEc:crs:wpaper:2016-22
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Siddharta Chib 
+Author-Name-First: Siddharta 
+Author-Name-Last: Chib 
+Author-Email: chib@wustl.edu 
+Author-Workplace-Name: Olin Business School, Washington University in St. Louis 
+Author-Name: Minchul Shin 
+Author-Name-First: Minchul 
+Author-Name-Last: Shin 
+Author-Email: mincshin@illinois.edu 
+Author-Workplace-Name: University of Illinois 
+Author-Name: Anna Simoni 
+Author-Name-First: Anna 
+Author-Name-Last: Simoni 
+Author-Email: simoni.anna@gmail.com 
+Author-Workplace-Name: CREST 
+Title: Bayesian Empirical Likelihood Estimation and Comparison of Moment Condition Models 
+Abstract: In this paper we consider the problem of inference in statistical models characterized by moment restrictions by casting the problem within the Exponentially Tilted Empirical Likelihood (ETEL) framework. Because the ETEL function has a well de ned probabilistic interpretation and plays the role of a likelihood, a fully Bayesian framework can be developed. We establish a number of powerful results surrounding the Bayesian ETEL framework in such models. One ma jor concern driving our work is the possibility of misspeci cation. To accommodate this possibility, we show how the moment conditions can be reexpressed in terms of additional nuisance parameters and that, even under misspeci cation, the Bayesian ETEL posterior distribution satis es a Bernstein-von Mises result. A second key contribution of the paper is the development of a framework based on marginal likelihoods (MLs) and Bayes factors to compare models de ned by di erent moment conditions. Computation of the MLs is by Chib (1995)'s method. We establish the consistency of the Bayes factors and show that the ML favors the model with the minimum number of parameters and the maximum number of valid moment restrictions. When the models are misspeci ed, the ML model selection procedure selects the model that is closer to the (unknown) true data generating process in terms of the Kullback-Leibler divergence. The ideas and results in this paper provide a further broadening of the theoretical underpinning and value of the Bayesian ETEL framework with likely far-reaching practical consequences. The discussion is illuminated through several examples. 
+Length: 43 
+Creation-Date: 2016-06 
+File-URL: https://crest.science/RePEc/wpstorage/2016-21.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-21 
+Classification-JEL:  
+Keywords: Bayes factor consistency; Bernstein-von Mises theorem; Estimating Equations; Exponentially Titled Empirical Likelihood; Generalized Method of Moments; KullbackLeibler divergence; Marginal Likelihood; Misspeci cation; Model comparison; Count regression.
+Handle: RePEc:crs:wpaper:2016-21
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: gouriero@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST,Banque de France 
+Author-Name: Jean-Paul Renne 
+Author-Name-First: Jean 
+Author-Name-Last: Renne 
+Author-Email:  
+Author-Workplace-Name: University of Lausanne, Faculty of Business and Economics 
+Title: Statistical Inference for Independent Component Analysis: Application to Structural VAR Models 
+Abstract: The well-known problem of non-identi?ability of structural VAR models disappears if the structural shocks are independent and if at most one of them is Gaussian. In that case, the relevant estimation technique is the Independent Component Analysis (ICA). Since the introduction of ICA by Comon (1994), various semi-parametric estimation methods have been proposed for "orthogonalizing" the error terms. These methods include pseudo-maximum likelihood (PML) approaches and recursive PML. However several of these approaches are not consistent and others are signi?cantly subef?cient. The aim of our paper is to derive the asymptotic properties of the PML approaches, in particular to study their consistency (or lack of consistency). We conduct Monte Carlo studies exploring the relative performances of these methods. Finally, an application based on real data shows that structural VAR models can be estimated without additional identi?cation restrictions in the non-Gaussian case and that the usual restrictions can be tested. 
+Length: 58 
+Creation-Date: 2016-03 
+File-URL: https://crest.science/RePEc/wpstorage/2016-20.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-20 
+Classification-JEL:  
+Keywords: Independent Component Analysis, Pseudo-Maximum Likelihood, Identi?cation, Cayley Transform, Structural Shocks, Structural VAR , Impulse Response Functions.
+Handle: RePEc:crs:wpaper:2016-20
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Calvet 
+Author-Name-First: Laurent 
+Author-Name-Last: Calvet 
+Author-Email: calvet@hec.fr 
+Author-Workplace-Name: Department of Finance,HEC Paris 
+Author-Name: Veronika Czellar 
+Author-Name-First: Veronika 
+Author-Name-Last: Czellar 
+Author-Email: veronika.czellar@edhec.edu 
+Author-Workplace-Name: Department of Accounting, Law Finance and Economics, EDHEC Business School 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: gouriero@ensae.fr 
+Author-Workplace-Name: CREST, Paris and Department of Economics, University of Toronto 
+Title: Structural Dynamic Analysis of Systematic Risk 
+Abstract:  
+Length: 63 
+Creation-Date: 2016-06 
+File-URL: https://crest.science/RePEc/wpstorage/2016-19.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-19 
+Classification-JEL:  
+Keywords: Systemically Important Financial Institutions (SIFI), Merton's model, Value of the Firm, indirect inference, rating, ABC  ltering and smooth-ing.
+Handle: RePEc:crs:wpaper:2016-19
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: University of Toronto and CREST 
+Author-Name: Joann Jasiak 
+Author-Name-First: Joann 
+Author-Name-Last: Jasiak 
+Author-Email: jasiakj@yorku.ca 
+Author-Workplace-Name: York University, Canada 
+Title: Robust Analysis of the Martingale Hypothesis 
+Abstract: The martingale hypothesis is commonly tested in various time series, including the  nancial and economic data. In practice, there exists a variety of martingale processes and not all of them are nonstationary like the random walks. In particular, some martingales are stationary processes with heavy-tailed marginal distributions. These martingales display local trends and bubbles, and can feature volatility induced "mean-reversion". The aim of our paper is to develop tests of the martingale hypothesis, which are robust to the type of martingale process that generated the data, and are valid for nonstationary as well as stationary martingales. 
+Length: 48 
+Creation-Date: 2016-04 
+File-URL: https://crest.science/RePEc/wpstorage/2016-18.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-18 
+Classification-JEL: C52, C13, C16 
+Keywords: Martingale Hypothesis, Recurrence, Noncausal Process, Stationary Martingale, Nadaraya-Watson Estimator, Market E ciency.
+Handle: RePEc:crs:wpaper:2016-18
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Gerard J Van Den Berg 
+Author-Name-First: Gerard J 
+Author-Name-Last: Van Den Berg 
+Author-Email: vandenberg@uni-mannheim.de 
+Author-Workplace-Name: University of Bristol, IFAU Uppsala, IZA, ZEW, University of Mannheim, CEPR 
+Author-Name: Barbara Hofmann 
+Author-Name-First: Barbara 
+Author-Name-Last: Hofmann 
+Author-Email: barhofma@mail.uni-mannheim.de 
+Author-Workplace-Name: University of Mannheim, IAB Nuremberg 
+Author-Name: Arne Uhlendorff 
+Author-Name-First: Arne 
+Author-Name-Last: Ulhendorff 
+Author-Email: arne.uhlendorff@ensae.fr 
+Author-Workplace-Name: CNRS and CREST, IAB Nuremberg, DIW, IZA 
+Title: The Role of Sickness in the Evaluation of Job Search Assistance and Sanctions 
+Abstract: Unemployment insurance agencies may combat moral hazard by punishing refusals to apply to assigned vacancies. However, the possibility to report sick creates an additional moral hazard, since during sickness spells, minimum requirements on search behavior do not apply. This reduces the ex ante threat of sanctions. We analyze the e?ects of vacancy referrals and sanctions on the unemployment duration and the quality of job matches, in conjunction with the possibility to report sick. We estimate multi-spell duration models with selection on unobserved characteristics. We ?nd that a vacancy referral increases the transition rate into work and that such accepted jobs go along with lower wages. We also ?nd a positive e?ect of a vacancy referral on the probability of reporting sick. This e?ect is smaller at high durations, which suggests that the relative attractiveness of vacancy referrals increases over the time spent in unemployment. Overall, around 9% of sickness absence during unemployment is induced by vacancy referrals. 
+Length: 54 
+Creation-Date: 2016-04 
+File-URL: https://crest.science/RePEc/wpstorage/2016-17.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-17 
+Classification-JEL: J64, J65, C41, C21 
+Keywords: unemployment, vacancy referrals, physician, wage, unemployment insurance, monitoring, moral hazard.
+Handle: RePEc:crs:wpaper:2016-17
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Julian Di Giovanni
+Author-Name-First: Julian 
+Author-Name-Last: Di Giovanni 
+Author-Email: julian.digiovanni@upf.edu
+Author-Workplace-Name: Universitat Pompeu Fabra, Barcelona GSE, CREI, CEPR 
+Author-Name: Andrei A. Levchenko
+Author-Name-First: Andrei A. 
+Author-Name-Last: Levchenko 
+Author-Name: Isabelle Méjean 
+Author-Name-First: Isabelle 
+Author-Name-Last: Méjean 
+Title: The Micro Origins of International Business Cycle Comovement 
+Abstract: This paper investigates the role of individual  firms in international business cycle comovement using data covering the universe of French  firm-level value added, bilateral imports and exports, and cross-border ownership over the period 1993-2007. At the micro level, controlling for  firm and country effects, trade in goods with a particular foreign country is associated with a significantly higher correlation between a  firm and that foreign country. In addition, foreign multinational a liates operating in France are significantly more correlated with the source economy. The impact of direct trade and multinational linkages on comovement at the micro level has significant macro implications. Because internationally connected  firms are systematically larger than noninternationally connected  firms, the  firms directly linked to foreign countries represent only 8% of all  firms, but 56% of all value added, and account for 75% of the observed aggregate comovement. Without those linkages the correlation between France and foreign countries would fall by about 0.091, or one-third of the observed average business cycle correlation of 0.29 in our sample of partner countries. These results are evidence of transmission of business cycle shocks through direct trade and multinational ownership linkages at the  firm level. 
+Length: 86 
+Creation-Date: 2016-12 
+File-URL: https://crest.science/RePEc/wpstorage/2016-16.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-16 
+Classification-JEL: F44, F61, F62 
+Keywords: Comovement, International Trade, Firm-Level Shocks, Large Firms
+Handle: RePEc:crs:wpaper:2016-16
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Facundo Piguillem 
+Author-Name-First: Facundo 
+Author-Name-Last: Piguillem 
+Author-Email: facundo.piguillem@gmail.com 
+Author-Workplace-Name: Einaudi Institute for Economics and Finance (EIEF) 
+Author-Name: Alessandro Riboni 
+Author-Name-First: Alessandro 
+Author-Name-Last: Riboni 
+Author-Email: alessandro.riboni@polytechnique.edu 
+Author-Workplace-Name: Ecole Polytechnique 
+Title: Dynamic Bargaining over Redistribution in Legislatures 
+Abstract: In modern democracies, public policies are negotiated by elected policymakers. When they agree to replace the current status quo, the approved policy becomes the status quo in the next period. Yet, these two ingredients, bargaining and endogenous status quo, are absent from most macroeconomic models. We revisit the classical capital taxation problem including both ingredients. We analyze a growth model where agents are heterogenous in wealth. We  nd that legislators may avoid high taxes, because doing so may improve the bargaining power of \poorer" legislators in future negotiations. Equilibrium capital taxes are between 12% and 55%, depending on the calibration. We also  nd that a status quo bias could lead to growth cycles: decades with low taxes and growing capital are fol lowed by decades with high taxes and decreasing capital (and vice versa). 
+Length: 44 
+Creation-Date: 2016-01 
+File-URL: https://crest.science/RePEc/wpstorage/2016-15.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-15 
+Classification-JEL: E60, H00 
+Keywords: Redistribution, Time Consistency, Capital Taxes, Legislative Bargaining, Markovperfect Equilibria, Political Growth Cycles
+Handle: RePEc:crs:wpaper:2016-15
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olga Klopp
+Author-Name-First: Olga
+Author-Name-Last: Klopp
+Author-Email: olga.klopp@ensae.fr
+Author-Workplace-Name: CREST, MODAL’X, Université Paris Ouest
+Author-Name: Karim Lounici
+Author-Name-First: Karim
+Author-Name-Last: Lounici
+Author-Email: klounici@math.gatech.edu
+Author-Workplace-Name: School of Mathematics, Georgia Institute of Technology
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, CNRS
+Title: Robust Matrix Completion
+Abstract: This paper considers the problem of estimation of a low-rank matrix when most of its entries are not observed and some of the observed en- tries are corrupted. The observations are noisy realizations of a sum of a low-rank matrix, which we wish to estimate, and a second matrix having a complementary sparse structure such as elementwise sparsity or colum- nwise sparsity. We analyze a class of estimators obtained as solutions of a constrained convex optimization problem combining the nuclear norm penalty and a convex relaxation penalty for the sparse constraint. Our assumptions allow for simultaneous presence of random and deterministic patterns in the sampling scheme. We establish rates of convergence for the low-rank component from partial and corrupted observations in the presence of noise and we show that these rates are minimax optimal up to logarithmic factors.
+Length: 40
+Creation-Date: 2016-09
+File-URL: https://crest.science/RePEc/wpstorage/2016-14.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-14
+Classification-JEL:
+Keywords:
+Handle: RePEc:crs:wpaper:2016-14
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olga Klopp
+Author-Name-First: Olga
+Author-Name-Last: Klopp
+Author-Email: olga.klopp@ensae.fr
+Author-Workplace-Name: CREST, MODAL’X, Université Paris Ouest
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, CNRS
+Author-Name: Nicolas Verzelen
+Author-Name-First: Nicolas
+Author-Name-Last: Verzelen
+Author-Email: nicolas.verzelen@supagro.inra.fr
+Author-Workplace-Name: INRA
+Title: Oracle inequalities for network models and sparse graphon estimation
+Abstract: Inhomogeneous random graph models encompass many network models such as stochastic block models and latent position models. We consider the problem of statistical estimation of the matrix of connection probabilities based on the observations of the adjacency matrix of the network. Taking the stochastic block model as an approximation, we construct estimators of network connection probabilities – the ordinary block constant least squares estimator, and its restricted version. We show that they satisfy oracle inequalities with respect to the block constant oracle. As a consequence, we derive optimal rates of estimation of the probability matrix. Our results cover the important setting of sparse networks. Another consequence consists in establishing upper bounds on the minimax risks for graphon estimation in the L2 norm when the probability matrix is sampled according to a graphon model. These bounds include an additional term accounting for the “agnostic” error induced by the variability of the latent unobserved variables of the graphon model. In this setting, the optimal rates are influenced not only by the bias and variance components as in usual nonparametric problems but also include the third component, which is the agnostic error. The results shed light on the differences between estimation under the empirical loss (the probability matrix estimation) and under the integrated loss (the graphon estimation). 
+Length: 28
+Creation-Date: 2016-03
+File-URL: https://crest.science/RePEc/wpstorage/2016-13.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-13
+Classification-JEL:
+Keywords:
+Handle: RePEc:crs:wpaper:2016-13
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Alexandre Belloni
+Author-Name-First: Alexandre
+Author-Name-Last: Belloni
+Author-Email: abn5@duke.edu
+Author-Workplace-Name: The Fuqua School of Business (Duke University)
+Author-Name: Mathieu Rosenbaum
+Author-Name-First: Mathieu
+Author-Name-Last: Rosenbaum
+Author-Email: mathieu.rosenbaum@upmc.fr
+Author-Workplace-Name: Laboratoire de Probabilités et Modèles Aléatoires (Université Pierre et Marie Curie), CREST ENSAEParis Tech.
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE-Paris Tech
+Title: An {l1, l2, l-infinity} Regularization Approach to High-Dimensional Errors-in-variables Models
+Abstract: Several new estimation methods have been recently proposed for the linear regres- sion model with observation errors in the design. Different assumptions on the data generating process have motivated different estimators and analysis. In particular, the literature considered (1) observation errors in the design uniformly bounded by some _, and (2) zero-mean indepen- dent observation errors. Under the first assumption, the rates of convergence of the proposed estimators depend explicitly on _, while the second assumption has been essentially applied when an estimator for the second moment of the observational error is available. This work proposes and studies two new estimators which, compared to other procedures for regression models with errors in the design, exploit an additional `1-norm regularization. The first estimator is applicable when both (1) and (2) hold but does not require an estimator for the second moment of the observational error. The second estimator is applicable under (2) and requires an estimator for the second moment of the observation error. Importantly, we impose no assump- tion on the accuracy of this pilot estimator, in contrast to the previously known procedures. As the recent proposals, we allow the number of covariates to be much larger than the sample size. We establish the rates of convergence of the estimators and compare them with the bounds obtained for related estimators in the literature. These comparisons show interesting insights on the interplay of the assumptions and the achievable rates of convergence. 
+Length: 17
+Creation-Date: 2016-03
+File-URL: https://crest.science/RePEc/wpstorage/2016-12.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-12
+Classification-JEL:
+Keywords:
+Handle: RePEc:crs:wpaper:2016-12
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olga Klopp
+Author-Name-First: Olga
+Author-Name-Last: Klopp
+Author-Email: olga.klopp@ensae.fr
+Author-Workplace-Name: CREST, ENSAE
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE
+Title: Estimation of matrices with row sparsity
+Abstract: An increasing number of applications is concerned with recovering a sparse matrix from noisy observations. In this paper, we consider the setting where each row of the unknown matrix is sparse. We establish minimax optimal rates of convergence for estimating matrices with row sparsity. A major focus in the present paper is on the derivation of lower bounds.
+Length: 18
+Creation-Date: 2016-09
+File-URL: https://crest.science/RePEc/wpstorage/2016-11.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-11
+Classification-JEL:
+Keywords:
+Handle: RePEc:crs:wpaper:2016-11
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Cristina Butucea
+Author-Name-First: Cristina
+Author-Name-Last: Butucea
+Author-Email: cristina.butucea@u-pem.fr
+Author-Workplace-Name: Université Paris-Est Marne-la-Vallée, LAMA (UMR8050), UPEM, UPEC, CNRS, ENSAE
+Author-Name: Natalia Stepanova
+Author-Name-First: Natalia
+Author-Name-Last: Stepanova
+Author-Email: anstepanova@hse.ru
+Author-Workplace-Name: School of Mathematics and Statistics (Carleton University)
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, CNRS
+Title: Variable selection with Hamming loss
+Abstract: We derive non-asymptotic bounds for the minimax risk of variable selection under expected Hamming loss in the Gaussian mean model in Rd for classes of s-sparse vectors separated from 0 by a constant a>0. In some cases, we get exact expressions for the nonasymptotic minimax risk as a function of d,s,a and find explicitly the minimax selectors. Analogous results are obtained for the probability of wrong recovery of the sparsity pattern. As corollaries, we derive necessary and sufficient conditions for such asymptotic properties as almost full recovery and exact recovery. Moreover, we propose data-driven selectors that provide almost full and exact recovery adaptive to the parameters of the classes.
+Length: 23
+Creation-Date: 2016-01
+File-URL: https://crest.science/RePEc/wpstorage/2016-10.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-10
+Classification-JEL:
+Keywords: adaptive variable selection, almost full recovery, exact recovery, Hamming loss, minimax selectors, nonasymptotic minimax selection bounds, phase transitions
+Handle: RePEc:crs:wpaper:2016-10
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Collier
+Author-Name-First: Olivier
+Author-Name-Last: Collier
+Author-Email: olivier.collier@u-paris10.fr
+Author-Workplace-Name: Modal’X, Université Paris-Ouest
+Author-Name: Laëtitia Comminges
+Author-Name-First: Laëtitia
+Author-Name-Last: Comminges
+Author-Email: comminges@ceremade.dauphine.fr
+Author-Workplace-Name: Université Paris Dauphine
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE
+Title: Minimax Estimation of Linear and Quadratic Functionals on Sparsity Classes
+Abstract: For the Gaussian sequence model, we obtain non-asymptotic minimax rates of estimation of the linear, quadratic and the l2-norm functionals on classes of sparse vectors and construct optimal estimators that attain these rates. The main object of interest is the class B0(s) of s-sparse vectors ? = (?1, …, ?d), for which we also provide completely adaptive estimators (independent of s and of the noise variance having logarithmically slower rates than the minimax ones. This analysis shows that there are, in general, three zones in the rates of convergence that we call the sparse zone, the dense zone and the degenerate zone, while a fourth zone appears for estimation of the quadratic functional. We show that, as opposed to estimation of ?, the correct logarithmic terms in the optimal rates for the sparse zone scale as log(d/s²) and not as log(d/s). For the class B0(s), the rates of estimation of the linear functional and of the l2-norm have a simple elbow at s=vd (boundary between the sparse and the dense zones) and exhibit similar performances, whereas the estimation of the quadratic functional Q(?) reveals more complex effects: the minimax risk on B0(s) is infinite and the sparseness assumption needs to be combined with a bound on the l2-norm. Finally, we apply our results on estimation of the l2-norm to the problem of testing against sparse alternatives. In particular, we obtain a non-asymptotic analog of the Ingster-Donoho-Jin theory revealing some effects that were not captured by the previous asymptotic analysis. 
+Length: 31
+Creation-Date: 2016-01
+File-URL: https://crest.science/RePEc/wpstorage/2016-09.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-09
+Classification-JEL:
+Keywords: nonasymptotic minimax estimation, linear functional, quadratic functional, sparsity, unknown noise variance, thresholding
+Handle: RePEc:crs:wpaper:2016-09
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Vald Koltchinskii
+Author-Name-First: Vald
+Author-Name-Last: Koltchinskii
+Author-Email: vlad@math.gatech.edu
+Author-Workplace-Name: Georgia Institute of Technology
+Author-Name: Karim Lounici
+Author-Name-First: Karim
+Author-Name-Last: Lounici
+Author-Email: klounici@math.gatech.edu
+Author-Workplace-Name: Georgia Institute of Technology
+Author-Name: Alexandre Tsybakov
+Author-Name-First: Alexandre
+Author-Name-Last: Tsybakov
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST, ENSAE
+Title: Estimation of Low-Rank Covariance Function
+Abstract: We consider the problem of estimating a low rank covariance function K(t, u) of a Gaussian process S(t); t [0; 1] based on n i.i.d. copies of S observed in a white noise. We suggest a new estimation procedure adapting simultaneously to the low rank structure and the smoothness of the covariance function. The new procedure is based on nuclear norm penalization and exhibits superior performances as compared to the sample covariance function by a polynomial factor in the sample size n. Other results include a minimax lower bound for estimation of low-rank covariance functions showing that our procedure is optimal as well as a scheme to estimate the unknown noise variance of the Gaussian process.
+Length: 21
+Creation-Date: 2016-01
+File-URL: https://crest.science/RePEc/wpstorage/2016-08.pdf 
+File-Format: Application/pdf 
+File-Function: Crest working paper version 
+Number: 2016-08
+Classification-JEL:
+Keywords: Gaussian process, Low rank Covariance Function, Nuclear norm, Empirical risk minimization, Minimax lower bounds, Adaptation
+Handle: RePEc:crs:wpaper:2016-08
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Antoine Bozio 
+Author-Name-First: Antoine 
+Author-Name-Last: Bozio 
+Author-Email: antoine.bozio@ipp.eu 
+Author-Workplace-Name: Paris School of Economics 
+Author-Name: Thomas Breda 
+Author-Name-First: Thomas 
+Author-Name-Last: Breda 
+Author-Email: thomas.breda@ens.fr 
+Author-Workplace-Name: Paris School of Economics 
+Author-Name: Malka Guillot 
+Author-Name-First: Malka 
+Author-Name-Last: Guillot 
+Author-Email: malka.guillot@ipp.eu 
+Author-Workplace-Name: CREST 
+Title: Taxes and Technological Determinants of Wage Inequalities: France 1976-2010 
+Abstract: This paper makes two simple points. First, labour demand depends on product wage or labour cost. Hence, demand-side explanations for the rise in inequalities such as skill-biased technical change and job polarization should be tested using data on labour cost and not net wage or posted wage. Contrary to previous studies, we  find evidence of skill-biased technical change in France when we measure wage inequality in terms of labour cost. In that respect, France is no exception. Second, the French case provides a clear evidence that changes in taxation can have very significant effect in converting market inequalities into consumption or net wages inequalities. In France, net wage inequalities have decreased by about 10%, while labour cost inequalities have increased by 15% over the 1976-2010 period. This fact provides support both for the supporters of the skill-biased technical change explanations of the secular increase in wage inequalities, as well to those who believe that institutions could have significant impact on inequalities in disposable incomes. 
+Length: 36 
+Creation-Date: 2016-02 
+File-URL: https://crest.science/RePEc/wpstorage/2016-07.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-07 
+Classification-JEL: I24, J24, J31 
+Keywords: wage inequality, labour cost, Social Security contributions, tax incidence
+Handle: RePEc:crs:wpaper:2016-07
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Michel Grandmont 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Grandmont 
+Author-Email: Jean-michel.grandmont@ensae.fr 
+Author-Workplace-Name: ICEF, Department of Economics, University Ca' Foscari di Venezia at San Giobbe, Italy 
+Title: Endogenous Procyclicality of Labor Productivity, Employment, Real Wages and Effort in Conditionally Heteroskedastic Sunspots Unemployment Business Cycles with Negishi-Solow Efficiency Wages 
+Abstract: This work introduces a new mechanism that is able to generate procyclical comovements of aggregate labor productivity, employment and real wages, through endogenous variations of workers' effort, in a simple model involving structural unemployment, efficiency wages,  financial market imperfections and expectations driven conditionally heteroskedastic sunspots business cycles, near a locally indeterminate steady state. Owing to imperfect effort monitoring, workers' effort level equates their disutility of effort to their expected utility gain of not shirking, in terms of their earned real income, and of the resulting anticipated random consumption. A positive current (consumption) sunspot shock generates a countercyclical uncertainty shock, i.e. a drecrease of the anticipated sunspot volatility, and makes risk averse workers more willing to provide "precautionary effort" by increasing their expected utility gain of not shirking. If workers' relative prudence is small and decreasing fast near the steady state, profit maximizing  firms' choice of efficiency wage contracts generates significant endogenous procyclical variations of effort and employment, in particular when the capital-efficient labor elasticity of substitution is smaller than 1. 
+Length: 30 
+Creation-Date: 2016-03 
+File-URL: https://crest.science/RePEc/wpstorage/2016-06.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-06 
+Classification-JEL: E00, E24, E32, J41 
+Keywords: efficiency wages, unemployment, expectation driven business cycles, conditionally heteroskedastic sunspots, countercyclical uncertainty shocks, prudence, procyclical labor effort and productivity.
+Handle: RePEc:crs:wpaper:2016-06
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Romain Aeberhardt 
+Author-Name-First: Romain 
+Author-Name-Last: Aeberhardt 
+Author-Email: romain.aeberhardt@ensae.fr 
+Author-Workplace-Name: ENSAE-CREST 
+Author-Name: Pauline Givord 
+Author-Name-First: Pauline 
+Author-Name-Last: Givord 
+Author-Email: pauline.givord@ensae.fr 
+Author-Workplace-Name: INSEE-CREST 
+Author-Name: Claire Marbot 
+Author-Name-First: Claire 
+Author-Name-Last: Marbot 
+Author-Email: claire.marbot@ensae.fr 
+Author-Workplace-Name: INSEE-CREST 
+Title: Spillover effect of the Minimum Wage in France: An UnconditionalQuantile Regression 
+Abstract: This study evaluates the impact of the minimum wage on the earnings distribution, using an unconditional quantile regression method proposed by Firpo, Fortin, and Lemieux (2009). Our identification strategy relies on a unique setting that created an exogenous change in the minimum wage revaluation rule that occurred in France in the early 2000s. The gradual application of a working time reduction law resulted in the coexistence of several minimum wage levels. These levels were forced to converge to one single level between 2003 and 2005 resulting in exogenous variations of these different levels. For this specific period, we  find that an increase in the minimum wage leads to signi cant but decreasing effects on the earnings distribution up to the seventh decile for men and up to the fifth for women. 
+Length: 34 
+Creation-Date: 2016-03 
+File-URL: https://crest.science/RePEc/wpstorage/2016-05.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-05 
+Classification-JEL: J31, J38, C21 
+Keywords: Minimum wage, earnings distribution, unconditional quantile regressions.
+Handle: RePEc:crs:wpaper:2016-05
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Arnaud Gloter 
+Author-Name-First: Arnaud 
+Author-Name-Last: Gloter 
+Author-Email: arnaud.gloter@univ-evry.fr 
+Author-Workplace-Name: Université d'Évry Val d'Essonne 
+Author-Name: Dasha Loukianova 
+Author-Name-First: Dasha 
+Author-Name-Last: Loukianova 
+Author-Email: Dasha.Loukianova@maths.univ-evry.fr 
+Author-Workplace-Name: Université d'Évry Val d'Essonne 
+Author-Name: Hilmar Mai 
+Author-Name-First: Hilmar 
+Author-Name-Last: Mai 
+Author-Email: Hilmar.mai@gmail.com 
+Author-Workplace-Name: ENSAE-CREST 
+Title: Jump filtering and efficient drift estimation for Lévy-Driven SDE’S 
+Abstract: The problem of efficient drift estimation for a parametric class of solutions of stochastic differential equations with Lévy-type jumps is considered under discrete high-frequency observations with growing observation window. The main challenge in this estimation problem stems from the two very different sources of noise involved: continuous diffusion and jump component of the process. This is re ected by the appearance of the unobserved continuous martingale part in the likelihood function. In order to obtain a feasible and effcient drift estimator based on discrete observations a jump filtering technique is employed to obtain a nonparametric estimators of integrals with respect to the continuous part. We prove general convergence results for these nonparametric estimators that are essential in any estimation problem concerning the continuous part such as drift an volatility estimation. Based on an LAN result for the general model this enables us  finally to prove asymptotic e ciency in the sense of Há jek-Le Cam for the resulting drift estimator with jump filter. We then illustrate consequences of this general theory for a number of specific jump diffusion models, including the Cox-Ingersoll-Ross model with jumps from  finance or the class of Ornstein-Uhlenbeck type processes. Another advantage of our approach are the straightforward implementation and the low computational costs which are demonstrated in a short simulation study that shows excellent agreement with our theoretical results. 
+Length: 40 
+Creation-Date: 2016-02 
+File-URL: https://crest.science/RePEc/wpstorage/2016-04.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-04 
+Classification-JEL:  
+Keywords: maximum likelihood estimation, jump di usion process, Lévy process, e cient drift estimation, ergodic properties, jump  ltering.
+Handle: RePEc:crs:wpaper:2016-04
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Benjamin Poignard 
+Author-Name-First: Benjamin 
+Author-Name-Last: Poignard 
+Author-Email: benjamin.poignard@ensae.fr 
+Author-Workplace-Name: Ensae-Crest, University Paris-Dauphine 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: Jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: Ensae-Crest 
+Title: Vine-GARCH process: Stationarity and Asymptotic Properties 
+Abstract: We provide conditions for the existence and the uniqueness of strictly stationary solutions of the Vine-GARCH process. The proof is based on Tweedie's (1988) criteria, after rewriting the Vine-GARCH process as a nonlinear Markov chain. Furthermore, we provide asymptotic results of the estimators obtained by the quasimaximum likelihood method. We prove the weak consistency and asymptotic normality of the quasi-maximum likelihood estimator obtained in a two-step procedure.
+Length: 53 
+Creation-Date: 2016-02 
+File-URL: https://crest.science/RePEc/wpstorage/2016-03.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-03 
+Classification-JEL:  
+Keywords: Asymptotic normality, Consistency, Quasi Maximum Likelihood Estimator, Stationarity, Vine-GARCH.
+Handle: RePEc:crs:wpaper:2016-03
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI,Université du Littoral Côte d'Opale 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: CREST-ENSAI, Université de Lyon,  GATE-LSE UMR CNRS 5824 
+Author-Name: Paul Gomme 
+Author-Name-First: Paul 
+Author-Name-Last: Gomme 
+Author-Email: paul.gomme@concordia.ca 
+Author-Workplace-Name: Concordia University and CIREQ 
+Title: Debt Hangover in the Aftermath of the Great Recession 
+Abstract: During the Great Recession, U.S. government de cits and debt levels rose sharply. What are the consequences of using alternative  scal policy instruments to return government debt-output ratios to their pre-Great Recession values, especially in terms of welfare? This question is addressed within a dynamic general equilibrium model. The model captures key macroeconomic fluctuations from 2008 to 2014 - labor market dynamics by virtue of incorporating search and matching frictions. Armed with this model, we then contrast the e ects of a post-2014 reduction of the debt-output ratio through public spending, the consumption tax rate, the labor income tax rate or the capital income tax rate. The resulting dynamics and welfare e ects are very di erent depending on the  scal instrument used. The welfare ranking also crucially depends on the shape of preferences for the public good in the utility function of households. 
+Length: 52 
+Creation-Date: 2016-01 
+File-URL: https://crest.science/RePEc/wpstorage/2016-02.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-02 
+Classification-JEL: E24, E37, E62 
+Keywords: Fiscal policies, tax reforms, government debt, government de cits
+Handle: RePEc:crs:wpaper:2016-02
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI,Université du Littoral Côte d'Opale 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: CREST-ENSAI, Université de Lyon,  GATE-LSE UMR CNRS 5824 
+Title: Episodes of War and Peace in an Estimated Open Economy Model 
+Abstract: We analyze the effects of large war episodes (world wars) on the macroeconomic dynamics of four advanced countries (France, Germany, the UK and the U.S.) by means of an estimated open-economy model. The model allows wars to produce specific effects on the economy through capital depreciation, sovereign default and a military draft. These effects, together with large surges in public spending and debt, and significant drops in labor taxes, account for the bulk of fluctuations during wars. We also use our estimations to discuss the size and state-dependence of output multipliers, and the size of welfare losses from fluctuations. 
+Length: 41 
+Creation-Date: 2016-01 
+File-URL: https://crest.science/RePEc/wpstorage/2016-01.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2016-01 
+Classification-JEL: E31, E32, E62, F41, H56, H63 
+Keywords: Fluctuations, War, Trade, Taxes, Public Debt, Bayesian estimations,Multipliers, Welfare.
+Handle: RePEc:crs:wpaper:2016-01

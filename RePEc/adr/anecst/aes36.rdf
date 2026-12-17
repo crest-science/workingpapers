@@ -1,0 +1,88 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Catherine Bruneau
+Author-Name: Jean-Paul Nicolai
+Title: Amélioration de la prévision et causalité entre deux séries d'un systéme multivarié autorégressif stationnaire
+Handle: RePEc:adr:anecst:y:1994:i:36:p:1-22
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 1-22
+File-URL: http://www.jstor.org/stable/20075967
+File-Format: text/html
+Abstract: In this paper, we study the unidirectional causal links between two series in a multivariate autoregressive stationary framework. We emphasize that the usual characterization of the unidirectional Granger causality, which is based on the prediction improvement oneperiod ahead, is not sufficient to capture all direct and indirect causal links between two series, once there exists a third serie in the system. As a consequence, following Lütkepohl [1990], we consider the prediction improvement for every prediction horizon. But contrary to this author, we do not choose to analyse the unidirectional causal links according to the Sim's approach [1980], which is based on the study of impulse coefficients. Indeed, we prove a theorem, which gives a necessary and sufficient condition to exclude any prediction improvement for every prediction horizon. According to this theorem, both characterizations of unidirectional causality appear to be complementary, because the necessary and sufficient condition is expressed as a constraint on the canonical autoregressive coefficients and the impulse coefficients respectively associated with the causal serie and the caused serie.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Michel Zakoian
+Title: Modéles autoregressifs à seuils multiple
+Handle: RePEc:adr:anecst:y:1994:i:36:p:23-56
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 23-56
+File-URL: http://www.jstor.org/stable/20075968
+File-Format: text/html
+Abstract: Based on endogenous regime switching, threshold autoregressive models have proved useful for taking into account some important features such as asymmetric cycles in macroeconomic time-series. However, their probabilistic properties, such as stability, are still incompletely known. We develop a method for approximating the stationary distribution in the neighborhood of linearity. Three linearity tests are proposed and their asymptotic properties are established. The finite sample properties of the tests are evaluated via a Monte-Carlo study.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrice Bertail
+Title: Un test Bootstrap dans un modéle AR(1)
+Handle: RePEc:adr:anecst:y:1994:i:36:p:57-79
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 57-79
+File-URL: http://www.jstor.org/stable/20075969
+File-Format: text/html
+Abstract: We study a Bootstrap test of the unit-root hypothesis, based on residual resampling, in a simple AR (1) model. The Bootstrap is performed under the null hypothesis and under local alternatives which allows to construct a power function estimator: this avoids the non-stable properties of the Bootstrap observed in the non stationnary cases. We study the asymptotic validity of the method theoretically and give some empirical evidences by simulations.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jerry R. Green
+Author-Name: Jean-Jacques Laffont
+Title: Non Verifiability, Costly Renegotiation and Efficiency
+Handle: RePEc:adr:anecst:y:1994:i:36:p:81-95
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 81-95
+File-URL: http://www.jstor.org/stable/20075970
+File-Format: text/html
+Abstract: We study the implications of the non verifiability of information for the allocation of resources and the bearing of risk in a two party relationship. We consider a two step approach. In step one the two parties define a non contingent contract which will be executed when the non verifiable information will become common knowledge of the two parties. In step two a costly exogenous bargaining process takes place. The main result is that with risk neutrality it is possible to induce the first best as a Nash equilibrium of the contract without having to renegotiate. A counter-example shows that the result does not extend to risk averse parties for which non verifiability of information will impede in general risk sharing.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Marc Bonnisseau
+Title: Caractérisation des optima de pareto dans une économie avec effets externes
+Handle: RePEc:adr:anecst:y:1994:i:36:p:97-112
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 97-112
+File-URL: http://www.jstor.org/stable/20075971
+File-Format: text/html
+Abstract: We consider an economy with externalities and non-convex production sets. We state a general result which gives a characterization of Pareto optimal allocations. This generalizes previous results in the case of convex economies or non-convex economies without externalities. Before, we present a precise study of an example which highlights several surprising features of the Pareto optima in an economy with externalities.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Guy Lacroix
+Author-Name: Pierre Frechette
+Title: A Microeconomic Model of Female Labour Supply in the Presence of Unemployment and Underemployment
+Handle: RePEc:adr:anecst:y:1994:i:36:p:113-131
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 113-131
+File-URL: http://www.jstor.org/stable/20075972
+File-Format: text/html
+Abstract: In this paper we model female labor supply within a discrete choice framework. Two different rationing mechanisms are incorporated into the model: involuntary unemployment and underemployment. The model is set-up as a generalization of the Double-Hurdle model of Cragg [1971]. Our estimation strategy consists in estimating the model first without taking into account the rationing mechanisms (Model 1). Next we introduce these mechanisms but do not use the information on sample separation (Model 2). Finally, the information is used and the likelihood altered accordingly (Model 3). It turns out the information on rationing makes a dramatic difference on the preference parameters and hence, on desired hours of work. This suggest that the labor supply models that incorporate unobserved constraints are potentially biasing the estimation of preference parameters. Our results show that the uncompensated wage and income elasticities are slightly overestimated in Model 1 and largely underestimated in Model 2 relative to Model 3.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Laurence Bloch
+Author-Name: Benoît Coeuré
+Title: q de Tobin marginal et transmission des chocs financiers
+Handle: RePEc:adr:anecst:y:1994:i:36:p:133-167
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 36
+Pages: 133-167
+File-URL: http://www.jstor.org/stable/20075973
+File-Format: text/html
+Abstract: Empirical studies of physical investment usually rely on Tobin's average q (the market value of the firm divided by the replacement cost of capital), rather than marginal q (the present value of a stream of expected marginal profits) because the latter is unobservable. We build marginal q series in four OECD countries (France, USA, Germany and Japan) from V.A.R. models for financial returns and profit rates. We find that marginal q is the sum of two components: a permanent one related only to the current profit rate and a temporary one which summarizes expectations on future financial and real returns. At last we study the effects of financial or real shocks in the V.A.R., and their transmission through marginal q to investment.
+

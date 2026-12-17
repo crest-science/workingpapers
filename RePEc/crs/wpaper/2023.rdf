@@ -1,0 +1,275 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Michael Florig
+Author-Email: michael.florig@polytechnique.edu
+Author-Workplace-Name: Economics Department, Ecole Polytechnique
+Author-Name: Olivier Gossner
+Author-Email: olivier.gossner@polytechnique.edu
+Author-Workplace-Name: CNRS-CREST, Ecole Polytechnique and London School of Economics
+Title: Unintented consequences of German stock delisting legislation
+Abstract: The German stock exchange act enables a company’s management to delist the shares without shareholder consent, provided a sponsor of the delisting offers to acquire outstanding shares at a price equal to at least a six month average of the share price. We capture the economic impact of this legislation in a model in which management has the option to delist the stock after public release of information. Delistings are likely to follow positive news on the asset value, which depresses the stock value even before information is released. This makes the option to delist even more attractive and generates a downwards self-reinforcing loop on stock price. Such unintended consequences of the legislation could be mitigated via mandatory shareholder consent, similar to the current French or UK legislation, by giving minority shareholders an appraisal right as in the US, or by requiring an independent expert evaluation.
+Classification-JEL: G12, G13, G14, G30, K20
+Keywords: delisting, stock valuation
+Length: 21 pages
+Creation-Date: 2023-01-03
+Number: 2023-01
+File-URL: https://crest.science/RePEc/wpstorage/2023-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 589270 bytes
+Handle: RePEc:crs:wpaper:2023-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Riccardo Degasperi
+Author-Email: riccardo.degasperi@esterni.bancaditalia.it
+Author-Workplace-Name: DG Economics, Statistics and Research, Rome, Italy
+Author-Name: Seokki Simon Hong
+Author-Email: simon.hong@psemail.eu
+Author-Workplace-Name: Paris School of Economics, Paris, France
+Author-Name: Giovanni Ricco
+Author-Email: giovanni.ricco@polytechnique.edu
+Author-Workplace-Name: CREST – Ecole Polytechnique, Palaiseau, France
+Title: The Global Transmission of U.S. Monetary Policy
+Abstract: US monetary policy shapes economic conditions globally due to the dominant role of the dollar in the world economy. We study the propagation of US monetary policy shocks abroad using a state-of-the-art high-frequency identification and a harmonised dataset covering 30 economies and over 150,000 datapoints. A policy tightening has large contractionary effects on both advanced and emerging economies. The propagation via financial variables limits foreign central banks’ control over domestic economic conditions by increasing risk premia and by destabilising the medium-long segment of the yield curve. The responses of headline prices abroad are instead shaped by spillovers via commodity markets.
+Classification-JEL: E5, F3, F4, C3.
+Keywords: Monetary policy, Trilemma, Exchange Rates, Monetary Policy Spillovers.
+Length: 76 pages
+Creation-Date: 2023-01-13
+Number: 2023-02
+File-URL: https://crest.science/RePEc/wpstorage/2023-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1999258 bytes
+Handle: RePEc:crs:wpaper:2023-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Mario Forni
+Author-Email: 
+Author-Workplace-Name: Università di Modena e Reggio Emilia, CEPR and RECent
+Author-Name: Luca Gambetti
+Author-Email: 
+Author-Workplace-Name: Universitat Autònoma de Barcelona, BSE, Università di Torino, CCA
+Author-Name: Giovanni Ricco
+Author-Email: giovanni.ricco@polytechnique.edu
+Author-Workplace-Name: École Polytechnique, University of Warwick, OFCE-SciencesPo, and CEPR
+Title: External Instrument SVAR Analysis forNoninvertible Shocks
+Abstract: We propose a novel External-Instrument SVAR procedure, the Generalised External- Instrument SVAR, to identify and estimate the impulse response functions, regardless of the shock being invertible or recoverable. When the shock is recoverable, we also show how to estimate the unit variance shock and the ‘absolute’ response functions. When the shock is invertible, the method collapses to the standard External-Instrument SVAR procedure. We show how to test for recoverability and invertibility. We apply our techniques to a monetary policy VAR. It turns out that, using standard specifications, the monetary policy shock is not invertible, but is recoverable. When using our procedure, results are plausible even in a parsimonious specification, not including financial variables. Contrary to previous findings, monetary policy has significant and sizeable effects on prices.
+Classification-JEL: C32, E32
+Keywords: Proxy-SVAR, SVAR-IV, Impulse response functions, Variance Decomposition, Historical Decomposition, Monetary Policy Shock
+Length: 40 pages
+Creation-Date: 2023-01-29
+Number: 2023-03
+File-URL: https://crest.science/RePEc/wpstorage/2023-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1317895 bytes
+Handle: RePEc:crs:wpaper:2023-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Leonardo N. Ferreira
+Author-Email: leonardo.ferreira@bcb.gov.br
+Author-Workplace-Name: Central Bank of Brazil
+Author-Name: Silvia Miranda-Agrippino
+Author-Email: silvia.miranda-agrippino@bankofengland.co.uk
+Author-Workplace-Name: Bank of England, CfM(LSE) and CEPR
+Author-Name: Giovanni Ricco
+Author-Email: g.ricco@warwick.ac.uk
+Author-Workplace-Name: École Polytechnique, University of Warwick, OFCE-Sciences Po and CEPR
+Title: Bayesian Local Projections
+Abstract: We propose a Bayesian approach to Local Projections that optimally addresses the empirical bias-variance trade-off intrinsic in the choice between direct and iterative methods. Bayesian Local Projections (BLP) regularise LP regressions via informative priors, and estimate impulse response functions that capture the properties of the data more accurately than iterative VARs. BLPs preserve the flexibility of LPs while retaining a degree of estimation uncertainty comparable to Bayesian VARs with standard macroeconomic priors. As regularised direct forecasts, BLPs are also a valuable alternative to BVARs for multivariate out-of-sample projections.
+Classification-JEL: C32, C11, C14
+Keywords: Local Projections, VARs, Bayesian Techniques, Impulse Response Functions, Direct Forecasting
+Length: 70 pages
+Creation-Date: 2023-02-12
+Number: 2023-04
+File-URL: https://crest.science/RePEc/wpstorage/2023-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2178443 bytes
+Handle: RePEc:crs:wpaper:2023-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pauline Rossi
+Author-Email: pauline.rossi@ensae.fr
+Author-Workplace-Name: CREST, Ecole Polytechnique, Palaiseau, France 
+Author-Name: Yun Xiao
+Author-Email: 
+Author-Workplace-Name: University of Gothenburg, Göteborg, Sweden
+Title: Spillovers in Childbearing Decisions and Fertility Transitions: Evidence from China
+Abstract: This article uses China’s family planning policies to quantify and explain spillovers in fertility decisions. We test whether ethnic minorities decreased their fertility in response to the policies, although only the majority ethnic group, the Han Chinese, were subject to birth quotas. We exploit the policy rollout and variation in pre-policy age-specific fertility levels to construct a measure of the negative shock to Han fertility. Combining this measure with variation in the local share of Han, we estimate that a woman gives birth to 0.63 fewer children if the average completed fertility among her peers is exogenously reduced by one child. The fertility response of minorities is driven by cultural proximity with the Han and by higher educational investments, suggesting that spillovers operate through both social and economic channels. These results provide evidence that social multipliers can accelerate fertility transitions.
+Classification-JEL: C36, D1, J11, J13, O15, O53
+Keywords: Fertility, Family planning, China, Spillovers, Peer Effects, Partial population experiment.
+Length: 70 pages
+Creation-Date: 2023-04-13
+Number: 2023-05
+File-URL: https://crest.science/RePEc/wpstorage/2023-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 6640182 bytes
+Handle: RePEc:crs:wpaper:2023-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Thomas Hasenzagl
+Author-Email: 
+Author-Workplace-Name: University of Minnesota and Federal Reserve Bank of Minneapolis
+Author-Name: Filippo Pellegrino
+Author-Email: 
+Author-Workplace-Name: Imperial College London
+Author-Name: Lucrezia Reichlin
+Author-Email: 
+Author-Workplace-Name: London Business School, Now-Casting Economics, and CEPR
+Author-Name: Giovanni Ricco
+Author-Email: g.ricco@warwick.ac.uk
+Author-Workplace-Name: École Polytechnique, University of Warwick, OFCE-Sciences Po and CEPR
+Title: Monitoring the Economy in Real Time: Trends and Gaps in Real Activity and Prices
+Abstract: We propose two specifications of a real-time mixed-frequency semi-structural time series model for evaluating the output potential, output gap, Phillips curve, and Okun’s law for the US. The baseline model uses minimal theory-based multivariate identification restrictions to inform trend-cycle decomposition, while the alternative model adds the CBO’s output gap measure as an observed variable. The latter model results in a smoother output potential and lower cyclical correlation between inflation and real variables but performs worse in forecasting beyond the short term. This methodology allows for the assessment and real-time monitoring of official trend and gap estimates.
+Classification-JEL: C11, C32, C53, E31, E32, E52
+Keywords: real-time forecasting, output gap, Phillips curve, semi-structural models, Bayesian estimation
+Length: 30 pages
+Creation-Date: 2022-03-27
+Number: 2023-06
+File-URL: https://crest.science/RePEc/wpstorage/2023-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 4700025 bytes
+Handle: RePEc:crs:wpaper:2023-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Baye Matar Kandji
+Author-Email: bayematar.kandji@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, Institut Polytechnique de Paris
+Title: On the growth rate of superadditive processes and the stability of functional GARCH models
+Abstract: We extend the result of Kesten (Proc. Am. Math. Soc., 49:205- 211, 1975) on the growth rate of random walks with stationary increments to superadditive processes. We show that superadditive processes which remain positive after a certain time diverge at least linearly to infinity. Our proof relies on new techniques based on concepts from ergodic theory. Different versions of this result are also given, generalizing Lemma 3.4 of Bougerol and Picard (Ann. Probab., 20:1714-1730, 1992) on the contraction property of products of random matrices. We use our results to provide necessary and sufficient conditions for the stability of a class of Stochastic Recurrent Equations (SRE) with positive coefficients in the space of continuous functions with compact support, including continuous functional GARCH models.
+Classification-JEL: 
+Keywords: Ergodic theorem Contraction property, functional Garch, Lyapunov exponent, Stochastic Recurrence Equation, Strict stationarity, Subadditive sequence.
+Length: 32 pages
+Creation-Date: 2023-05-06
+Number: 2023-07
+File-URL: https://crest.science/RePEc/wpstorage/2023-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1037422 bytes
+Handle: RePEc:crs:wpaper:2023-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Paolo Andreini
+Author-Email: 
+Author-Workplace-Name: Independent Researcher
+Author-Name: Cosimo Izzo
+Author-Email: 
+Author-Workplace-Name: Independent Researcher
+Author-Name: Giovanni Ricco
+Author-Email: 
+Author-Workplace-Name: CREST, Ecole Polytechnique, University of Warwick, OFCE-SciencesPo, CEPR
+Title: Deep Dynamic Factor Models
+Abstract: A novel deep neural network framework – that we refer to as Deep Dynamic Factor Model (D2FM) –, is able to encode the information available, from hundreds of macroeconomic and financial time-series into a handful of unobserved latent states. While similar in spirit to traditional dynamic factor models (DFMs), differently from those, this new class of models allows for nonlinearities between factors and observables due to the autoencoder neural network structure. However, by design, the latent states of the model can still be interpreted as in a standard factor model. Both in a fully real-time out-of-sample nowcasting and forecasting exercise with US data and in a Monte Carlo experiment, the D2FM improves over the performances of a state-of-the-art DFM.
+Classification-JEL: C22, C52, C53, C55
+Keywords: Machine Learning, Deep Learning, Autoencoders, Real-Time data, Time-Series, Forecasting, Nowcasting, Latent Component Models, Factor Models
+Length: 49 pages
+Creation-Date: 2023-05-20
+Number: 2023-08
+File-URL: https://crest.science/RePEc/wpstorage/2023-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1072907 bytes
+Handle: RePEc:crs:wpaper:2023-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gerard J. van den Berg
+Author-Email: 
+Author-Workplace-Name: University of Groningen, University Medical Center Groningen, IFAU Uppsala, ZEW, IZA, CEPR
+Author-Name: Max Kunaschk
+Author-Email: 
+Author-Workplace-Name: IAB Nuremberg
+Author-Name: Julia Lang
+Author-Email: 
+Author-Workplace-Name: IAB Nuremberg
+Author-Name: Gesine Stephan
+Author-Email: 
+Author-Workplace-Name: IAB Nuremberg, Friedrich-Alexander-Universität Erlangen-Nürnberg
+Author-Name: Arne Uhlendorf
+Author-Email: 
+Author-Workplace-Name: CNRS and CREST, IAB Nuremberg, DIW, IZA
+Title: Predicting Re-Employment: Machine Learning Versus Assessments by Unemployed Workers and by Their Caseworkers
+Abstract: Predictions of whether newly unemployed individuals will become long-term unemployed are important for the planning and policy mix of unemployment insurance agencies. We analyze unique data on three sources of information on the probability of re-employment within 6 months (RE6), for the same individuals sampled from the inflow into unemployment. First, they were asked for their perceived probability of RE6. Second, their caseworkers revealed whether they expected RE6. Third, random-forest machine learning methods are trained on administrative data on the full inflow, to predict individual RE6. We compare the predictive performance of these measures and consider whether combinations improve this performance. We show that self-reported and caseworker assessments sometimes contain information not captured by the machine learning algorithm.
+Classification-JEL: J64, J65, C55, C53, C41, C21
+Keywords: unemployment, expectations, prediction, random forest, unemployment insurance, information
+Length: 57 pages
+Creation-Date: 2023-08-28
+Number: 2023-09
+File-URL: https://crest.science/RePEc/wpstorage/2023-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1648519 bytes
+Handle: RePEc:crs:wpaper:2023-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gerard J. van den Berg
+Author-Email: 
+Author-Workplace-Name: University of Groningen, University Medical Center Groningen, IFAU Uppsala, ZEW, IZA, CEPR
+Author-Name: Hanno Foerster
+Author-Email: 
+Author-Workplace-Name: Boston College, IZA
+Author-Name: Arne Uhlendorf
+Author-Email: 
+Author-Workplace-Name: CNRS and CREST, IAB Nuremberg, DIW, IZA
+Title: Structural Empirical Analysis of Vacancy Referrals with Imperfect Monitoring and the Strategic Use of Sickness Absence
+Abstract: This paper provides a structural analysis of the role of job vacancy referrals (VRs) by public employment agencies in the job search behavior of unemployed individuals, incorporating institutional features of the monitoring of search behavior by the agencies. Notably, rejections of VRs may lead to sanctions (temporary benefits reductions) while workers may report sick to avoid those. We estimate models using German administrative data from social security records linked with caseworker recorded data on VRs, sick reporting and sanctions. The analysis highlights the influence of aspects of the health care system on unemployment durations. We estimate that for around 25% of unemployed workers, removing the channel that enables strategic sick reporting reduces the mean unemployment duration by 4 days.
+Classification-JEL: J64, J65, C51, C54
+Keywords: unemployment, wage, sanctions, moral hazard, sickness absence, physician, structural estimation, counterfactual policy evaluation, unemployment duration
+Length: 46 pages
+Creation-Date: 2023-09-17
+Number: 2023-10
+File-URL: https://crest.science/RePEc/wpstorage/2023-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1026317 bytes
+Handle: RePEc:crs:wpaper:2023-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jean-Baptiste Michau
+Author-Email: jean-baptiste.michau@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique, France
+Author-Name: Yoshiyasu Ono
+Author-Email: ono@iser.osaka-u.ac.jp
+Author-Workplace-Name: Institute of Social and Economic Research, Osaka University, Japan
+Author-Name: Matthias Schlegl
+Author-Email: m-schlegl-4t5@sophia.ac.jp
+Author-Workplace-Name: Sophia University, Japan
+Title: The Preference for Wealth and Inequality: Towards a Piketty Theory of Wealth Inequality
+Abstract: What are the consequences of the preference for wealth for the accumulation of capital and for the dynamics of wealth inequality? Assuming that wealth per se is a luxury good, inequality tends to rise whenever the interest rate is larger than the economic growth rate. This induces the economy to converge towards an equilibrium with extreme wealth inequality, where the capital stock is equal to the golden rule level. Far from immiseration, this equilibrium results in high wages and in the golden rule level consumption for ordinary households. We then introduce shocks to the preference for wealth and show that progressive wealth taxation prevents wealth from being held by people with high saving rates. This permanently reduces the capital stock, which is detrimental to the welfare of future generation of workers. This also raises the interest rate, to the benefit of the property-owning upper-middle class. By contrast, a progressive consumption tax successfully and persistently redistributes welfare from the very rich to the poor.
+Classification-JEL: D31, E21, E22, H20
+Keywords: Capital accumulation, Progressive wealth tax, Wealth inequality, Wealth preference
+Length: 67 pages
+Creation-Date: 2023-11-15
+Number: 2023-11
+File-URL: https://crest.science/RePEc/wpstorage/2023-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1970947 bytes
+Handle: RePEc:crs:wpaper:2023-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-ENSAI and Rennes School of Business, Campus de Kerlann, Bruz
+Author-Name: Aurélien Eyquem
+Author-Email: aurelien.eyquem@unil.ch
+Author-Workplace-Name: Department of Economics, University of Lausanne, Internef, CH-1015 Lausanne, Switzerland
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-Institut Polytechnique Paris, Palaiseau, et CEPR
+Author-Name: Jonathan Goupille-Lebret
+Author-Email: jonathan.goupille-lebret@ens-lyon.fr
+Author-Workplace-Name: Univ Lyon, CNRS, GATE-LSE UMR 5824, F-69130 Ecully, France, ENS de Lyon, et CEPR
+Title: Inégalités de revenus et de patrimoines : Modèles, données et perspectives croisées
+Abstract: Bien que liees par l’etude d’un objet commun, les approches empiriques permettant de mesurer les inegalites de revenus et de patrimoines et les approches macroeconomiques semblent s’etre developpees de maniere relativement disjointe. Dans cet article, nous revenons sur les origines et developpements de ces deux litteratures. Nous montrons comment leurs evolutions recentes ouvrent la possibilite d’un dialogue fructueux, et l’illustrons par les travaux d’Auray et al. (2022), qui etudient les facteurs explicatifs des inegalites de revenus et de patrimoines en France depuis 1984.
+Classification-JEL: 
+Keywords: 
+Length: 36 pages
+Creation-Date: 2023-12-15
+Number: 2023-12
+File-URL: https://crest.science/RePEc/wpstorage/2023-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 909868 bytes
+Handle: RePEc:crs:wpaper:2023-12

@@ -1,0 +1,103 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Thomas Brodaty
+Title: La politique active de l'emploi en faveur des jeunes : les dispositifs ont-ils touché leur cible ?
+Handle: RePEc:adr:anecst:y:2007:i:85:p:3-40
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 3-40
+File-URL: http://www.jstor.org/stable/20079178
+File-Format: text/html
+Abstract: We evaluate the impacts of youth active labour market programs on employment outcomes, with a special attention paid to heterogeneous impacts according to recipients characteristics. Estimations, led with matching techniques, focus on French programs over the period 1986-1988. The results suggest a global effectiveness in the selection of recipients into the different programs.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Luc Behaghel
+Title: La protection de l'emploi des travailleurs Âgés en France : une étude de la contribution Delalande
+Handle: RePEc:adr:anecst:y:2007:i:85:p:41-80
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 41-80
+File-URL: http://www.jstor.org/stable/20079179
+File-Format: text/html
+Abstract: This paper analyses the offsetting effects of the Delalande tax, a measure introduced in 1987 in France to discourage firms from laying older workers off. The model predicts a reduction of the average unemployment rate among workers over 50 years old. Even though unemployment increases in the 50-54 age range that is not protected by the tax, this is more than offset by the sharp decrease of unemployment over 55
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Falilou Fall
+Title: Pension Reforms, Assets Returns and Wealth Distribution
+Handle: RePEc:adr:anecst:y:2007:i:85:p:81-96
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 81-96
+File-URL: http://www.jstor.org/stable/20079180
+File-Format: text/html
+Abstract: Does a pension reform exacerbate inequality in modern economies? We show that the PAYg system generates more inequality and decreases the interest rate. Our paper points out the importance of the heterogeneity of assets earnings and the unequal access that individuals have to them. In this context, the PAYg pension system generates more constrained-poor agents and a lower interest rate. The rich agents benefit from the reform at the expense of poor agents.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Dimitri Dubois
+Author-Name: Marc Willinger
+Author-Name: Phu Nguyen Van
+Title: Risque et sélection d'équilibre dans un jeu de  coordination : une analyse expérimentale
+Handle: RePEc:adr:anecst:y:2007:i:85:p:97-114
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 97-114
+File-URL: http://www.jstor.org/stable/20079181
+File-Format: text/html
+Abstract: Nous comparons les résultats expérimentaux de trois jeux de coordination de type "chasse au cerf" (stag-hunt). Contrairement à Battalio et al. (2001), notre protocole permet de maintenir constant le rapport des risques des deux stratégies lorsqu'on augmente la prime d'optimisation. De plus, ce protocole permet de tester l'effet d'une diminution du rapport des risques des deux stratégies, pour une prime d'optimisation constante. Nos résultats montrent que dans ce dernier cas, la fréquence du choix de la stratégie dominante en termes de risque croît fortement, alors que cette fréquence n'est pas affectée par un accroissement de la prime d'optimisation toutes choses égales par ailleurs. Cependant, nos résultats confirment ceux de Battalio et al. sur le fait qu'un accroissement de la prime d'optimisation favorise l'adoption de la meilleure réponse plus fréquemment et accroît la sensibilité à l'historique du jeu.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Gouriéroux
+Author-Name: Eric Renault
+Author-Name: Pascale Valery
+Title: Diffusion Processes with Polynomial Eigenfunctions
+Handle: RePEc:adr:anecst:y:2007:i:85:p:115-130
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 115-130
+File-URL: http://www.jstor.org/stable/20079182
+File-Format: text/html
+Abstract: The aim of this paper is to characterize the one-dimensional stochastic differential equations, for which the eigenfunctions of the infinitesimal generator are polynomials in y. Affine transformations of the Ornstein-Uhlenbeck process, the Cox-Ingersoll-Ross process and the Jacobi process belong to the solutions of this stochastic differential equation family. Such processes exhibit specific patterns of the drift and volatility functions and can be represented by means of a basis of polynomial transforms which can be used to approximate the likelihood function. We also discuss the constraints on parameters to ensure the nonnegativity of the volatility function and the stationarity of the process. The possibility to fully characterize the dynamic properties of these processes explain why they are benchmark models for unconstrained variables such as asset returns (Ornstein-Uhlenbeck), for nonnegative variables as volatilities or interest rates (Cox, Ingersoll, Ross), or for variables which can be interpreted as probabilities (Jacobi).
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrice Bertail
+Author-Name: Hugo Harrari-Kermadec
+Author-Name: Denis Ravaille
+Title: Divergence empirique et vraisemblance empirique généralisée
+Handle: RePEc:adr:anecst:y:2007:i:85:p:131-157
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 131-157
+File-URL: http://www.jstor.org/stable/20079183
+File-Format: text/html
+Abstract: In this paper, we generalize the results obtained with the Kullback distance (corresponding to empirical likelihood) and Cressie-Read metrics (generalized empirical likelihood) to general Phi*-discrepancies, for some convex functions Phi satisfying a few regularity properties. In particular, we introduce a new Bartlett correctable family of empirical discrepancies, the Quasi-Kullback, out of Cressie-Read family, which possess interesting finite sample properties. We conclude this work with some simulations in the multidimensional case for different discrepancies.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marie Lebreton
+Author-Name: Anne Peguin-Feissolle
+Title: Robust Tests for Heteroscedasticity in a general Framework
+Handle: RePEc:adr:anecst:y:2007:i:85:p:159-187
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 159-187
+File-URL: http://www.jstor.org/stable/20079184
+File-Format: text/html
+Abstract: In this paper, we suggest two heteroscedasticity tests that require little knowledge of the functional relationship determining the variance. The first one is based on a Taylor series expansion of the unknown scedastic function and the second one is based on artificial neural networks. These tests are easy to apply and perform well in our small sample simulations, but they possess asymptotically incorrect sizes except in the case of normal errors. Therefore, we propose a simple modification in order to correct this non-robustness property. We investigate the size and the power of these tests by Monte Carlo experiments by comparing them to well-known heteroscedasticity tests.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Mohamed El Hedi Arouri
+Title: L'intégration boursière internationale : Tests et effets sur la diversification
+Handle: RePEc:adr:anecst:y:2007:i:85:p:189-218
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 85
+Pages: 189-218
+File-URL: http://www.jstor.org/stable/20079185
+File-Format: text/html
+Abstract: This article studies the world stock markets integration for developed and emerging countries and investigate its effects on diversification. We test a partially segmented ICAPM using an asymmetric multivariate GARCH-in-Mean specification. Our results support the integration hypothesis and suggest that investors from all studied countries could expect statistically significant benefits from international diversification but that gains are considerably larger for emerging markets.
+

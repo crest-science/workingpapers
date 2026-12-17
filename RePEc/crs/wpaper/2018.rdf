@@ -1,0 +1,362 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Alexis Derumigny
+Author-Email: alexis.derumigny@ensae.fr
+Author-Workplace-Name: CREST; ENSAE
+Author-Name: Jean-David Fermanian
+Author-Email: jean-david.fermanian@ensae.fr
+Author-Workplace-Name: CREST; ENSAE
+Title: About Kendall's regression
+Abstract: Conditional Kendall's tau is a measure of dependence between two random variables, conditionally on some covariates. We study nonparametric estimators of such quantities using kernel smoothing techniques. Then, we assume a regression-type relationship between conditional Kendall's tau and covariates, in a parametric setting with possibly a large number of regressors. This model may be sparse, and the underlying parameter is estimated through a penalized criterion. The theoretical properties of all these estimators are stated. We prove non-asymptotic bounds with explicit constants that hold with high probability. We derive their consistency, their asymptotic law and some oracle properties. Some simulations and applications to real data conclude the paper.
+Keywords: conditional dependence measures, kernel smoothing, regression-type models
+Length: 60 pages
+Creation-Date: 2018-02-21
+Number: 2018-01
+File-URL: https://crest.science/RePEc/wpstorage/2018-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 597777 bytes
+Handle: RePEc:crs:wpaper:2018-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Facundo Piguillem
+Author-Email: facundo.piguillem@gmail.com
+Author-Workplace-Name: Einaudi Institute for Economics and Finance (EIEF)
+Author-Name: Alessandro Riboni
+Author-Email: alessandro.riboni@gmail.com
+Author-Workplace-Name: CREST
+Title: Fiscal Rules as Bargaining Chips
+Abstract: Most fiscal rules can be overridden by consensus. We show that this does not make them ine ectual. Since fiscal rules determine the outside option in case of disagreement, the opposition uses them as "bargaining chips" to obtain spending concessions. This political bargain reduces the debt accumulation problem. We analyze various rules and show that when political polarization is high, a government shutdown maximizes the opposition's bargaining power and leads to a sizeable debt reduction. When polarization is low, a balanced budget is preferable. Mandatory spending eliminates debt accumulation by removing political risk. However, it generates persistent static ineffciencies.
+Classification-JEL: H2, H6, D72
+Keywords: fiscal rules, government debt, legislative bargaining, political polarization, government shutdown, mandatory spending
+Length: 42 pages
+Creation-Date: 2018-03-08
+Number: 2018-02
+File-URL: https://crest.science/RePEc/wpstorage/2018-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 559471 bytes
+Handle: RePEc:crs:wpaper:2018-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Gouriéroux
+Author-Email: gouriero@ensae.fr
+Author-Workplace-Name: University of Toronto; Toulouse School of Economics; CREST
+Author-Name: Yang Lu
+Author-Email: luyang000278@gmail.com
+Author-Workplace-Name: University of Paris 13; Department of Economics (CEPN)
+Title: Negative Binomial Autoregressive Process
+Abstract: We introduce Negative Binomial Autoregressive (NBAR) processes for (univariate and bivariate) count time series. The univariate NBAR process is defined jointly with an underlying intensity process, which is autoregressive gamma. The resulting count process is Markov, with negative binomial conditional and marginal distributions. The process is then extended to the bivariate case with a Wishart autoregressive matrix intensity process. The NBAR processes are Compound Autoregressive, which allows for simple stationarity condition and quasi-closed form nonlinear forecasting formulas at any horizon, as well as a computationally tractable generalized method of moment estimator. The model is applied to a pairwise analysis of weekly occurrence counts of a contagious disease between the greater Paris region and other French regions.
+Classification-JEL: C32
+Keywords: Negative Binomial Process, Autoregressive Gamma, Poisson-Gamma Conjugacy, Intensity, Compound Autoregressive Process, Common Factor, Pairwise Analysis, Health Insurance
+Length: 44 pages
+Creation-Date: 2018-03-05
+Number: 2018-03
+File-URL: https://crest.science/RePEc/wpstorage/2018-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 537457 bytes
+Handle: RePEc:crs:wpaper:2018-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Modesto Gayo
+Author-Email: Modesto.Gayo@udp.cl
+Author-Workplace-Name: Instituto de Investigación en Ciencias Sociales (ICSO); Facultad de Ciencias Sociales e Historia; Universidad Diego Portales (UDP)
+Author-Name: Dominique Joye
+Author-Email: Dominique.Joye@unil.ch
+Author-Workplace-Name: Institut des sciences sociales; Faculté des sciences sociales et politiques; Université de Lausanne
+Author-Name: Yannick Lemel
+Author-Email: Yannick.Lemel@ensae.fr
+Author-Workplace-Name: CREST; GEMASS, Université Paris IV-Sorbonne
+Title: Testing the universalism of Bourdieu's homology: Structuring patterns of lifestyle across 26 countries
+Abstract: The homology idea contends that a very close relationship takes place between social positions (economic and cultural capital) and cultural practices. This idea is at the center of Pierre Bourdieu’s work La Distinction (1984[1979]) and the subsequent studies in the sociology of culture that considered this book a necessary landmark. In this paper, we use data from the International Social Survey Programme for comparing 26 countries from different geographical and cultural areas, in order to assess the homology thesis’ applicability with a large set of very different countries. Using canonical correlation analysis, our results underline how structurally similar are the wide set of countries analysed. On the one hand, we found an analogous hierarchy of activities and social positions or capitals. On the other hand, the level of association between the factorial axis defined on cultural activities and those axis calculated using capitals are also very similar.
+Length: 30 pages
+Creation-Date: 2018-04-03
+Number: 2018-04
+File-URL: https://crest.science/RePEc/wpstorage/2018-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 491437 bytes
+Handle: RePEc:crs:wpaper:2018-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jacques Melitz
+Author-Email: j.melitz@hw.ac.uk
+Author-Workplace-Name: CREST; ENSAE; CEPII
+Author-Name: Farid Toubal
+Author-Email: ftoubal@ens-cachan.fr
+Author-Workplace-Name: CREST; ENS de Paris-Saclay; CEPII
+Title: Somatic Distance, Cultural Affinities, Trust And Trade
+Abstract: Somatic distance, or differences in physical appearance, proves to be extremely important in the gravity model of bilateral trade in conformity with results in other areas of economics and outside of it in the social sciences. This is also true quite independently of survey evidence about bilateral trust. These findings are obtained in a sample of the 15 members of the European Economic Association in 1996. Robustness tests also show that somatic distance has a more reliable influence on bilateral trade than the other cultural variables. The article finally discusses the interpretation and the breadth of application of these results.
+Classification-JEL: F10, F40, Z10
+Keywords: Somatic distance, Cultural interactions, Trust, Language, Bilateral Trade
+Length: 18 pages
+Creation-Date: 2018-04-01
+Number: 2018-05
+File-URL: https://crest.science/RePEc/wpstorage/2018-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 80686 bytes
+Handle: RePEc:crs:wpaper:2018-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurent Linnemer
+Author-Email: Laurent.Linnemer@ensae.fr
+Author-Workplace-Name: CREST; ENSAE
+Author-Name: Michael Visser
+Author-Email: Michael.Visser@ensae.fr
+Author-Workplace-Name: CREST; ENSAE; CNRS; CRED
+Title: Jean-Michel Grandmont A forthcoming mind
+Abstract: This profile of Jean-Michel Grandmont is based on several interviews we had with him between September 2016 and April 2017. The interviews took place at our CREST offices, located at that time in Malakoff, just south of Paris. The objective of the profile is twofold. First, we trace the career of this highly influential mathematical economist who made seminal contributions to the fields of monetary economics, temporary equilibrium, business cycle theory, and aggregation of individual behavior. Second, we show how Grandmont and his colleagues contributed to changing the French landscape of economic research.
+Classification-JEL: B31, D5, D7, E3
+Keywords: General Equilibrium, Money, Nonlinear Dynamics
+Length: 34 pages
+Creation-Date: 2018-05-17
+Number: 2018-06
+File-URL: https://crest.science/RePEc/wpstorage/2018-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 7342246 bytes
+Handle: RePEc:crs:wpaper:2018-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphanie Combes
+Author-Email: stephanie.combes@gmail.com
+Author-Workplace-Name: CREST; INSEE
+Author-Name: Pauline Givord
+Author-Email: pauline.givord@ensae.fr
+Author-Workplace-Name: CREST; INSEE
+Title: Selective matching: gender gap and network formation in research
+Abstract: This paper explores how the academic network extends and its consequences on research outcomes. Using a large academic bibliographic database in research in economics (RePEc), we model first the probability that two researchers collaborate, and secondly the impact of network indicators on the citation rate of research articles. Our results show the existence of a gender-based bias in the researcher matching process. Researchers are more likely to coauthor together when they are of the same gender, even when we control for productivity and proximity in the academic network before they match, as well as unobservable fixed effects of the pair of researcher. This effect is observed mostly at the beginning of the career and fades with the seniority. We also observe that network indicators have a positive impact on the citation index of research articles, suggesting that these selective matching mechanisms may have cumulative effects.
+Classification-JEL: J24, O31, J45
+Keywords: network analysis, selective matching, gender gap, Probit regression with fixed effects, quantile regression
+Length: 35 pages
+Creation-Date: 2018-06-16
+Number: 2018-07
+File-URL: https://crest.science/RePEc/wpstorage/2018-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 646619 bytes
+Handle: RePEc:crs:wpaper:2018-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Gouriéroux
+Author-Email: Christian.gourieroux@ensae.fr
+Author-Workplace-Name: University of Toronto, TSE and PSL
+Author-Name: Alain Monfort
+Author-Email: Alain.monfort@ensae.fr
+Author-Workplace-Name: CREST
+Author-Name: Jean-Michel Zakoian
+Author-Email: Jean-Michel.Zakoian@ensae.fr
+Author-Workplace-Name: CREST; University of Lille
+Title: Consistent Pseudo-Maximum Likelihood Estimators and Groups of Transformations
+Abstract: In a transformation model yt = c[a(xt, ß),ut], where the errors ut are i.i.d and independent of the explanatory variables xt, the parameters can be estimated by a pseudo-maximum likelihood (PML) method, that is, by using a misspecified distribution of the errors, but the PML estimator of ß is in general not consistent. We explain in this paper how to nest the initial model in an identified augmented model with more parameters in order to derive consistent PML estimators of appropriate functions of parameter ß. The usefulness of the consistency result is illustrated by examples of systems of nonlinear equations, conditionally heteroskedastic models, stochastic volatility, or models with spatial interactions.
+Keywords: Pseudo-Maximum Likelihood, Transformation Model, Identification, Consistency, Stochastic Volatility, Conditional Heteroskedasticity, Spatial Interactions
+Length: 24 pages
+Creation-Date: 2018-06-01
+Number: 2018-08
+File-URL: https://crest.science/RePEc/wpstorage/2018-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 553022 bytes
+Handle: RePEc:crs:wpaper:2018-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Elise Coudin
+Author-Email: elise.coudin@ensae.fr
+Author-Workplace-Name: CREST; INSEE
+Author-Name: Sophie Maillard
+Author-Email: sophie.maillard@insee.fr
+Author-Workplace-Name: INSEE
+Author-Name: Maxime Tô
+Author-Email: maxime.to@ucl.ac.uk
+Author-Workplace-Name: Institut des Politiques Publiques; University College London; Institute for Fiscal Studies
+Title: Family, Firms and the Gender Wage Gap in France
+Abstract: This paper explores how two main channels explaining the gender wage gap, namely the heterogeneity of firm pay policies and sex-specific wage consequences of parenthood, interact. We explore the firm heterogeneity channel by applying the model proposed by Card, Cardoso, and Kline 2016. After controlling for individual and firm heterogeneity, we show that the sorting of women into lower-paying firms accounts for 11 % of the average gender wage gap in the French private sector, whereas within-firm gender inequality does not contribute to the gap. Performing these decompositions all along workers’ life cycle, we find evidence that this sorting mechanism activates shortly after birth. These gender-specific and dynamic firm choices generate wage losses all along mothers’ careers, in addition to direct child wage penalties. After birth, mothers tend to favor firms with more flexible work hours and home proximity, which may be detrimental to their labor market opportunities, as, within these contexts, firms may gain relative monopsonic power.
+Classification-JEL: J31, J71, J16
+Keywords: gender wage gap, gender inequalities, linked employer-employee, data, two-way fixed effect models, discrimination
+Length: 64 pages
+Creation-Date: 2018-06-01
+Number: 2018-09
+File-URL: https://crest.science/RePEc/wpstorage/2018-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1605286 bytes
+Handle: RePEc:crs:wpaper:2018-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Michel Balinski
+Author-Email: mbalinski@gmail.com
+Author-Workplace-Name: CREST; CNRS ; Ecole Polytechnique
+Title: Réponse à des Critiques du Jugement Majoritaire
+Abstract: L'article de J.-F. Laslier [26] presente une description tres etrange du nouveau mode de scrutin appele le jugement majoritaire; de ses proprietes; de ses supposes paradoxes et antecedents. Cette r eponse clarifie les faits.
+Length: 23 pages
+Creation-Date: 2018-06-01
+Number: 2018-10
+File-URL: https://crest.science/RePEc/wpstorage/2018-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 370601 bytes
+Handle: RePEc:crs:wpaper:2018-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jacques Melitz
+Author-Email: j.melitz@hw.ac.uk
+Author-Workplace-Name: CREST; ENSAE; CEPII
+Author-Name: Farid Toubal
+Author-Email: ftoubal@ens-cachan.fr
+Author-Workplace-Name: CREST; ENS de Paris-Saclay; CEPII
+Title: Somatic Distance; Trust and Trade
+Abstract: Somatic distance; or differences in physical appearance; proves to be extremely important in the gravity model of bilateral trade in conformity with results in other areas of economics and outside in the social sciences. This is also true independently of survey evidence about bilateral trust. These findings are obtained in a sample of the 15 members of the European Economic Association in 1996. Robustness tests also show that somatic distance; as well as co-ancestry; has a more reliable influence on bilateral trade than the other cultural variables. The article finally discusses the interpretation and breadth of application of these results.
+Classification-JEL: F10; F40; Z10
+Keywords: Somatic distance, Cultural interactions, Co-ancestry, Trust, Language, Bilateral Trade.
+Length: 27 pages
+Creation-Date: 2018-08-01
+Number: 2018-11
+File-URL: https://crest.science/RePEc/wpstorage/2018-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 209845 bytes
+Handle: RePEc:crs:wpaper:2018-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: victor Lyonnet
+Author-Email: victor.lyonnet@hec.edu
+Author-Workplace-Name: CREST; HEC Paris
+Title: Asset-liability management in life insurance: Evidence from France
+Abstract: This paper studies the asset-liability management of life insurers. We start with a life insurance investor’s problem of the optimal date to redeem; as a function of taxes and rates of return. The model predicts that life insurers whose investors’ contract age is relatively young should be more exposed to redemption risk. We then build a novel confidential dataset and test whether life insurers’ portfolio choice is responsive to redemption risk. Using different measures of redemption risk and controlling for year fixed effects; we find that a one standard deviation increase in redemption risk is associated with an average decrease in the share of directly-held stocks by 2.3% or slightly more than one-half of its standard deviation (4.5%). This result remains valid when accounting for indirect stock investment through funds. Finally; we check our model’s prediction that redemption risk depends on insurers’ investor contract age and use this to propose and exogenous measure of redemption risk and make a causal attempt.
+Classification-JEL: G22; G28; G32
+Keywords: Insurance companies, life insurance, surrender risk, redemption risk.
+Length: 31 pages
+Creation-Date: 2018-08-05
+Number: 2018-12
+File-URL: https://crest.science/RePEc/wpstorage/2018-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1005051 bytes
+Handle: RePEc:crs:wpaper:2018-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stépahne Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST; ENSAI; ULCO
+Author-Name: Nicolas Lepage-Saucier
+Author-Email: nicolas.lepage-saucier@ensai.fr
+Author-Workplace-Name: CREST; ENSAI
+Author-Name: Purevdorj Tuvaandor
+Author-Email: purevdorj.tuvaandorj@ensai.fr
+Author-Workplace-Name: CREST; ENSAI
+Title: Doubly Robust GMM Inference and Differentiated Products Demand Models
+Abstract: This paper develops robust inference methods for moment condition models implemented with a n1=2-consistent auxiliary estimator of the nuisance parameters. When applied to models subject to weak identification and boundary parameter problems; they simultaneously overcome both irregularities and are asymptotically pivotal with minimal assumptions on the parameter space. If these problems are not present in the data; they are asymptotically equivalent to standard statistics for nonlinear models. They also have similar computational requirements. We apply our tests to the differentiated products demand model; which may suffer from both problems: the variance of the random coefecients is often close to zero; causing the boundary parameter problem; and the strength of the available instruments is often put in doubt; which may cause weak identification. We evaluate the performance of the proposed tests by simulations. 
+Keywords: Boundary parameter, heterogeneity, pivotal statistic, random utility, robust inference, weak identification.
+Length: 78 pages
+Creation-Date: 2018-08-25
+Number: 2018-13
+File-URL: https://crest.science/RePEc/wpstorage/2018-13.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 980160 bytes
+Handle: RePEc:crs:wpaper:2018-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST; ENSAI ; ULCO
+Author-Name: David L. Fuller
+Author-Email: fullerd@uwosh.edu
+Author-Workplace-Name: University of Wisconsin-Oshkosh
+Author-Name: Damba Lkhagvasuren
+Author-Email: damba.lkhagvasuren@concordia.ca
+Author-Workplace-Name: Concordia University; CIREQ
+Title: Unemployment Insurance Take-up Rates in an Equilibrium Search Model
+Abstract: From 1989-2012; on average 23% of those eligible for unemployment insurance (UI) benefits in the US did not collect them. In a search model with matching frictions; private information associated with the UI non-collectors implies the market equilibrium is not Pareto optimal. The cause of the Pareto inefeciency is characterized along with the key features of collector vs. non-collector outcomes. Non-collectors transition to employment at a faster rate and a lower wage relative to the Pareto optimal arrival rates and wages. Quantitatively; this implies 1:71% welfare loss in consumption equivalent terms for the average worker; with a 3:85% loss conditional on non-collection. With an endogenous take-up rate; the unemployment rate and average duration of unemployment respond significantly slower to changes in the UI benefit level; relative to the standard model with a 100% take-up rate.
+Classification-JEL: E61; J32; J64; J65
+Keywords: Unemployment insurance, take-up, calibration, matching frictions, search.
+Length: 83 pages
+Creation-Date: 2018-09-16
+Number: 2018-14
+File-URL: https://crest.science/RePEc/wpstorage/2018-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 686131 bytes
+Handle: RePEc:crs:wpaper:2018-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Michel Balinski
+Author-Email: michel.balinski@polytechnique.edu 
+Author-Workplace-Name: CREST; CNRS; Ecole Polytechnique
+Author-Name: Rida Laraki
+Author-Email: rida.laraki@dauphine.fr 
+Author-Workplace-Name: CNRS, LAMSADE, Université Paris-Dauphine; PSL; Department of Computer Science, University of Liverpool
+Title: Majority Judgment vs. Approval Voting
+Abstract: Majority judgment (MJ) and approval voting (AV) are compared in theory and practice. Criticisms of MJ and claims that AV is superior are refuted. The two primary criticisms have been that MJ is not "Condorcet-consistent" and that it admits the "no-show" paradox. That MJ is not Condorcet-consistent is a good property shared with AV: the domination paradox shows majority rule may well err in an election between two. Whereas the no-show paradox is in theory possible with MJ it is as a practical matter impossible. For those who believe this extremely rare phenomenon is important it is proven that MJ with three grades cannot admit the no-show paradox. In contrast; AV suffers from serious drawbacks because voters can only "tick" or "approve" candidates at best only Approve or Disapprove each candidate. With AV voters cannot express their opinions adequately; experiments show that Approve is not the opposite of Disapprove; and although AV does not admit the no-show paradox it admits the very closely allied "no-show syndrome and insensitivity." Two is too few. Substantive debate must concern three or more grades.
+Keywords: Majority judgment, majority rule, approval voting, Condorcetconsistency, domination paradox, no-show paradox, no-show syndrome.
+Length: 37 pages
+Creation-Date: 2018-10-01
+Number: 2018-15
+File-URL: https://crest.science/RePEc/wpstorage/2018-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 473144 bytes
+Handle: RePEc:crs:wpaper:2018-15
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Luca Bittarello
+Author-Email: luca.bittarello@u.northwestern.edu
+Author-Workplace-Name: Northwestern University
+Author-Name: Francis Kramarz
+Author-Email: francis.kramarz@ensae.fr
+Author-Workplace-Name: CREST
+Author-Name: Alexis Maitre
+Author-Email: alexis.maitre@sciencespo.fr
+Author-Workplace-Name: Sciences Po.
+Title: The Task Content of Occupations
+Abstract: This paper evaluates how an increase in the supply of skilled labor affects task assignment within and between occupations. Guided by a simple theoretical framework; we exploit detailed information about individual workers’ tasks from multiple surveys to examine the impact of a twofold rise in the share of university graduates in the French workforce between 1991 and 2013. Our identification strategy uses variation in the change in the graduate share across local labor markets. We find that higher average educational attainment is associated with more routine; fewer cognitive and fewer social tasks within occupations and with fewer routine; more cognitive and more social tasks across occupations.
+Classification-JEL: J21; J24; J31
+Length: 21 pages
+Creation-Date: 2018-10-07
+Number: 2018-16
+File-URL: https://crest.science/RePEc/wpstorage/2018-16.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 753746 bytes
+Handle: RePEc:crs:wpaper:2018-16
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST; ENSAI; Université du Littoral Côte d’Opale
+Author-Name: Aurélien Eyquem
+Author-Email: Aurelien.eyquem@univ-lyon2.fr
+Author-Workplace-Name: Université Lumière Lyon 2 ; GATE-LSE ; Institut universitaire de France
+Title: Robots in a Small Open Economy
+Abstract: In this paper, we build a small open-economy model la Ghironi & Melitz (2005) with endogenously produced and traded varieties and automation to analyze the effects of a slow-moving, permanent automation shock. Our results are threefold: (i) in the long run a permanent automation shock effectively produces a displacement effect that increases wage inequality between routine and non-routine workers, as well as a fall (increase) in the demand of firms for routine (non-routine) labor, (ii) the relative impact on routine and non-routine labor eventually depends on the relative size of labor supply elasticities, (iii) the external effects of an automation shock remain limited at best.
+Classification-JEL: E32, E52, F41
+Keywords: Robots, Automation, Employment, Open-economy
+Length: 26 pages
+Creation-Date: 2018-10-01
+Number: 2018-17
+File-URL: https://crest.science/RePEc/wpstorage/2018-17.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 386971 bytes
+Handle: RePEc:crs:wpaper:2018-17
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST; ENSAI; Université du Littoral Côte d’Opale
+Author-Name: David L. Fuller
+Author-Email: fullerd@uwosh.edu
+Author-Workplace-Name: Université du Wisconsin-Oshkosh
+Title: Eligibility, Experience Rating, and Unemployment Insurance Take-up
+Abstract: In this paper we investigate the causes and consequences of "unclaimed" unemployment insurance (UI) benefits. A search model is developed where the costs to collecting UI benefits include both a traditional "fixed" administrative cost and an endogenous cost arising from worker and firm interactions. Experience rated taxes give firms an incentive to challenge a worker's UI claim, and these challenges are costly for the worker. Exploiting data on improper denials of UI benefits across states in the U.S. system, a two-way fixed e ects analysis shows a statistically significant negative relationship between the improper denials and the UI take-up rate, providing empirical support for our model. We calibrate the model to elasticities implied by the two-way fixed e ects regression to quantify the relative size of these UI collection costs. The results imply that on average the costs associated with firm challenges of UI claims account for 42% of the total costs of collecting, with improper denials accounting for 6% of the total cost. The endogenous collection costs imply the unemployment rate responds much slower to changes in UI benefits relative to a model with fixed collection costs. Finally, removing all eligibility requirements and allowing workers to collect UI benefits without cost increases welfare by almost 5% with minimal impact on the unemployment rate.
+Classification-JEL: E61, J32, J64, J65
+Keywords: Unemployment Insurance, Take-up Rate, Experience Rating, Matching Frictions, Search
+Length: 66 pages
+Creation-Date: 2018-10-03
+Number: 2018-18
+File-URL: https://crest.science/RePEc/wpstorage/2018-18.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 713273 bytes
+Handle: RePEc:crs:wpaper:2018-18

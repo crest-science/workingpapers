@@ -1,0 +1,69 @@
+﻿Template-Type: ReDIF-Article 1.0
+Author-Name: Aïcha Ben Dhia
+Author-Name: Esther Mbih
+Title: Do Informational Frictions Affect Enrollment in Public-Sponsored Training? Results from an Online Experiment
+Handle: RePEc:adr:anecst:y:2023:i:152:p:1-42
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:152
+Pages: 1-42
+File-URL: https://www.jstor.org/stable/48754783
+File-Format: text/html
+DOI: 10.2307/48754783
+Abstract: Despite massive and increasing public spending in training for the unemployed, little is known about how job seekers decide to enroll in a training program. Decisions related to job training might be undermined by informational gaps, especially about program costs, enrollment procedures, and expectations of reemployment chances. This paper reports the results of a low-cost intervention aimed at testing for the existence of misinformation about training costs and returns, and its impact on enrollment. Partnering with the French Public Employment Services and the largest training provider in France, we sent 50,000 emails advertising training opportunities to job seekers in four regions of France in late summer 2016. We randomly added short messages on training costs, registration procedures, and training returns to the basic email template. We find that receiving an email with a message emphasizing training returns in terms of employment more than doubles the likelihood that job seekers call back the training center. However, callback rates are low in absolute value (less than one percent) and we detect no impact on enrollment one to six months after the intervention. We provide suggestive evidence that the effects on callbacks are driven by increasing salience of basic information about training rather than by belief updating.
+Classification-JEL: C93, D04, D83, J24, J68
+Keywords: Information, Vocational, Training, Random Field Experiment, Unemployment Policy Evaluationn
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Mark Stater
+Author-Name: Christopher Hoag
+Title: Including the Instruments in the Regression is the Hausman Test
+Handle: RePEc:adr:anecst:y:2023:i:152:p:43-64
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:152
+Pages: 43-64
+File-URL: https://www.jstor.org/stable/48754784
+File-Format: text/html
+DOI: 10.2307/48754784
+Abstract: The Hausman test evaluates the potential endogeneity of a regressor by examining an artificial regression that includes the residuals from a first-stage regression of the endogenous variable on the available instruments. We highlight a conceptually simpler way to compute the Hausman test statistic: include the instruments in the original regression. When the model with potentially endogenous variables is exactly identified, a test of statistical significance on the coefficients of the residuals in the artificial regression algebraically equals the test of statistical significance on the coefficients of the instruments included in the original regression. The test statistic equality holds across multiple classical tests, including robust or cluster-robust versions of the Wald test, the robust score test, and the likelihood ratio test. We then modify the original Hausman test to extend the result to the overidentified case. Adding the instruments to the original regression provides a simple method of computing the Hausman test.
+Classification-JEL: C18, C36
+Keywords: Hausman Test, Instrumental Variables
+
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: David Masclet
+Author-Name: Thérèse Rebière
+Title: Comparing Real and Hypothetical Incentives in Giving and Money Burning Experiments
+Handle: RePEc:adr:anecst:y:2023:i:152:p:65-102
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:152
+Pages: 65-102
+File-URL: https://www.jstor.org/stable/48754785
+File-Format: text/html
+DOI: 10.2307/48754785
+Abstract: This paper examines experimentally how social and anti-social decisions respond to hypothetical or real incentives. Our experiment consists of three games: i) a Modified Dictator Game, ii) a Money Giving Game, and iii) a Money Burning Game. Although we find different size effects (quantitative differences) across treatments, our data indicate very similar directional changes (qualitative similarities) relative to initial endowment distribution and the price of the decision. These findings suggest that if we are mainly interested in qualitative (directional) findings, then using hypothetical incentives may be relevant and considered as a diluted version of the real ones.
+Classification-JEL: C90, C91, D00
+Keywords: Real versus Hypothetical Incentives, Experiments, Social and anti-social Preferences
+
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hajare El Hadri
+Author-Name: Daniel Mirza
+Author-Name: Isabelle Rabaud
+Title: Natural Disasters, Bilateral Exports and Foreign Consumers' Altruism
+Handle: RePEc:adr:anecst:y:2023:i:152:p:103-133
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:152
+Pages: 103-133
+File-URL: https://www.jstor.org/stable/48754786
+File-Format: text/html
+DOI: 10.2307/48754786
+Abstract: This paper highlights different channels through which natural disasters affect exports of agricultural products in developing countries, along different mechanisms arising from supply and demand. By using disaster variables (occurrence and intensity) from EM-DAT and GeoMet datasets with trade data at the 6 digit-HS level, our first estimates point to a non-robust relationship between disasters and agricultural exports from developing countries. We then argue that this non-statistical relationship hides two opposite effects: one supply effect negative on exports (i.e. reduction in capabilities of production); and a foreign demand effect (ie. altruism hypothesis), positive on exports. Using complementary data sources on a subset of products at hand, we could detect a supply effect. More interestingly, we were able to estimate a new demand effect across many alternative identifying variables, methods and controls. The detection of this positive effect, consistent with foreign consumers’ altruism, is new in the literature. It explains at least partly why disasters might not lead to very important falls in exports in developing countries.
+Classification-JEL: Q54, F18, Q17, F14
+Keywords: Natural Disasters, Trade and Environment, Agriculture in International Trade, Empirical Studies of Trade

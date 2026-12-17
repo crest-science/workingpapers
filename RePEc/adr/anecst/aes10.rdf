@@ -1,0 +1,87 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hal R. Varian
+Title: Le principe d'arbitrage en économie financiere
+Handle: RePEc:adr:anecst:y:1988:i:10:p:1-22
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 1-22
+File-URL: http://www.jstor.org/stable/20075693
+File-Format: text/html
+Abstract: This paper shows the power of the arbitrage principle in financial economics. This principle yields some equilibrium conditions which can be used to calculate the values of many securities and financial assets. It is applied to the comparison between American and European options. It is also shown how the principle may serve to evaluate derivative assets.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Florence Naegelen
+Title: L'Enchére optimale dans l'hypothése de dépendance des évaluations : une caractérisation
+Handle: RePEc:adr:anecst:y:1988:i:10:p:23-43
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 23-43
+File-URL: http://www.jstor.org/stable/20075694
+File-Format: text/html
+Abstract: When the seller has only incomplete information about the agents' willingness to pay for the good up for sale, under the hypothesis of risk neutraly, an optimal auction does not lead to the full appropriation of the surplus by the seller when the agents' evaluations are independent. This result is however no more valid when those evaluations are correlated. The object of this article is to explicit the attribution and paiement rules of an auction which enables the seller to capture the full surplus in a model with two agents, when the evaluations, which can assume two values, are positively or negatively correlated.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrick Artus
+Title: Le partage du profit: fondements microéconomiques et effets macroéconomiques
+Handle: RePEc:adr:anecst:y:1988:i:10:p:45-73
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 45-73
+File-URL: http://www.jstor.org/stable/20075695
+File-Format: text/html
+Abstract: According to M. Weitzman, profit-sharing permits to increase employment and to make it less sensitive to the unfavourable disturbances that may affect the economy. However, some doubts have arisen about the actual existence of those benefits of profit-sharing. Moreover, one does not really know if profit-sharing can appear in an endogenous way, or if it requires public intervention or incentives. This paper adresses the following issues: - how can profit sharing result from the bargaining between firms and tradeunions for the determination of wages or of wages and employment; - in which cases can this system actually reduce involunatry employment; the case of underemployment due to an efficiency wage problem is specially analyzed; - what are the agregate macroeconomic effects of profit-sharing on employment and wages, and does it have stabilizing properties.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Denyse L. Dagenais
+Author-Name: Marcel G. Dagenais
+Title: Modéle d'analyse du cheminement des étudiants dans un programme universitaire de premier cycle
+Handle: RePEc:adr:anecst:y:1988:i:10:p:75-96
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 75-96
+File-URL: http://www.jstor.org/stable/20075696
+File-Format: text/html
+Abstract: The suggested statistical model make it possible to analyze simultaneously the effect of the student's characteristics, when entering the program, on his perseverance as well as on his performance, as measured by his avarage grade. The model takes into account the fact that no such grade is available for non-persevering students. Our study suggests that the statistical model is quite appropriate and that the same characteristics have a different impact on perseverance and performance.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Robert
+Title: Performances d'estimateurs à rétrécisseur en situation de multicolinéarité
+Handle: RePEc:adr:anecst:y:1988:i:10:p:97-119
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 97-119
+File-URL: http://www.jstor.org/stable/20075697
+File-Format: text/html
+Abstract: Near collinearities among explicative variables in a regression model have unwanted effects on the least squares estimator. They inflate the variances of least squares regression coefficient estimates and introduce a lack of fiability for this estimator. In this paper, we define precisely the notion of multicollinearity, then we show why a minimax shrinkage estimator cannot bring any significant improvement over the LSE in the estimation of the components responsible for multicollinearity. In the last part, we propose a generalization of the principal components estimators which performs rather well in a bounded neighborhood of 0.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alberto Holly
+Author-Name: Jan R. Magnus
+Title: A Note on Instrumental Variables and Maximum Likelihood Estimation Procedures
+Handle: RePEc:adr:anecst:y:1988:i:10:p:121-138
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 121-138
+File-URL: http://www.jstor.org/stable/20075698
+File-Format: text/html
+Abstract: This paper presents two alternative formulations of the instrumental variables (IV) procedure. One of the formulations, termed the "completed model", serves to show, in a general way, that the IV estimator of a vector of regression parameter is asymptotically as efficient as the maximum likelihood estimator, under the hypothesis of normality. The expressions for the information matrix and its inverse are obtained. The calculation of this inverse requires some new results of matrix algebra that are demonstrated in an appendix.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Danielle Bourlange
+Author-Name: Catherine Doz
+Title: Pseudo-maximum de vraisemblance: expériences de simulations dans le cadre d'un model de Poisson
+Handle: RePEc:adr:anecst:y:1988:i:10:p:139-176
+Journal: Annals Of Economics and Statistics
+Year: 1988
+Issue: 10
+Pages: 139-176
+File-URL: http://www.jstor.org/stable/20075699
+File-Format: text/html
+Abstract: This paper presents a study of the finite sample properties of the pseudo-maximum likelihood estimators in the case of a Poisson model. The simulations have been realized with control variates, a method which has considerably improved the accuracy of the results obtained. The negative binomial p. d. f. gives better estimators, for the pseudo-maximum likelihood method, than gamma or normal p. d. f. The quasi-generalized pseudo-maximum likelihood method really improves the results, whichever of those three p. d. f.'s is used.
+

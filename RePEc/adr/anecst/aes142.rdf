@@ -1,0 +1,176 @@
+﻿Template-Type: ReDIF-Article 1.0
+Author-Name: Thierry Magnac 
+Author-Name: Arnaud Maurel 
+Author-Name: Matthew Shum
+Title: Introduction to the Special Issue on Advances in Structural Microeconometrics
+Handle: RePEc:adr:anecst:y:2021:i:142:p:1-4
+Journal: Annals of Economics and Statistics
+Year:2021
+Issue:142
+Pages:1-4
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0001
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0001
+Abstract: Introduction to the special issue on Advances in Structural Microeconometrics.
+Classification-JEL: Y20
+Keywords: Editorial
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Fernando Saltiel 
+Title: Fast-Tracked to Success: Evidence on the Returns to Vocational Education in Switzerland
+Handle: RePEc:adr:anecst:y:2021:i:142:p:5-44
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 5-44
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0005
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0005
+Abstract: I estimate the returns to vocational education in Switzerland, which has the highest share of secondary students in firm-based vocational education across developed countries. I present a discrete choice model of secondary tracking decisions and tertiary education. I rely on longitudinal data encompassing students' age fifteen test scores, non-cognitive skills, educational progression and age-30 labor market outcomes. The model considers specific upper-secondary tracking choices along with tertiary degree completion. Students sort into academic tracks based on their cognitive and non-cognitive ability. There are negative returns to academic studies relative to vocational tracks, yet these vary by the specific vocational track under consideration. There are positive returns to higher education for students in all upper-secondary tracks, with larger returns for those who pursued vocational tracks. I find a negative continuation value of academic studies relative to vocational education along with evidence of dynamic substitutability, with varying significance across specific vocational tracks. The strong linkage between vocational tracks and tertiary schooling drives positive outcomes for students in these tracks.
+Classification-JEL: J24, I26
+Keywords: Vocational Education, Returns to Skills, Unobserved Heterogeneity
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Tyler Ransom 
+Title: Selective Migration, Occupational Choice, and the Wage Returns to College Majors
+Handle: RePEc:adr:anecst:y:2021:i:142:p:45-110
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 45-110
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0045
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0045
+Abstract: I examine the extent to which the monetary returns to college majors are influenced by selective migration and occupational choice across locations in the US. To quantify the role of selection, I develop and estimate an extended Roy model of migration, occupational choice, and earnings where, upon completing their education, individuals choose a location in which to live and an occupation in which to work. In order to estimate this high-dimensional choice model, I make use of machine learning methods that allow for model selection and estimation simultaneously in a non-parametric setting. I find that OLS estimates of the return to business and STEM majors relative to education majors are biased upward by 15% at the median. Selection is strongest in locations in the Northeastern US.
+Classification-JEL: I2, J3, R1
+Keywords: Vocational Education, Returns to Skills, Unobserved Heterogeneity
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Mauricio Tejada 
+Author-Name: Claudia Piras 
+Author-Name: Luca Flabbi 
+Author-Name: Monserrat Bustelo 
+Title: Gender Gaps in Latin American Labor Markets: Implications from an Estimated Search Model
+Handle: RePEc:adr:anecst:y:2021:i:142:p:111-178
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 111-178
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0111
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0111
+Abstract: We develop and estimate a search model that captures the specific characteristics of Latin America and Caribbean (LAC) labor markets and the crucial differences between men and women. Labor force participation decisions are integrated in the labor market dynamics, taking into account sample selection over unobservables. The model is estimated on four LAC countries (Argentina, Chile, Colombia and Mexico) and on three education levels (Primary, Secondary and Tertiary). We use the estimated model to study changes in gender gaps and in output implied by policies that increase the labor force participation of women. We focus on four policies: an increase in the provision of child care, an increase in average female productivity, a gender-based contribution rate for formal employees, and changes in formality and informality costs. We find that the impact on the extensive margin of the female labor supply is the main channel responsible for the policy-induced increase in output.
+Classification-JEL: J24, J3, J64, O17
+Keywords: Gender Gaps, Female Labor Force Participation, Labor Market Frictions, Search and Matching, Nash Bargaining, Informality
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Victor Aguirregabiria
+Author-Name: Jiaying Gu
+Author-Name: Yao Luo
+Author-Name: Pedro Mira
+Title: Diffusion of COVID-19 in Social and Production Networks: Simulation Evidence from a Dynamic Model
+Handle: RePEc:adr:anecst:y:2021:i:142:p:179-210
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 179-210
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0179
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0179
+Abstract: This paper presents a dynamic model to evaluate economic and public health effects of the diffusion of COVID-19. Our framework combines a SIR epidemiological model of virus diffusion with a dynamic game of network production and social interactions. The economy comprises three types of geographic locations: homes, workplaces, and consumption places. Each individual has her own set of locations where she develops her life. The combination of these sets for all the individuals determines the economy's production and social network. Every day, individuals choose to work and consume either outside (with physical interaction with other people) or remotely (from home, without physical interactions). Working (and consuming) outside is more productive and generates stronger complementarities (positive externality). However, in the presence of a virus, working outside facilitates infection and the diffusion of the virus (negative externality). Individuals are forward-looking. We calibrate the model and implement numerical experiments to evaluate the health and economic impact of several counterfactual public policies: subsidies for working at home; testing policies; herd immunity; and changes in the network structure. These policies generate substantial differences in the propagation of the virus and its economic impact.
+Classification-JEL: C57, C73, L14, L23, I18
+Keywords: Virus Diffusion, Dynamics, Production and Social Networks, Production Externalities, Public Health
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Baiyu Dong
+Author-Name: Yu-Wei Hsieh
+Title: Diffusion of COVID-19 in Social and Production Networks: Simulation Evidence from a Dynamic Model
+Handle: RePEc:adr:anecst:y:2021:i:142:p:211-234
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 211-234
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0211
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0211
+Abstract: When capital is mismeasured, two problems arise. First, the extent of capital misallocation and the potential loss of Total Factor Productivity (TFP) are overestimated. Second, the parameter estimates of the production function are biased. To address these issues, we apply a novel Fourier-based method to estimate a CES production function, controlling for both endogeneity and measurement errors. Using Korean plant-level manufacturing data, we construct two capital measures by considering embodied technological change and capital utilization. We find that, on average, the signal-to-noise ratio of the capital measures is around 4. The elasticity of substitution between capital and labor is overestimated by 15%. The measured loss of aggregate TFP from capital misallocation is overestimated by 10%
+Classification-JEL: D24, C29
+Keywords: Mismeasured Capital, Capital Misallocation, Total Factor Productivity, Embodied Technological Change, Capital-Labor Substitution, Production Function, Fourier Transform.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Yohsuke Hirose
+Title: Estimating Inefficiency in Online Auctions
+Handle: RePEc:adr:anecst:y:2021:i:142:p:235-250
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 235-250
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0235
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0235
+Abstract: In this paper, we estimate the inefficiency of online auctions. Online auctions may be inefficient because of the internet fraud. A typical example of internet fraud is the occasion when sellers do not send purchased goods or they instead send defective goods to winning bidders although they have received payment. Therefore, bidders typically bear the fraud risk, and this risk often leads to transaction failure. In our empirical example, we use Nintendo Switch eBay auctions. We find that the mean of bidders' estimates of the risk to not be defrauded increase with respect to the number of positive reputations and decrease with respect to the number of negative reputations. Furthermore, we also find that reputation in the online auction market works effectively in preventing the occurrence of inefficient auctions.
+Classification-JEL: C57, D44, L81
+Keywords: Online Auction, Structural Estimation, Inefficiency.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Chuhang Yin Geissler
+Title: Long Term Neighborhood Effects of Religious Preferences
+Handle: RePEc:adr:anecst:y:2021:i:142:p:251-282
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 251-282
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0251
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0251
+Abstract: Combined with neighborhood effects, homophily preferences can reinforce poverty traps for initially disadvantaged populations. Using a panel of individuals from Glasgow, Scotland with reported religious beliefs, socioeconomic status and residential locations over twenty years, I estimate a residential sorting model where preferences for neighborhood religious composition vary by current income and religious background, which is defined as the largest religious group in childhood neighborhood. Results suggest religious homophily is the strongest for low income individuals with Catholic and non-Christian backgrounds. Homophily preferences are weakest for Protestant Christians and secular individuals. Absence of the heterogeneity in religious preferences would lead to reduced segregation and a 3.8% increase in average neighborhood income for those with Catholic and non-Christian backgrounds at the lowest income quartile. This neighborhood inequality can translate into differences in adult earnings across religious backgrounds through neighborhood effects.
+Classification-JEL: R23, H0, I3
+Keywords: Religious Preferences, Residential Sorting, Neighborhood Effects, Inequality.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Benoit Schmutz
+Author-Name: Modibo Sidibé
+Author-Name: Elie Vidal-Naquet
+Title: Why Are Low-Skilled Workers Less Mobile? The Role of Mobility Costs and Spatial Frictions
+Handle: RePEc:adr:anecst:y:2021:i:142:p:283-304
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 283-304
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0283
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0283
+Abstract: Workers' propensity to migrate to another local labor market varies a lot by occupation. We use the model developed by Schmutz and Sidibé (2019) to quantify the impact of mobility costs and search frictions on this mobility gap. We estimate the model on a matched employer-employee panel dataset describing labor market transitions within and between the 30 largest French cities for two groups at both ends of the occupational spectrum and find that: (i) mobility costs are very comparable in the two groups, so they are three times higher for blue-collar workers relative to their respective expected income; (ii) Depending on employment status, spatial frictions are between 2 and 3 times higher for blue-collar workers; (iii) Moving subsidies have little (and possibly negative) impact on the mobility gap, contrary to policies targeting spatial frictions; (iv) Mobility-enhancing policies have almost no impact on the unemployment gap.
+Classification-JEL: J61, J64, R12, R23
+Keywords: Mobility Costs, Spatial Frictions, Migration, Local Labor Markets, Occupation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jeremy T. Fox
+Title: A Note on Nonparametric Identification of Distributions of Random Coefficients in Multinomial Choice Models
+Handle: RePEc:adr:anecst:y:2021:i:142:p:305-310
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 305-310
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0305
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0305
+Abstract: I prove the point identfication of the joint distribution of the vector of random coefficients and additive, good-specific errors in a multinomial choice model. The identification theorem extends the binary choice results of Ichimura and Thompson (1998) as well as Gautier and Kitamura (2013) from two to two or more choices.
+Classification-JEL: C14, C25, C35
+Keywords: Discrete Choice, Multinomial Choice, Random Coefficients, Demand.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Andrew Chesher 
+Author-Name: Adam M. Rosen
+Title: Counterfactual Worlds
+Handle: RePEc:adr:anecst:y:2021:i:142:p:311-335
+Journal: Annals of Economics and Statistics
+Year: 2021
+Issue: 142
+Pages: 311-335
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.142.0311
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.142.0311
+Abstract: We study an extension of a treatment effect model in which an observed discrete classifier indicates which one of a set of counterfactual processes occurs, each of which may result in the realization of several endogenous outcomes. In addition to the classifier indicating which process was realized, other observed outcomes are delivered by the particular counterfactual process. Models of the counterfactual processes can be incomplete in the sense that even with knowledge of the values of observed exogenous and unobserved variables they may not deliver a unique value of the endogenous outcomes. Thus, relative to the usual treatment effect models, counterfactual outcomes are replaced by counterfactual processes. The determination of endogenous variables in these counterfactual processes may be modeled by the researcher, and impacted by observable exogenous variables restricted to be independent of certain unobservable variables as in instrumental variable models. We study the identifying power of models of this sort that incorporate (i) conditional independence restrictions under which unobserved variables and the classifier variable are stochastically independent conditional on some of the observed exogenous variables and (ii) marginal independence restrictions under which unobservable variables and a subset of the exogenous variables are independently distributed. Building on results in Chesher and Rosen (2017), we characterize the identifying power of these models for fundamental structural relationships and probability distributions of unobservable heterogeneity.
+Classification-JEL: C10, C20, C26, C30, C36, C51
+Keywords: Conditional Independence, Counterfactual Inference, Endogeneity, Incomplete Models, Instrumental Variables, Partial Identification, Random Sets.

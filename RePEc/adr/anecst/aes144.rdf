@@ -1,0 +1,64 @@
+﻿Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Pierre Florens 
+Author-Name: Anna Simoni
+Title: Revisiting Identification Concepts in Bayesian Analysis
+Handle: RePEc:adr:anecst:y:2021:i:144:p:1-38
+Journal: Annals of Economics and Statistics
+Year:2021
+Issue:144
+Pages: 1-38
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.144.0001
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.144.0001
+Abstract: This paper studies the role played by identification in the Bayesian analysis of statistical and econometric models. First, for unidentified models we demonstrate that there are situations where the introduction of a non-degenerate prior distribution can make a parameter that is nonidentified in frequentist theory identified in Bayesian theory. In other situations, it is preferable to work with the unidentified model and construct a Markov Chain Monte Carlo (MCMC) algorithms for it instead of introducing identifying assumptions. Second, for partially identified models we demonstrate how to construct the prior and posterior distributions for the identified set parameter and how to conduct Bayesian analysis. Finally, for models that contain some parameters that are identified and others that are not we show that marginalizing out the identified parameter from the likelihood with respect to its conditional prior, given the nonidentified parameter, allows the data to be informative about the nonidentified and partially identified parameter. The paper provides examples and simulations that illustrate how to implement our techniques.
+Classification-JEL: C11, C10, C14
+Keywords: Minimal Sufficiency, Exact Estimability, Set identification, Dirichlet Process, Capacity Functional, Nonparametric Models 
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Thomas Barnay
+Author-Name: Éric Defebvre
+Title: Retired at Last? Past Working Conditions and the Role of Retirement in Health Status
+Handle: RePEc:adr:anecst:y:2021:i:144:p:39-74
+Journal: Annals of Economics and Statistics
+Year:2021
+Issue:144
+Pages: 39-74
+File-URL:https://www.jstor.org/stable/10.15609/annaeconstat2009.144.0039
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.144.0039
+Abstract: This paper assesses the role played by retirement in health status by considering past working conditions. Using data from the French Health and Professional Path survey, we address the endogeneity biases by setting up a mixed econometric strategy relying on an instrumental variable method using retirement age thresholds and a matching method. Retirement has positive effects on the health of less exposed individuals while yielding considerably greater improvements for workers retiring from highly demanding careers. The highest protective influence appears in the low-skilled male population and exposed to physical constraints, with a decline of 21.2 pp in the probability of declaring poor health and of 13.7 pp in chronic diseases, 16 pp in activity limitations and 8 pp in anxiety or depression. These results advocate the need for preventive measures aimed towards exposures to work strains and/or differentiated retirement schemes according to the nature and intensity of a pensioner's entire work life.
+Classification-JEL: I14, J26, J81, C31, C36
+Keywords: Retirement, Working Conditions, Physical Health, Mental Health, Instrumental Variables, Matching Method, France
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Ivan Korolev
+Title: How Could Russia Have Developed without the Revolution of 1917?
+Handle: RePEc:adr:anecst:y:2021:i:144:p:75-112
+Journal: Annals of Economics and Statistics
+Year:2021
+Issue:144
+Pages: 75-112
+File-URL:https://www.jstor.org/stable/10.15609/annaeconstat2009.144.0075
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.144.0075
+Abstract: This paper uses modern econometric approaches to program evaluation with one treated unit to predict how Russia could have developed without the Revolution of 1917. I construct the counterfactual for Russia for 1917–1938 using several variations of the synthetic control method, which is the preferred approach based on a number of placebo tests. My counterfactuals suggests that without the Revolution, Russia would probably have avoided the dramatic economic decline of the early 1920s and would have grown steadily throughout most of the 1920s. The predictions for the 1930s are less clear: while most specifications suggest that the counterfactual Russia would have reached a lower level of economic development than the Soviet Union, the results are sensitive to the choice of specification, and the placebo tests suggest that there is a lot of uncertainty about the results as the forecasting horizon becomes longer.
+Classification-JEL: C01, C53, N00, N14
+Keywords: Russian Revolution, Panel Data, Synthetic Control Method, Lasso
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Nora Paulus
+Author-Name: Patrice Pieretti
+Author-Name: Benteng Zou
+Title: Is a Dynamic Approach to Tax Games Relevant?
+Handle: RePEc:adr:anecst:y:2021:i:144:p:113-138
+Journal: Annals of Economics and Statistics
+Year:2021
+Issue:144
+Pages:
+File-URL:https://www.jstor.org/stable/10.15609/annaeconstat2009.144.0113
+File-Format: text/html
+DOI: https://doi.org/10.15609/annaeconstat2009.144.0113
+Abstract: In this paper, we argue that static models provide an incomplete analysis of interjurisdictional tax competition. Accordingly, one can doubt whether a one-shot view is suitable for analyzing real-world tax competition. Contrary to previous contributions in tax competition, we are able to model the interplay between changing tax rates and sluggish factor adjustments. We demonstrate that the intensity of tax competition is impacted by the temporal nature of the game. The commitment of governments to stick to their tax policies for a given period (open-loop behavior) leads to less intense competition relative to a static approach. If the policymakers continuously update their tax rates (Markovian behavior), competition is fiercer than in a static game, except for the case where capital adjustment is relatively sluggish and the governments' marginal valuation of public goods is high enough.
+Classification-JEL: C73, F21, H21, H87
+Keywords: Differential Game, Dynamic Tax Competition, Markovian Nash Equilibrium, Open-Loop Strategy

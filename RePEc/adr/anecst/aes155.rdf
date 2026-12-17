@@ -1,0 +1,63 @@
+﻿Template-Type: ReDIF-Article 1.0
+Author-Name: Laurent Linnemer
+Title: Changes in the Editorial Board
+Handle: RePEc:adr:anecst:y:2024:i:155:p:1-2
+Journal: Annals of Economics and Statistics
+Year:2024
+Issue:155
+Pages: 1-2
+File-URL: https://www.jstor.org/stable/48795035
+File-Format: text/html
+DOI: 10.2307/48795035
+Abstract: Changes in the Editorial Board.
+Classification-JEL: Y20
+Keywords: Miscellaneous
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Elie Gray
+Author-Name: André Grimaud
+Title: Inter-Sectoral Knowledge Diffusion and Scale Effects in Schumpeterian Growth Models
+Handle: RePEc:adr:anecst:y:2024:i:155:p:3-44
+Journal: Annals of Economics and Statistics
+Year:2024
+Issue:155
+Pages: 3-44
+File-URL: https://www.jstor.org/stable/48795036
+File-Format: text/html
+DOI: 10.2307/48795036
+Abstract: We formalize inter-sectoral knowledge diffusion in a standard fully endogenous Schumpeterian growth model. Each sector is simultaneously sending and receiving knowledge; thereby, to produce new knowledge, the research and development activity of each sector draws from a pool of knowledge which stems from this diffusion. This enables us to revisit the scale effects issue by revealing how this property (inconsistent with empirical evidence) relates with knowledge diffusion (the importance of which is empirically highlighted). We show that suppressing knowledge diffusion across sectors is a sufficient but not necessary condition for obtaining scale-invariancy. Then, we identify several sets of assumptions which enable us to obtain models which are reasonably consistent with empirical evidence both on scale effects and how knowledge diffuses in the economy. Specifically, these models do not exhibit scale effects (or at least not significant ones) while considering various scope of knowledge diffusion (including possible occurrence of general-purpose technologies).
+Classification-JEL: O30, O31, O33, O40, O41
+Keywords: Schumpeterian Growth Theory, Scale Effects, Knowledge Diffusion, Knowledge Spillovers, Non Rivalry, Technological Distance.
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hoang Khieu
+Author-Name: Roberto Leon-Gonzalez
+Title: The Wealth Distribution in a Precautionary Savings Model with Capital Income Risk
+Handle: RePEc:adr:anecst:y:2024:i:155:p:45-90
+Journal: Annals of Economics and Statistics
+Year:2024
+Issue:155
+Pages: 45-90
+File-URL: https://www.jstor.org/stable/48795037
+File-Format: text/html
+DOI: 10.2307/48795037
+Abstract: Explaining the evolution of the wealth distribution requires understanding the dynamics of consumption and savings. We analyze the dynamics of consumption and savings under uncertainty in labour income and the rate of return on wealth, which are two-state continuous time Markov processes. The rate of return is persistent and has a right-skewed distribution. We show that the wealth accumulation process has a stationary distribution if the (unconditional) expected change in the rate of return is sufficiently small or large. In particular, when the expected change in the rate of return is moderate, the wealth accumulation process is non-stationary.
+Classification-JEL: C02, C61, E21
+Keywords: Dynamics of Wealth and Consumption, Stationary Wealth Distribution, Capital and Labour Income Risk, Precautionary Savings
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alban Moura
+Author-Name: Olivier Pierrard
+Title: Bayesian Evaluation of DSGE Models with Housing and Collateral Effects
+Handle: RePEc:adr:anecst:y:2024:i:155:p:91-124
+Journal: Annals of Economics and Statistics
+Year:2024
+Issue:155
+Pages: 91-124
+File-URL: https://www.jstor.org/stable/48795038
+File-Format: text/html
+DOI: 10.2307/48795038
+Abstract: Using Bayesian methods, we document that a state-of-the-art DSGE model with housing and collateral effects cannot reproduce key cyclical properties of U.S. data, particularly the volatility of U.S. house prices, the persistence of their growth rate, and their comovements with macroeconomic variables such as consumption, investment, and inflation. Two main issues are the model's inability to generate hump-shaped house-price dynamics following a shock to housing demand and the weak propagation of house-price movements to aggregate activity. We also document issues with the collateral constraint, which generates counterfactual comovements between consumption, debt, and house prices. These shortcomings raise doubts about the current specification of DSGE models with housing and collateral effects.
+Classification-JEL: C52, E32, E44
+Keywords: DSGE Models, Housing, Collateral Constraint, Model Evaluation, Bayesian Methods.

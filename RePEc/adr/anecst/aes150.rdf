@@ -1,0 +1,61 @@
+﻿Template-Type: ReDIF-Article 1.0
+Author-Name: Catherine Bobtcheff
+Author-Name: Bernard Caillaud
+Author-Name: Raphael Lévy
+Title: Academic Publishing and Open Access: What Does Economics Teach Us?
+Handle: RePEc:adr:anecst:y:2023:i:150:p:1-24
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:150
+Pages: 1-24
+File-URL: https://www.jstor.org/stable/48731467
+File-Format: text/html
+DOI: 10.2307/48731467
+Abstract: We review the literature on the academic publishing sector with a particular focus on the questions raised by open access. Dwelling on insights from the literatures on two-sided markets and certification, we discuss the various options to promote open access as well as possible policies to regulate the publishing market.
+Classification-JEL: L11, L82
+Keywords: Academic Publishing, Open Access, Two-Sided Markets, Certification
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Kea Baret
+Title: Fiscal Rules' Compliance and Social Welfare
+Handle: RePEc:adr:anecst:y:2023:i:150:p:25-66
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:150
+Pages: 25-66
+File-URL: https://www.jstor.org/stable/48731468
+File-Format: text/html
+DOI: 10.2307/48731468
+Abstract: The post-pandemic economic reality seeks deep economic policies adjustment, including redesigning fiscal rules. This paper contributes to feeds the debate by investigating the side-effects of fiscal rules' compliance on social welfare. It considers national Budget Balance Rules' (BBR) compliance effects on social welfare proxies and the channel through which it operates between 2004 and 2015. Instead of fiscal rules strength or fiscal rules presence effectiveness, the study focuses on fiscal rules' compliance to assess the impact of fiscal rules' performance on social welfare, using a so-called ``Double/Debiased Machine Learning (DML)'' approach (Chernozhukov et al. (2018)). The results show that governments seem to reallocate their spending to achieve both BBR's compliance and economic objectives, with negative consequences on social expenditure. We also conclude to an increasing effect on social inequalities, suggesting that governments face a trade-off between fiscal rules' compliance and social objectives. Thanks to the DML methodology, we also identify the key determinants of national BBR's compliance, taking care of voter preferences by computing a new proxy variable through a Latent Factor Analysis. We conclude that voter preferences appear as a significant factor of BBR's compliance, supporting that the Wyplosz (2012)'s bias may matter when assessing fiscal rules' performance.
+Classification-JEL: E61, H11,H50,H61,H62
+Keywords: Fiscal Rules Compliance, Social Welfare, Fiscal Surveillance, Machine Learning
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pablo Garcia Sanchez
+Title: Environmental Risks and Precautionary Behaviour
+Handle: RePEc:adr:anecst:y:2023:i:150:p:67-80
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:150
+Pages: 67-80
+File-URL: https://www.jstor.org/stable/48731469
+File-Format: text/html
+DOI: 10.2307/48731469
+Abstract: Humanity is degrading natural capital at rates far greater than ever before, raising the likelihood of irreversible environmental damages. Using a simple cake-eating model, I argue that this heightened risk of irreversible damages fosters precautionary behaviour. That is, it becomes optimal to build a cushion of natural capital to make these damages less likely, and to limit the fall in consumption if they ever occur.
+Classification-JEL: E20, Q50
+Keywords: Natural capital, Environmental Risks, Tipping Point
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Damba Lkhagvasuren
+Title: Skewed Binomial Markov Chains
+Handle: RePEc:adr:anecst:y:2023:i:150:p:81-122
+Journal: Annals of Economics and Statistics
+Year:2023
+Issue:150
+Pages: 81-122
+File-URL: https://www.jstor.org/stable/48731470
+File-Format: text/html
+DOI: 10.2307/48731470
+Abstract: In recent years, Markov chains whose stationary distributions belong to the locationscale families of binomial distributions (hereafter referred to as binomial Markov chains) have become an increasingly popular device for generating shocks with desirable statistical properties. The existing applications of binomial Markov chains are limited to those with a symmetric stationary distribution. In this paper, we analyze binomial Markov chains with skewed stationary distributions. First, we derive the key moments of the Markov chains in closed form. Second, we develop an analytically tractable procedure by targeting five moments: the mean, variance, serial correlation, skewness, and kurtosis. Third, we conduct a comprehensive analysis of how the approximation quality varies over the permissible range of the targeted moments. The analytical results in the paper show that a negative serial correlation imposes a strong restriction on the shape of the stationary distribution of a Markov chain.
+Classification-JEL: C63, E37
+Keywords: Discrete Process, Finite-State Approximation, Kurtosis, Persistent Shock, Skewness, Transition Matrix

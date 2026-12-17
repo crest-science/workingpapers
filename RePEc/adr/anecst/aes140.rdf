@@ -1,0 +1,81 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Gourieroux
+Author-Name:  Joann Jasiak
+Title: Analysis of Virus Transmission: A Stochastic Transition Model Representation of Epidemiological Models
+Handle: RePEc:adr:anecst:y:2020:i:140:p:1-26
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 140
+Pages: 1-26
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.140.0001
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.140.0001
+Abstract: The growing literature on the transmission of COVID-19 relies on various dynamic SIR-type models (Susceptible-Infected-Recovered). For ease of comparison and specification testing, we introduce a common stochastic representation of the SIR-type epidemiological models. This representation is a discrete time transition model, which allows for classifying the epidemiological models with respect to the number of states (compartments) and their interpretation. Additionally, the (stochastic) transition model eliminates several limitations of the (deterministic) continuous time epidemiological models, which are pointed out in the paper. We show that when data on aggregate compartment counts are available, all discrete time SIR-type models admit a nonlinear (pseudo) state space representation and can be consistently estimated and updated from an extended Kalman filter.
+Classification-JEL: C01, C41, I10.
+Keywords: Covid-19, Epidemiological Model, SIR Model, Transition Model, State-Space Representation
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Rym Aloui
+Author-Name: Aurélien Eyquem
+Title: The Welfare Gains of Cooperative Public Infrastructure Policies: A Trade and Supply-Side View
+Handle: RePEc:adr:anecst:y:2020:i:140:p:27-44
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 140
+Pages: 27-44
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.140.0027
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.140.0027
+Abstract: We investigate the optimal levels of public investment in infrastructure in a two-country open-economy model with production externality and distortionary taxation. In the model, transport costs fall with local and foreign stocks of public infrastructure, but more strongly with the foreign stock. We provide empirical evidence supporting this assumption, and show that it generates sizable welfare gains from international cooperation, from 0.15% in the baseline case to more than 5% of permanent consumption under alternative calibrations. We also discuss the endogenous responses of cooperative and non-cooperative levels of public investment in infrastructure to productivity shocks.
+Classification-JEL:  E32, E62, F41, H54.
+Keywords: Public Infrastructure, Endogenous Transport Costs, International Cooperation, Open Economy.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-David Fermanian
+Title: On the Dependence between Default Risk and Recovery Rates in Structural Models
+Handle: RePEc:adr:anecst:y:2020:i:140:p:45-82
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 140
+Pages: 45-82
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.140.0045
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.140.0045
+Abstract: We define several concepts of dependence between default risk and recovery risk, in a factor model framework. These concepts are illustrated and compared from the perspective of structural models: Merton (1974)‘s single horizon and single firm model, multi-factor extensions, possibly under a portfolio approach. Some first-passage time models are discussed too: Kou (2002)‘s model and some of its extensions, in particular by adding self-exciting features. We evaluate the different concepts of default/recovery dependencies analytically when it is possible, otherwise by simulation.
+Classification-JEL: G20, G32, G33.
+Keywords: Default Probability, Recovery Rate, Copulas, Structural Models, Jumps.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Rémi Generoso 
+Author-Name: Cécile Couharde 
+Author-Name: Olivier Damette 
+Author-Name: Kamiar Mohaddes
+Title: The Growth Effects of El Niño and La Niña: Local Weather Conditions Matter
+Handle: RePEc:adr:anecst:y:2020:i:140:p:83-126
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 140
+Pages: 83-126
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.140.0083
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.140.0083
+Abstract: This paper contributes to the climate-economy literature by analysing the role of weather patterns in influencing the transmission of global climate cycles to economic growth. More specifically, we focus on El Niño Southern Oscillation (ENSO) events and their interactions with local weather conditions, taking into account the heterogeneous and cumulative effects of weather patterns on economic growth and the asymmetry and nonlinearity in the global influence of ENSO on economic activity. Using data on 75 “teleconnected” countries over the period 1975-2014, we provide evidence for the negative growth effects of ENSO events and show that there are substantial differences between its warm (El Niño) and cold (La Niña) phases and between climate zones. These differences are due to the heterogeneity in weather responses to ENSO events, known as teleconnections, which has so far not been taken into account by economists, and which will become more important in the climate-economy relationship given that climate change may substantially strengthen longdistance relationships between weather patterns around the world. We also show that the negative growth effects associated with these teleconnections are robust to the definition of ENSO events, to the use of alternative climatic variables and more important over shorter meteorological onsets.
+Classification-JEL:  C33, O40, Q54.
+Keywords: Promotion, Incentives, Reputation, Career Concerns, Belief Precision, Talent
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jocelyn Maillard
+Title: Heterogeneity, Rigidity and Convergence of Labor Markets in the Euro Area
+Handle: RePEc:adr:anecst:y:2020:i:140:p:127-167
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 140
+Pages: 127-167
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.140.0127
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.140.0127
+Abstract: This paper investigates the welfare consequences of labor-market convergence reforms for a large range of calibrations in a two-country monetary-union DSGE model with search and matching frictions. The model features trade in consumption and investment goods, price stickiness, firing costs and is calibrated to reflect the structural asymmetries of flexible and rigid countries of the Euro Area in terms of size and labor-market variables. Across steady states, convergence brings welfare gains for the rigid country and welfare losses for the flexible country in most situations studied. The higher the flexibility induced by the convergence, the higher the welfare gains. Taking into account the transition path does not strongly modify the insights of the steady-state analysis. However, the number of situations in which both countries experience long-term welfare gains is higher than in the steady-state analysis. In the short run, the rigid country experiences welfare gains and the flexible country welfare losses whatever the situation. As such, I conclude that a convergence of the labor markets can lead to substantial welfare gains in a monetary union, especially if the implementation is carefully designed.
+Classification-JEL:  E32, F41, F45, J64.
+Keywords: Unemployment, Monetary Union, Labor-market Reform
+

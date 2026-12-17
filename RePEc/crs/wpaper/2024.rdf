@@ -1,0 +1,317 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurence Bloch
+Author-Email: laurence.bloch@ensae.fr
+Author-Workplace-Name: Conseillère scientifique auprès du directeur des études et synthèses économiques de l’Insee et affiliée au Crest
+Author-Name: Dominique Bureau
+Author-Email: dominique.bureau@developpement-durable.gouv.fr
+Author-Workplace-Name: Président de la Commission de l’économie du développement durable, Ministère de la transition écologique
+Title: Valeur sociale des actifs naturels et comptes nationaux de patrimoine - Social Value of Natural Assets and National Wealth Accounts
+Abstract: Le développement économique est dit soutenable s’il permet de maintenir dans le temps une mesure large de la richesse, comprenant le capital produit et le capital humain mais aussi le capital santé et le patrimoine naturel, pondérés par leur prix implicite, à savoir leur contribution au bien-être social. Mais comment valoriser les actifs naturels, les services qu’ils procurent et ceux qu’ils procureront aux générations futures ? Non seulement le bois de coupe des forêts mais aussi leurs services de puits de carbone ou récréatifs et plus généralement les services non marchands procurés, par exemple ? Nous soulignons l’applicabilité d’une formule générale de prix implicite à différents types d’actifs naturels (ressources épuisables, renouvelables, polluants…) ; elle tient compte de leurs caractéristiques biophysiques propres, des possibilités de substitution avec d’autres actifs et de l’impact sur leur régénération des dégradations anthropiques selon différents modes de régulation. Nous appuyant sur les expériences étrangères et internationales, nous proposons d’engager des estimations de ces prix en France pour compléter les comptes nationaux de patrimoine.
+Classification-JEL: E01, E31, O13, Q01, Q20, Q32, Q56, Q57
+Keywords: prix implicite, capital naturel, dégradation anthropique, bien-être social, richesse inclusive, comptes nationaux de patrimoine
+Length: 40 pages
+Creation-Date: 2024-01-12
+Number: 2024-01
+File-URL: https://crest.science/RePEc/wpstorage/2024-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1781524 bytes
+Handle: RePEc:crs:wpaper:2024-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Patricia Crifo
+Author-Email: patricia.crifo@polytechnique.edu
+Author-Workplace-Name: École polytechnique, CREST and E4C, France and CIRANO, Canada
+Title: Green Human Capital, Innovation and Growth
+Abstract: This paper examines why a growth process relying on both green innova tion and green human capital may be responsible for higher inequality within and between skills. We propose a theoretical framework and derive some em pirical observations using data from more than 2000 companies in 21 OECD countries in 2022. We discuss the policy implications of this analysis in light of the COVID-19 pandemic, which has led many governments to place green investment at the heart of their recovery plans.
+Classification-JEL: O33, Q50, J24
+Keywords: Environment, Skill Supply, Innovation-driven Growth
+Length: 37 pages
+Creation-Date: 2024-02-01
+Number: 2024-02
+File-URL: https://crest.science/RePEc/wpstorage/2024-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1902984 bytes
+Handle: RePEc:crs:wpaper:2024-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Patricia Crifo
+Author-Email: patricia.crifo@polytechnique.edu
+Author-Workplace-Name: École polytechnique, CREST and E4C, France and CIRANO, Canada
+Author-Name: Marc-Arthur Diaye
+Author-Email: marc-arthur.diaye@univ-paris1.fr
+Author-Workplace-Name: University Paris 1 Panthéon Sorbonne (CES)
+Author-Name: Sanja Pekovic
+Author-Email: psanja@ac.me
+Author-Workplace-Name: University of Montenegro
+Title: Wages and Corporate Social Responsibility: Entrenchment or Ethics?
+Abstract: In this article we examine how Corporate Social Responsibility (CSR) affects the wage policy of firms. At first glance, one may think that socially responsible firms want to attract employees via ethical concerns and corporate culture, thereby inducing a negative link between CSR and wages. On the other side, socially responsible firms can be expected to increase wages as social entrenchment strategies. In order to correct for potential endogeneity bias, we employ a simultaneous equation model (SEM) on French data set that includes 13, 186 employees. We show that CSR has an ambiguous impact on corporate wage policy depending on the type of monetary incentives and employee’s occupation considered. We extend prior research on the CSR-wage relationship by distinguishing between different forms of monetary incentives: base wage, total wage and premium wage. Our results draw attention to the fact that the employees’ occupation do matter. The evidence confirms that the effect of CSR on wage is not to be taken for granted: it is wage form and occupation specific.
+Classification-JEL: M14 ; M52 ; J30 ; C30
+Keywords: corporate social responsibility; wage compensation; motivation
+Length: 35 pages
+Creation-Date: 2024-03-06
+Number: 2024-03
+File-URL: https://crest.science/RePEc/wpstorage/2024-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1446820 bytes
+Handle: RePEc:crs:wpaper:2024-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Romain Aumond
+Author-Email: romain.aumond@ensae.fr
+Author-Workplace-Name: CREST, ENSAE and Institut Polytechnique de Paris
+Author-Name: Julien Royer
+Author-Email: julien.royer@ensae.fr
+Author-Workplace-Name: CREST and Institut Polytechnique de Paris
+Title: Improving the robustness of Markov-switching dynamic factor models with time-varying volatility
+Abstract: Tracking macroeconomic data at a high frequency is difficult as most time series are only available at a low frequency. Recently, the development of macroeconomic nowcasters to infer the current position of the economic cycle has attracted the attention of both academics and practitioners, with most of the central banks having developed statistical tools to track their economic situation. The specifications usually rely on a Markov-switching dynamic factor model with mixed-frequency data whose states allow for the identification of recession and expansion periods. However, such models are notoriously not robust to the occurrence of extreme shocks such as Covid-19. In this paper, we show how the addition of time-varying volatilities in the dynamics of the model alleviates the effect of extreme observations and renders the dating of recessions more robust. Both stochastic and conditional volatility models are considered and we adapt recent Bayesian estimation techniques to infer the competing models parameters. We illustrate the good behavior of our estimation procedure as well as the robustness of our proposed model to various misspecifications through simulations. Additionally, in a real data exercise, it is shown how, both insample and in an out-of-sample exercise, the inclusion of a dynamic volatility component is beneficial for the identification of phases of the US economy 
+Classification-JEL: 
+Keywords: Nowcasting; BayesianInference; DynamicFactorModels; Markov Switching
+Length: 29 pages
+Creation-Date: 2024-03-08
+Number: 2024-04
+File-URL: https://crest.science/RePEc/wpstorage/2024-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1266202 bytes
+Handle: RePEc:crs:wpaper:2024-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Odran Bonnet
+Author-Email: 
+Author-Workplace-Name: Insee
+Author-Name: Etienne Fize
+Author-Email: 
+Author-Workplace-Name: Institut des Politiques Publiques, Paris School of Economics
+Author-Name: Tristan Loisel
+Author-Email: 
+Author-Workplace-Name: Insee, Crest
+Author-Name: Lionel Wilner
+Author-Email: lionel.wilner@insee.fr
+Author-Workplace-Name: Insee, Crest
+Title: Compensation against fuel inflation: Temporary tax rebates or transfers?
+Abstract: This article exploits both the crude oil price surge consecutive to the invasion of Ukraine and 2022 fuel excise tax rebates in France as quasi-natural experiments to infer the price sensitivity of fuel demand. Based on granular individual bank account data at the transaction level, we properly disentangle anticipation effects from price effects, and estimate an average price elasticity of -0.31. It varies little with respect to income and location but substantially decreases, in absolute, with respect to fuel spending and is higher for retirees. We evaluate financial and distributional effects of the actual tax policy as well as its impact on CO2 emissions based on counterfactual simulations. We empirically demonstrate that resorting to transfers, be they targeted or not, achieves only imperfect compensation against fuel inflation. However, we show that a policy maker subject to a tight budget constraint and seeking to alleviate excessive losses, relative to income, prefers means-tested transfers to rebates.
+Classification-JEL: C18; C51; D12; H23; H31; L71; Q31; Q35; Q41.
+Keywords: Commodity taxation; Excise tax; Tax-and-transfer schemes; Fuel price elasticity; Anticipatory behavior; Transaction-level data.
+Length: 95 pages
+Creation-Date: 2024-03-08
+Number: 2024-05
+File-URL: https://crest.science/RePEc/wpstorage/2024-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3236590 bytes
+Handle: RePEc:crs:wpaper:2024-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Odran Bonnet
+Author-Email: 
+Author-Workplace-Name: Insee
+Author-Name: Etienne Fize
+Author-Email: 
+Author-Workplace-Name: Institut des Politiques Publiques, Paris School of Economics
+Author-Name: Tristan Loisel
+Author-Email: 
+Author-Workplace-Name: Insee, Crest
+Author-Name: Lionel Wilner
+Author-Email: lionel.wilner@insee.fr
+Author-Workplace-Name: Insee, Crest
+Title: Is carbon tax truly more salient? Evidence from fuel tourism at the France-Germany border
+Abstract: This paper exploits the introduction of the German carbon tax in 2021 as well as excise tax rebates on fuel in both France and Germany, consecutive to the 2022 oil crisis, to infer how fuel tourism responds to changes in relative prices. Based on French high-frequency transaction-level data issued from individual banking accounts, we find substantial displacement between foreign and domestic consumption. When relative prices increase by 1%, the relative cross-border demand decreases by 7.7%. In border areas, the elasticity of tax revenue with respect to foreign prices is as high as 0.5. Moreover, there is no substantial difference in demand response to either carbon or excise tax. Such empirical evidence illustrates the importance of coordinating tax policy within EU.
+Classification-JEL: H20, H23, H77, R48.
+Keywords: Commodity taxation; Tax coordination; Carbon pricing; Fuel tourism; Transaction-level data.
+Length: 27 pages
+Creation-Date: 2024-03-08
+Number: 2024-06
+File-URL: https://crest.science/RePEc/wpstorage/2024-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1034766 bytes
+Handle: RePEc:crs:wpaper:2024-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Suzanne Bellue
+Author-Email: suzanne.bellue@ensae.fr
+Author-Workplace-Name: Crest-Ensae
+Title: Why Don’t Poor Families Move? A Spatial Equilibrium Analysis of Parental Decisions with Social Learning
+Abstract: In the United States, less-educated parents tend to allocate little time to parentchild activities, reside in disadvantaged neighborhoods, and underestimate the relevance of parental inputs for later outcomes. This paper proposes a social learning mechanism that can lead to socioeconomic differences in parental beliefs and decisions. The key elements are young adults learning through the observations of older people within their neighborhood but being prone to erroneous inferences by imperfectly correcting for selection induced by residential segregation. I incorporate the social learning mechanism in a quantitative spatial and overlapping generations model of human capital accumulation and parental decisions. Once calibrated to the United States, the model accurately captures both targeted and non-targeted parental behavior across socioeconomic groups. It displays relatively modest levels of erroneous beliefs, contributing to a 3% increase in income inequality (measured by the income Gini index) and a 14% reduction in social mobility (measured by the income rank-rank coefficient). Ahousing voucher policy improves the neighborhood quality of eligible families, raising children’s future earnings. When the policy is scaled up, long-run and general equilibrium responses in parental beliefs amplify the effects of the policy, reducing inequality and improving social mobility.
+Classification-JEL: D13, D62, D83, E24, J13, R2
+Keywords: Neighborhood, Education, Human Capital, Learning, Social Mobility
+Length: 85 pages
+Creation-Date: 2024-03-13
+Number: 2024-07
+File-URL: https://crest.science/RePEc/wpstorage/2024-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1531200 bytes
+Handle: RePEc:crs:wpaper:2024-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pauline Rossi
+Author-Email: pauline.rossi@ensae.fr
+Author-Workplace-Name: CREST, Ecole Polytechnique, France
+Author-Name: Yun Xiao
+Author-Email: yun.xiao@economics.gu.se
+Author-Workplace-Name: University of Gothenburg, Sweden
+Title: Left over or opting out? Squeeze, mismatch and surplus in Chinese marriage markets
+Abstract: Marriage is declining in China. Among singles, the probability to marry in 2019 was twice as low as in 1999. We estimate a Choo and Siow (2006b) model using census data to quantify the relative roles of changes in population structure and changes in marital surplus, i.e., value of marriage. We find that the increase in the supply of educated people explains half of the decline, partly due to a mismatch between educated women and less-educated men. The deterioration of female-to-male ratio, known as the marriage squeeze, explains an additional 18% for men. The decrease in surplus explains the rest.
+Classification-JEL: 
+Keywords: Marriage markets, Sex ratio, Education, China
+Length: 35 pages
+Creation-Date: 2024-07-16
+Number: 2024-08
+File-URL: https://crest.science/RePEc/wpstorage/2024-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1535578 bytes
+Handle: RePEc:crs:wpaper:2024-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Claudine Desrieux
+Author-Email: claudine.desrieux@u-paris2.fr
+Author-Workplace-Name: CRED, University Paris Panthéon-Assas
+Author-Name: Romain Espinosa
+Author-Email: romain.espinosa@cnrs.fr
+Author-Workplace-Name: CIRED (CNRS) and CRED, University Paris Panthéon-Assas
+Author-Name: Michael Visser
+Author-Email: michael.visser@ensae.fr
+Author-Workplace-Name: ENSAE-CREST and CRED, University Paris Panthéon-Assas
+Title: Does Exposure to Concurrent Cases Affect Judicial Decisions? Evidence from the Paris Labor Court
+Abstract: Judges often handle multiple cases in a single court session, raising the question of whether their verdicts are interrelated. This paper examines if judicial outcomes are interrelated utilizing novel data from the Paris Labor Court, where judges concurrently determine the amounts employers must pay employees. Exploiting quasi-random assignment of cases and juries to sessions, we estimate simultaneous Tobit models following a recent method by Xu and Lee (2015) to account for the mass at zero of awarded amounts and the simultaneous nature of decisions. Controlling for characteristics of defendants and plaintiffs, case specifics, session features, and judge attributes, our analysis finds no evidence that compensation amounts awarded to plaintiffs are influenced by those awarded to others in the same session. These findings suggest that simultaneous decision-making may offer a more impartial approach to case handling compared to sequential processes, which prior literature suggests are prone to path dependency.
+Classification-JEL: J52, K31
+Keywords: Concurrent outcome exposure; Labor dispute; Simultaneous judicial decisions
+Length: 36 pages
+Creation-Date: 2024-08-12
+Number: 2024-09
+File-URL: https://crest.science/RePEc/wpstorage/2024-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 516009 bytes
+Handle: RePEc:crs:wpaper:2024-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Michele Fabi
+Author-Email: michele.fabi@ensae.fr
+Author-Workplace-Name: Telecom Paris, CREST, IP Paris
+Title: Latency Tradeoffs in Blockchain Capacity Management
+Abstract: We analyze the effect of block propagation latency on the performance and design of Nakamoto-style blockchains. Miners strategically choose block capacity, balancing the risk of invalidation from forking with transaction fee income. The model identifies a unique and symmetric Nash equilibrium block capacity, which increases with the ratio of block production time to transmission delay and decreases with the ratio of coinbase reward to transaction fee rate. We endogenize blockchain growth and derive the Fokker-Planck equation for pending mempool data. The results reveal a tradeoff between efficiency (low transaction load) and security (high miner participation). Reducing the coinbase reward while raising transaction fees improves efficiency but may weaken security. We also discuss testable implications and extend the model to include uncle block rewards and discrete latency.
+Classification-JEL: C62, C63, G10, G14
+Keywords: Blockchain design, Nakamoto consensus, forks, coinbase, stochastic storage
+Length: 48 pages
+Creation-Date: 2024-09-15
+Number: 2024-10
+File-URL: https://crest.science/RePEc/wpstorage/2024-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1256068 bytes
+Handle: RePEc:crs:wpaper:2024-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Ornella Tarola
+Author-Email: ornella.tarola@uniroma1.it
+Author-Workplace-Name: DISSE, University of Rome La Sapienza, Rome, Italy
+Author-Name: Emmanuelle Taugourdeau
+Author-Email: emmanuelle.taugourdeau@ensae.fr
+Author-Workplace-Name: CNRS, CREST, Palaiseau, France
+Title: Does leadership in policy setting reduce pollution and make countries better off?
+Abstract: In light of the ongoing debate on Common But Differentiated Responsibilities (CBDR), we wonder whether it is worthwile for industrialized countries to take the lead in reducing emissions, rather than acting simultaneously with less advanced countries. To do this, we compare national payoffs and global emissions in each situation. We also examine whether industrial leakage is an inevitable outcome of asymmetric policies with differentiated abatement responsibilities and, if so, whether unambigously hurts the more industrialized countries. We show that leadership can improve payoffs while reducing global emissions, even though these goals appear to be at odds.
+Classification-JEL: H2, R3, R5, Q5
+Keywords: Tax Competition, Capital Integration, Global Pollution, Environmental agreements
+Length: 29 pages
+Creation-Date: 2024-11-01
+Number: 2024-11
+File-URL: https://crest.science/RePEc/wpstorage/2024-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 716177 bytes
+Handle: RePEc:crs:wpaper:2024-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gerard J. van den Berg
+Author-Email: 
+Author-Workplace-Name: 
+Author-Name: Sarah Bernhard
+Author-Email: 
+Author-Workplace-Name: 
+Author-Name: Gesine Stephan
+Author-Email: 
+Author-Workplace-Name: 
+Author-Name: Arne Uhlendorff
+Author-Email: arne.uhlendorff@ensae.fr
+Author-Workplace-Name: CREST, Palaiseau, France
+Title: Investigating the Impact of Integration Agreements on Labor Market Outcomes for Welfare Recipients: A Randomized Controlled Trial
+Abstract: Integration agreements (IA) outline the efforts the jobseeker should undertake to find employment and specify the services that the caseworker would provide to assist them in their job search. The agreements include a declaration of legal consequences, and punitive benefit sanctions could be imposed based on this declaration. Recent evidence has shown that these IAs are effective for recipients of unemployment insurance (UI) benefits. Using a randomized controlled trial, this paper investigates whether IAs support the integration of welfare benefit recipients into the labor market. This integration is of utmost importance from a policy and societal point of view. Newly registered recipients of means-tested benefits were randomly assigned to one of three groups, receiving either a) a standard integration agreement with the accompanying declaration of legal consequences at the beginning of the welfare spell, or b) an integration agreement without such a declaration, or c) no integration agreement within the first six months of the benefit receipt. Findings indicate that, on average, group assignment has no effect on the transition out of welfare or entry into employment. Based on a Random Forest analysis to capture heterogeneity, we find no effect by the degree of labor market prospects either.
+Classification-JEL: J68, J64, I38
+Keywords: Social assistance, unemployment, active labor market policy, field experiment
+Length: 36 pages
+Creation-Date: 2024-11-04
+Number: 2024-12
+File-URL: https://crest.science/RePEc/wpstorage/2024-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 694864 bytes
+Handle: RePEc:crs:wpaper:2024-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Belzil
+Author-Email: christian.belzil@polytechnique.edu
+Author-Workplace-Name: CREST, CNRS, Paris Polytechnic Institute, IZA, and CIRANO
+Author-Name: Tomáš Jagelka
+Author-Email: tjagelka@uni-bonn.de
+Author-Workplace-Name: University of Bonn, Dartmouth College, CREST-Ensae, and IZA
+Title: Separating Preferences from Endogenous Effort and Cognitive Noise in Observed Decisions
+Abstract: We develop a framework for accounting for individuals’ effort and cognitive noise which confound estimates of preferences based on observed behavior. Using a large-scale experimental dataset we estimate that failure to properly account for decision errors due to (rational) inattention on a more complex, but commonly used, task design biases estimates of risk aversion by 50% for the median individual. Effort propensities recovered from preference elicitation tasks generalize to other settings and predict performance on an OECD-sponsored achievement test used to make international comparisons. Furthermore, accounting for endogenous effort allows us to empirically reconcile competing models of discrete choice.
+Classification-JEL: 
+Keywords: 
+Length: 56 pages
+Creation-Date: 2024-11-19
+Number: 2024-13
+File-URL: https://crest.science/RePEc/wpstorage/2024-13.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1409764 bytes
+Handle: RePEc:crs:wpaper:2024-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Belzil
+Author-Email: christian.belzil@polytechnique.edu
+Author-Workplace-Name: CREST, CNRS, Paris Polytechnic Institute, IZA, and CIRANO
+Author-Name: Jörgen Hansen
+Author-Email: 
+Author-Workplace-Name: Concordia University, CIREQ and IZA
+Author-Name: Julie Pernaudet
+Author-Email: 
+Author-Workplace-Name: University of Chicago
+Title: Separating the Structural and Composition Impacts of Financial Aid on the Choice of Major
+Abstract: Using the unique design of a field experiment among Canadian high school students combined with early life-cycle data collected 10 years later, we estimate the impacts of financial aid distributed as grants on the distribution of university majors. We find that financial aid raises net university enrollment and graduation rates but attracts marginal entrants with lower STEM enrollment probabilities than the population enrolling under the status quo (the composition effect). Among the latter population, financial aid also reduces STEM enrollment and graduation probabilities (the structural effect). Our results thereby reveal potential unintended consequences of financial aid on students’ educational outcomes.
+Classification-JEL: I2, J1, J3
+Keywords: Financial Aid, College Enrollment, College Majors, STEM, Liquidity Constraints.
+Length: 45 pages
+Creation-Date: 2024-12-09
+Number: 2024-14
+File-URL: https://crest.science/RePEc/wpstorage/2024-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1162435 bytes
+Handle: RePEc:crs:wpaper:2024-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Federico Echenique
+Author-Email: fede@econ.berkeley.edu
+Author-Workplace-Name: UC Berkeley
+Author-Name: Matías Núñez
+Author-Email: matias.nunez@polytechnique.edu
+Author-Workplace-Name: CREST, CNRS, Ecole Polytechnique, ENSAE
+Title: Price & Choose
+Abstract: We describe a sequential mechanism that fully implements the set of efficient outcomes in environments with quasi-linear utilities. The mechanism asks agents to take turns in defining prices for each outcome, with a final player choosing an outcome for all: Price & Choose. The choice triggers a sequence of payments, from each agent to the preceding agent. We present several extensions. First, payoff inequalities may be reduced by endogenizing the order of play. Second, our results extend to a model without quasi-linear utility, to a setting with an outside option, robustness to max-min behavior and caps on prices.
+Classification-JEL: D71, D72
+Keywords: Efficiency, Subgame-perfect implementation, Mechanism, Prices.
+Length: 41 pages
+Creation-Date: 2024-05-15
+Number: 2024-15
+File-URL: https://crest.science/RePEc/wpstorage/2024-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 855540 bytes
+Handle: RePEc:crs:wpaper:2024-15

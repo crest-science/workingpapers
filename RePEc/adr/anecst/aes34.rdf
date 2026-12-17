@@ -1,0 +1,91 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Frank A. Wolak
+Title: An Econometric Analysis of the Asymmetric Information, Regulator-Utility Interaction
+Handle: RePEc:adr:anecst:y:1994:i:34:p:1-12
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 1-12
+File-URL: http://www.jstor.org/stable/20075947
+File-Format: text/html
+Abstract: This paper presents procedures for estimating the parameters of a regulated firm's production function which explicitly model the impact of the private information possessed by utility in the regulatory process. The paper derives the optimal regulatory outcome for two cases: (1) the utility's private information is observable by the regulator and (2) only the distribution of the private information is observable by the regulator. Given a parametric form for the utility's production function, these optimal regulatory outcomes yield structural econometric models which can be estimated to recover the parameters of the regulated firm's production function. These models are estimated for the Class A California water utility industry, and the parameter estimates obtained are compared to those obtained from applying conventional cost-function estimation procedures. This estimation procedure recovers the parameters of the utility's production function as well as an estimate of the distribution function of the utility's private information parameter. Using a non-nested hypothesis testing procedure we find that the second private information model provides a superior description of the observed level of costs and output. The estimates from these models are then used to compute the increased production costs and output reduction which result from the utility's superior private information about its production process. We find noticeable, but not overwhelming, percentage cost increases introduced by this private information in the regulatory process. The major effect is the welfare loss to consumers from the reduction in output produced under asymmetric information versus symmetric information.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marc Ivaldi
+Author-Name: David Martimort
+Title: Competition under Nonlinear Pricing
+Handle: RePEc:adr:anecst:y:1994:i:34:p:13-69
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 13-69
+File-URL: http://www.jstor.org/stable/20075948
+File-Format: text/html
+Abstract: Despite its great prevalence in practice, competition through whole schedules of prices as function of quantities remains largely unexplored. To deal with this question, the multiprincipal incentive theory is exploited to build a theoretical model of oligopolistic competition which is fitted to data on the French market of energy distribution. A distinguishing feature of our analysis is that in equilibrium, nonlinear pricing schemes depend on an aggregated statistic of unknown individual valuations for the different goods and on the rivals' contract parameters. The empirical results show that incomplete information plays a crucial role. Since estimates of the structural parameters are obtained, inferences can be drawn on the degree of product differentiation, the effectiveness of regulatory constraint and the levels of suppliers' price margins.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bernard Elyakime
+Author-Name: Jean-Jacques Laffont
+Author-Name: Patrice Loisel
+Author-Name: Quang Vuong
+Title: First-Price Sealed-Bid Auctions with Secret Reservation Prices
+Handle: RePEc:adr:anecst:y:1994:i:34:p:71-114
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 71-114
+File-URL: http://www.jstor.org/stable/20075949
+File-Format: text/html
+Abstract: In this paper we consider a first-price sealed bid auction with a secret reservation price. Such auctions are used frequently in France to sell timber. Within the independent private values paradigm, we show that the equilibrium strategy of the seller is to choose a reservation price equal to his private value. We characterize the symmetric Bayesian equilibrium strategy for the buyers as the solution of a differential equation. We also show that a strategy of public reservation price is better for the seller than a strategy of secret reservation price. To evaluate the expected gain for the seller from moving from a secret to the optimal public reservation price, we estimate the model using data from an actual auction of timber. First, we solve the problem of identification of the underlying distributions of private values. Then we propose a two-step structural nonparametric estimation method to shed some lights on the shapes of these distributions. This is used to formulate and estimate a parsimonious and structural parametric model that reproduces the salient features of our nonparametric analysis.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Harry J. Paarsch
+Title: A Comparison of Estimators for Empirical Models of Auctions
+Handle: RePEc:adr:anecst:y:1994:i:34:p:115-141
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 115-141
+File-URL: http://www.jstor.org/stable/20075950
+File-Format: text/html
+Abstract: Using structural econometric models of equilibrium behaviour in games with incomplete information to intrepret field data from auctions has become increasingly widespread. Several different estimation strategies now exist. In this paper, I compare the performance of these different estimators using a stylized empirical model of a procurement auction within the independent private values paradigm.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jerry Hausman
+Author-Name: Gregory Leonard
+Author-Name: J. Douglas Zona
+Title: Competitive Analysis with Differentiated Products
+Handle: RePEc:adr:anecst:y:1994:i:34:p:143-157
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 143-157
+File-URL: http://www.jstor.org/stable/20075951
+File-Format: text/html
+Abstract: Differentiated products are the central economic focus of competition in consumer goods products such as cereal, soda, and beer. We first estimate demand models which do not restrict unduly the pattern of consumer preferences as does much previous research in the area of differenciated products. Using recently available transactions data we estimate own and cross price elasticities in a relatively unrestricted manner. We next turn to competitive analysis using our estimated demand system. We consider two applications in this paper. The main economic factor that we consider is that the firms which produce the differentiated products almost always tend to be multi-product firms in the given industry. Our first application is competitive analysis when two firms are allowed to merge. The other application that we consider is inference on the competitive structure in an industry. In both applications we consider the effect of a multi-product firm where its competitive decisions for one brand affects it sales and prices for other brands that it produces.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Timothy F. Bresnahan
+Author-Name: Peter C. Reiss
+Title: Measuring the Importance of Sunk Costs
+Handle: RePEc:adr:anecst:y:1994:i:34:p:159-180
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 159-180
+File-URL: http://www.jstor.org/stable/20075952
+File-Format: text/html
+Abstract: This paper devises new methods for measuring firms' sunk costs and their effect on market structure. It builds on our earlier work that estimated the size of unobserved fixed costs from entry thresholds, the amount of market demand necessary to support a new entrant. Here we show that differences between entry and exit thresholds provide information about the extent of sunk costs and their option value. The latter half of the paper uses panel data on the location of rural dentists' practices to estimate entry and exit thresholds. We find dentists' exit thresholds are well below their entry thresholds. It thus appears dentists sink significant costs. A simulation suggests that dentists in large rural markets incur greater sunk costs than those in small markets.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Yacine Ait-Sahalia
+Title: Entry-Exit Decisions of Foreign Firms and Import Prices
+Handle: RePEc:adr:anecst:y:1994:i:34:p:181-217
+Journal: Annals Of Economics and Statistics
+Year: 1994
+Issue: 34
+Pages: 181-217
+File-URL: http://www.jstor.org/stable/20075953
+File-Format: text/html
+Abstract: This paper develops a simple model of the behavior of foreign firms in the domestic market, in response to exchange rate changes. The Bellman Equations describing the optimal strategy of the firms are explicited and solved for the US market in the 1980s using industry-level data. Exchange rates required to drive foreign competitors out of the domestic market are derived. The indirect effect of foreign firms' entry and exit decisions on import prices is examined. In particular, a pass-through equation is derived from the model and estimated. The hypothesis that large exchange rate cycles induce changes in the market structure of the industry is tested. The hypothesis that these changes are permanent is also tested.
+

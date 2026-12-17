@@ -1,0 +1,86 @@
+﻿Template-Type: ReDIF-Article 1.0
+Author-Name: Stéphane Auray
+Author-Name: Edouard Challe
+Author-Name: Aurélien Eyquem
+Title: Introduction to the Special Issue on Recent Advances in Heterogeneous-Agent Models
+Handle: RePEc:adr:anecst:y:2022:i:146:p:1-2
+Journal: Annals of Economics and Statistics
+Year:2022
+Issue:146
+Pages: 1-2
+File-URL: https://www.jstor.org/stable/48674137
+File-Format: text/html
+DOI: https://doi.org/10.2307/48674137
+Abstract: Introduction to the Special Issue on Recent Advances in Heterogeneous-Agent Models
+Classification-JEL: Y20
+Keywords: Editorial
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Galo Nuño
+Author-Name: Carlos Thomas
+Title: Optimal Redistributive Inflation
+Handle: RePEc:adr:anecst:y:2022:i:146:p:3-63
+Journal: Annals of Economics and Statistics
+Year:2022
+Issue:146
+Pages: 3-63
+File-URL: https://www.jstor.org/stable/48674138
+File-Format: text/html
+DOI: https://doi.org/10.2307/48674138
+Abstract: We analyze Ramsey-optimal monetary policy under commitment in an economy with uninsurable idiosyncratic risk, long-term nominal bonds and costly inflation. Our model features two transmission channels of monetary policy: a Fisher channel, arising from the impact of inflation on the initial price of long-term bonds, and a liquidity channel. The Fisher channel gives the central bank a reason to inflate for redistributive purposes, because debtors have a higher marginal utility than creditors. This inflationary motive fades over time as bonds mature and the central bank pursues a deflationary path to raise bond prices and thus relax borrowing limits. The result is optimal inflation front-loading. Numerically, we find that optimal policy implies a large consumption and welfare redistribution vis-à-vis a zero inflation policy.
+Classification-JEL: E5, E62, F34
+Keywords: Optimal Monetary Policy, Incomplete Markets, Nominal Debt, Inflation, Redistributive Effects, Continuous Time
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: François Le Grand
+Author-Name: Xavier Ragot
+Title: Refining the Truncation Method to Solve Heterogeneous-Agent Models
+Handle: RePEc:adr:anecst:y:2022:i:146:p:65-91
+Journal: Annals of Economics and Statistics
+Year:2022
+Issue:146
+Pages: 65-91
+File-URL: https://www.jstor.org/stable/48674139
+File-Format: text/html
+DOI: https://doi.org/10.2307/48674139
+Abstract: We present a refinement of the uniform truncation method of LeGrand and Ragot(2022) to solve heterogeneous-agent models with aggregate shocks. The method consists in providing a finite state-space representation of such economies by truncating idiosyncratic histories. The innovation compared to the uniform method is to allow for truncated histories of different lengths. This offers a finer representation when needed, while considerably reducing the model dimensionality. The method reproduces the steady-state distribution of any heterogeneous-agent model and solves for its dynamics in the presence of aggregate shocks. As with the uniform method, the refined method can be solved using perturbation methods and hence implemented with standard software, such as Dynare. We show that the refined truncation method provides accurate results that improve on those of the uniform method.
+Classification-JEL: D31, D52, E21
+Keywords: Heterogeneous Agents, Truncation Method, Aggregate Shocks
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Frédéric Dufourt
+Author-Name: Lisa Kerdelhué
+Author-Name: Océane Piétri
+Title: Budget-Neutral Capital Tax Cuts
+Handle: RePEc:adr:anecst:y:2022:i:146:p:93-121
+Journal: Annals of Economics and Statistics
+Year:2022
+Issue:146
+Pages: 93-121
+File-URL: https://www.jstor.org/stable/48674140
+File-Format: text/html
+DOI: https://doi.org/10.2307/48674140
+Abstract: We revisit the canonical policy of eliminating capital taxation by increasing labor taxation in a endogenous-labor, heterogeneous-agent model with income and wealth heterogeneity, when the government is subject to a strict (per-period) balanced-budget constraint. By contrast with its non-budget neutral equivalent - associated with a constant tax rate over time and a permanent increase in the level of public debt - we show that the obtained endogenous path for the labor tax rate is sharply increasing in the initial period and decreasing over time. The policy then generates a deeper recession in the short-run and a greater expansion in the long-run, as well as a smaller decline in wealth inequality associated with a reduced incentive to save for precautionary motives. Overall, the policy still generates significant losses in average welfare.
+Classification-JEL: E21, E6, D31, H23 
+Keywords: Fiscal Policy, Capital Tax Cut, Tax Composition, Heterogeneous Agents, Wealth Redistribution
+
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Julien Albertini
+Author-Name: Xavier Fairise
+Author-Name: Arthur Poirier
+Author-Name: Anthony Terriau
+Title: Short-Time Work Policies During the Covid-19 Pandemic
+Handle: RePEc:adr:anecst:y:2022:i:146:p:123-172
+Journal: Annals of Economics and Statistics
+Year:2022
+Issue:146
+Pages: 123-172
+File-URL: https://www.jstor.org/stable/48674141
+File-Format: text/html
+DOI: https://doi.org/10.2307/48674141
+Abstract: In this paper, we analyze the impact of short-time work programs on the French labor market during the COVID-19 pandemic. We develop a dynamic model with incomplete markets, search frictions, human capital, and aggregate and idiosyncratic productivity shocks. We calibrate our model and simulate what the labor market response to a lockdown shock would have been under various STW programs. We show that STW succeeded in stabilizing employment and consumption but generated substantial windfall effects characterized by an excessive reduction in hours worked.
+Classification-JEL: E21, E24, J24, J38, J63, J65
+Keywords: COVID-19, Matching Frictions, Short-Time Work Policies, Incomplete Markets

@@ -1,0 +1,305 @@
+﻿Template-Type: ReDIF-Paper 1.0 
+Author-Name: Mathilde Poulhès 
+Author-Name-First: Mathilde 
+Author-Name-Last: Poulhès 
+Author-Email: mathilde.poulhes@developpement-durable.gouv.fr 
+Author-Workplace-Name: INSEE, CREST, Sciences-Po 
+Title: Fenêtre sur cour ou Chambre avec vue ? Prix hédoniques de l'immobilier parisien, 
+Abstract: Le marché immobilier se caractérise par une forte variabilité des prix. Sous certaines hypothèses théoriques que je précise, l'approche hédonique permet de déterminer quels sont les attributs du logement qui sont valorisés par les acheteurs et de quantifier les propensions marginales à payer à l'équilibre correspondantes. Grâce à une méthode semi-paramétrique, j'estime la fonction de prix hédonique qui fait correspondre un prix à l'ensemble des caractéristiques du logement. Les données, géolocalisées à l'adresse, permettent de décrire précisément le bien acheté mais aussi le voisinage dans lequel celui-ci est situé. Cette méthode explique plus de 90 % de la variance des prix. Pour une estimation plus robuste des propensions marginales à payer, j'introduis des effets-fixes à un niveau infracommunal fin (grand-quartier ou IRIS). Ainsi, les acheteurs sont prêts à payer environ 2 % de la valeur de leur bien immobilier pour augmenter le nombre d'emplois accessibles en moins de 30 minutes d'un écart-type et environ 1 % de cette même valeur pour augmenter d'un écart-type le taux de réussite au brevet du collège de secteur. Ils sont en revanche prêts à payer 0; 01 % de la valeur de leur bien pour que le nombre d'infractions dans leur voisinage diminue d'un écart-type. Enfin, les prix immobiliers parisiens semblent peu influencés par la distance aux transports publics ou par le bruit. 
+Length: 44 
+Creation-Date: 2015-01 
+File-URL: https://crest.science/RePEc/wpstorage/2015-13.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-13 
+Classification-JEL: D0, D4, H41, R21, R23 
+Keywords: marché immobilier, prix hédoniques, caractéristiques du voisinage
+Handle: RePEc:crs:wpaper:2015-13
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: CREST, Laboratoire de Finance et d’Assurance 
+Author-Name: Olivier Lopez 
+Author-Name-First: Olivier 
+Author-Name-Last: Lopez 
+Author-Email: olivier.lopez@ensae.fr 
+Author-Workplace-Name: CREST, Laboratoire de Finance et d’Assurance 
+Title: Single-index copulae 
+Abstract: We introduce so-called "single-index copulae". They are semi-parametric conditional copulae whose parameter is an unknown "link" function of a univariate index only. We provide estimates of this link function and of the ?nite dimensional unknown parameter. The asymptotic properties of the latter estimates are stated. Thanks to some properties of conditional Kendall’s tau, we illustrate our technical conditions with several usual copula families. 
+Length: 46 
+Creation-Date: 2015-12 
+File-URL: https://crest.science/RePEc/wpstorage/2015-12.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-12 
+Classification-JEL:  
+Keywords: Conditional copulae, single-index models, kernel smoothing.
+Handle: RePEc:crs:wpaper:2015-12
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: CREST, Laboratoire de Finance et d’Assurance 
+Author-Name: Olivier Guéant 
+Author-Name-First: Olivier 
+Author-Name-Last: Guéant 
+Author-Email: olivier.gueant@ensae.fr 
+Author-Name: Arnaud Rachez 
+Author-Name-First: Arnaud 
+Author-Name-Last: Rachez 
+Author-Email: arnaud.rachez@gmail.com 
+Title: Agents' Behavior on Multi-Dealer-to-Client Bond Trading Platforms 
+Abstract: For the last two decades, most  nancial markets have undergone an evolution toward electroni cation. The market for corporate bonds is one of the last ma jor  nancial markets to follow this unavoidable path. Traditionally quote-driven (that is, dealer-driven) rather than order-driven, the market for corporate bonds is still mainly dominated by voice trading, but a lot of electronic platforms have emerged that make it possible for buy-side agents to simultaneously request several dealers for quotes, or even directly trade with other buy-siders. The research presented in this article is based on a large proprietary database of requests for quotes (RFQ) sent, through the multi-dealer-to-client (MD2C) platforms operated by Bloomberg Fixed Income Trading and Tradeweb, to one of the ma jor liquidity providers in European corporate bonds. Our goal is (i) to model the RFQ process on these platforms and the resulting competition between dealers, (ii) to use the RFQ database in order to implicit from our model the behavior of both dealers and clients on MD2C platforms, and (iii) to study the in uence of several bond characteristics on the behavior of market participants. 
+Length: 41 
+Creation-Date: 2015-12 
+File-URL: https://crest.science/RePEc/wpstorage/2015-11.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-11 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2015-11
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Denis Belomestny 
+Author-Name-First: Denis 
+Author-Name-Last: Belomestny 
+Author-Email: denis.belomestny@uni-due.de 
+Author-Workplace-Name: Duisburg-Essen University, Essen and IITP RAS 
+Author-Name: Hilmar Mai 
+Author-Name-First: Hilmar 
+Author-Name-Last: Mai 
+Author-Email: Hilmar.Mai@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, ParisTech 
+Author-Name: John Schoenmakers 
+Author-Name-First: John 
+Author-Name-Last: Schoenmakers 
+Author-Email: schoenma@wias-berlin.de 
+Author-Workplace-Name: Weierstrass Institute 
+Title: Generalized Post-Widder inversion formula with application to statistics
+ 
+Abstract: In this work we derive an inversion formula for the Laplace transform of a density observed on a curve in the complex domain, which generalizes the well known Post-Widder formula. We establish convergence of our inversion method and derive the corresponding convergence rates for the case of a Laplace transform of a smooth density. As an application we consider the problem of statistical inference for variance-mean mixture models. We construct a nonparametric estimator for the mixing density based on the generalized Post-Widder formula, derive bounds for its root mean square error and give a brief numerical example. 
+Length: 18 
+Creation-Date: 2015-11 
+File-URL: https://crest.science/RePEc/wpstorage/2015-10.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-10 
+Classification-JEL:  
+Keywords: Laplace transform, inversion formula, Post-Widder formula, variancemean mixtures, density estimation.
+Handle: RePEc:crs:wpaper:2015-10
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Pierre Florens 
+Author-Name-First: Jean-Pierre 
+Author-Name-Last: Florens 
+Author-Email: jeanpierre.florens@tse-fr.eu 
+Author-Workplace-Name: Toulouse School of Economics 
+Author-Name: Anna Simoni 
+Author-Name-First: Anna 
+Author-Name-Last: Simoni 
+Author-Email: simoni.anna@gmail.com 
+Author-Workplace-Name: CREST 
+Title: Gaussian processes and Bayesian moment estimation 
+Abstract: Given a set of moment restrictions that characterize a parameter ?, we investigate a semiparametric Bayesian approach for estimation of ? that imposes these moment restrictions in the nonparametric prior for the data distribution. As main contribution, we construct a degenerate Gaussian process prior for the density function associated with the data distribution F that imposes overidentifying restrictions. We show that this prior is computationally convenient. Since the likelihood function is not speci?ed by the model we construct it based on a linear functional transformation of F that has an asymptotically Gaussian empirical counterpart. This likelihood is used to construct the posterior distribution. We provide a frequentist validation of our procedure by showing: consistency of the maximum a posteriori estimator for ?, consistency and asymptotic normality of the posterior distribution of ?. 
+Length: 53 
+Creation-Date: 2015-11 
+File-URL: https://crest.science/RePEc/wpstorage/2015-09.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-09 
+Classification-JEL: C11, C14, C13 
+Keywords: Moment restrictions, Gaussian processes, overidenti?cation, posterior consistency, functional equation.
+Handle: RePEc:crs:wpaper:2015-09
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jacques Melitz 
+Author-Name-First: Jacques 
+Author-Name-Last: Melitz 
+Author-Email: jacques.melitz@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, CEPII 
+Title: A Formal Analysis of the Beginnings of Coinage in Antiquity 
+Abstract: This is the first attempt to model the beginnings of coinage in Ionia, Lydia and Greece before the fifth century B.C. Apart from bringing together all of the influences on the essential choices facing the government and the private sector within a coherent whole, the effort yields one important result. Contrary to popular assumption, early coinage was not highly profitable. The Lydian government and the Ionian and Greek city-states provided an extreme-ly wide array of denominations of coins in a single precious metal at considerable cost. Their willingness to bear this cost must have reflected a political strategy of promoting coinage.  Such a political strategy would also be easy to explain. In addition, the paper examines the fact that the early Ionian and Lydian coins were composed of electrum, a subject of consider-able interest and importance in itself. 
+Length: 32 
+Creation-Date: 2015-08 
+File-URL: https://crest.science/RePEc/wpstorage/2015-08.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-08 
+Classification-JEL: N10, N20, E40, E42 
+Keywords: ancient coinage, seignorage, small change, full-bodied coins, ancient monetary history.
+Handle: RePEc:crs:wpaper:2015-08
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Philippe Choné 
+Author-Name-First: Philippe 
+Author-Name-Last: Choné 
+Author-Email: philippe.chone@ensae.fr
+Author-Name: Lionel Wilner
+Author-Name-First: Lionel
+Author-Name-Last: Wilner
+Author-Email: lionel.wilner@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE 
+Title: Complementarity or substitutability in networks? Methodology and application to the hospital industry 
+Abstract: We develop a network approach to study the transmission and propagation of  firm-level shocks in industries with spatially differentiated agents and imperfect competition. Deriving comparative statics for oligopoly from the properties of Leontief matrices, we construct centrality indicators that reflect the geographic distribution of  firms as well as their importance in the network. When longitudinal data are available, we show how to estimate
+the link between the  firms' responses to the shocks and the centrality indicators, and to empirically assess the nature and strength of strategic interactions. The results in our application strongly suggest that the utilitiesprovided by hospitals to patients are strategic complements. 
+Length: 54 
+Creation-Date: 2015-08 
+File-URL: https://crest.science/RePEc/wpstorage/2015-07.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-07 
+Classification-JEL: D4; D85; I1; L1 
+Keywords: Network interactions; propagation of shocks; centrality indicators; imperfect competition; hospital choice.
+Handle: RePEc:crs:wpaper:2015-07
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Pierre Bellec 
+Author-Name-First: Pierre 
+Author-Name-Last: Bellec 
+Author-Email: pierre.bellec@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, UMR CNRS 9194 
+Title: Optimal bounds for aggregation of affine estimators 
+Abstract: This paper deals with aggregation of estimators in the context fixed design regression, with heteroscedastic and subgaussian noise. We derive sharp oracle inequalities in deviation for model selection type aggregation of affine estimators when the noise is subgaussian. Explicit numerical constants are given for Gaussian noise and the procedure is robust to variance misspecification. Then we present a new concentration result that is sharper than the Hanson-Wright inequality under the Bernstein condition on the noise. This allows us to improve the sharp oracle inequality obtained in the subgaussian case. Finally, we show that up to numerical constants, the optimal sparsity oracle inequality previously obtained for Gaussian noise holds in the subgaussian case. The exact knowledge of the variance of the noise is not needed to construct the estimator that satisfies the sparsity oracle inequality. 
+Length: 41 
+Creation-Date: 2015-06 
+File-URL: https://crest.science/RePEc/wpstorage/2015-06.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-06 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2015-06
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Pierre Bellec 
+Author-Name-First: Pierre 
+Author-Name-Last: Bellec 
+Author-Email: pierre.bellec@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, UMR CNRS 9194 
+Title: Optimal exponenetial bounds for aggregation of density estimators 
+Abstract: We consider the problem of model selection type aggregation in the context of density estimation. We first show that empirical risk minimization is sub-optimal for this problem and it shares this property with the exponential weights aggregate, empirical risk minimization over the convex hull of the dictionary functions, and all selectors. Using a penalty inspired by recent works on the Q-aggregation procedure, we derive a sharp oracle inequality in deviation under a simple boundedness assumption and we show that the rate is optimal in a minimax sense. Unlike the procedures based on exponential weights, this estimator is fully adaptive under the uniform prior. In particular, its construction does not rely on the sup-norm of the unknown density. By providing lower bounds with exponential tails, we show that the deviation term appearing in the sharp oracle inequalities cannot be improved. 
+Length: 30 
+Creation-Date: 2015-06 
+File-URL: https://crest.science/RePEc/wpstorage/2015-05.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-05 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2015-05
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Pierre Bellec 
+Author-Name-First: Pierre 
+Author-Name-Last: Bellec 
+Author-Email: pierre.bellec@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, UMR CNRS 9194 
+Author-Name: Alexandre Tsybakov 
+Author-Name-First: Alexandre 
+Author-Name-Last: Tsybakov 
+Author-Email: alexandre.tsybakov@ensae.fr 
+Author-Workplace-Name: CREST, ENSAE, UMR CNRS 9194 
+Title: Sharp oracle bounds for monotone and convex regression through aggregation 
+Abstract: We derive oracle inequalities for the problems of isotonic and convex regression using the combination of Q-aggregation procedure and sparsity pattern aggregation. This improves upon the previous results including the oracle inequalities for the constrained least squares estimator. One of the improvements is that our oracle inequalities are sharp, i.e., with leading constant 1. It allows us to obtain bounds for the minimax regret thus accounting for model misspecification, which was not possible based on the previous results. Another improvement is that we obtain oracle inequalities both with high probability and in expectation. 
+Length: 17 
+Creation-Date: 2015-07 
+File-URL: https://crest.science/RePEc/wpstorage/2015-04.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-04 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2015-04
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: Christian.Gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: Alain.Monfort@ensae.fr 
+Author-Workplace-Name: CREST and Banque de France 
+Title: Statistical Inference for Independent Component Analysis 
+Abstract: The modelling of error terms in multivariate dynamic models by independent component analysis (ICA) is required for reliable impulse response analysis in macroeconomic applications. Since the introduction of ICA by Comon (1994), a large number of semi-parametric estimation methods have been proposed for "orthogonalizing" the error terms. These methods can be pseudo-maximum likelihood (PML) approaches, recursive PML, or moment methods. However several of these approaches are not consistent, and the other ones can be signi cantly sube cient. The aim of our paper is to derive the asymptotic properties of the PML approaches, in particular to study
+their consistency (or lack of consistency). Moreover we introduce covariance estimators and explain how to improve their e ciency. Finally we discuss the empirical likelihood approach. 
+Length: 59 
+Creation-Date: 2015-06 
+File-URL: https://crest.science/RePEc/wpstorage/2015-03.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-03 
+Classification-JEL:  
+Keywords: Independent Component Analysis, Pseudo-Maximum Likelihood,
+Method of Moments, Empirical Likelihood, Identi cation, Cayley
+Transform.
+Handle: RePEc:crs:wpaper:2015-03
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: Christian.Gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Joann Jasiak 
+Author-Name-First: Joann 
+Author-Name-Last: Jasiak 
+Author-Email: jasiakj@yorku.ca 
+Author-Workplace-Name: York University 
+Title: Semi-Parametric Estimation of Noncausal Vector Autoregression
+ 
+Abstract: This paper introduces consistent semi-parametric estimation methods for mixed causal/noncausal multivariate non-Gaussian processes. We show that in the VAR(1) model, the second-order identification is feasible to some limited extent, contrary to the common belief that non-Gaussian processes are not second-order identifiable. In general, in the mixed VAR (1) it is possible to distinguish the mixed processes with different numbers of causal and noncausal components.For detecting the causal and noncausal components, a semi-parametric exploratory analysis is proposed. It includes a semi-parametric estimation method that does not require any distributional assumptions on the errors. For direct estimation of the matrix of autoregressive coefficients of a VAR (1), we use the generalized covariance estimator. Although this estimator is not fully efficient, it provides the estimates in one single optimization while the MLE requires a number of optimizations, which is equal to the number of all possible causal dimensions. The methods are illustrated by a simulation study. 
+Length: 48 
+Creation-Date: 2015-05 
+File-URL: https://crest.science/RePEc/wpstorage/2015-02.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-02 
+Classification-JEL:  
+Keywords: Multivariate Noncausal Process, Identificatio, Semi-Parametric Estimation, Speculative Bubble.
+Handle: RePEc:crs:wpaper:2015-02
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Thierry Kamionka 
+Author-Name-First: Thierry 
+Author-Name-Last: Kamionka 
+Author-Email: thierry.kamionka@ensae.fr 
+Author-Workplace-Name: CNRS, CREST 
+Author-Name: Xavier VU NGOC 
+Author-Name-First: Xavier 
+Author-Name-Last: Vu Ngoc 
+Author-Email: vungoc@poly.polytechnique.fr 
+Author-Workplace-Name: Polytechnique 
+Title: Trajectoire des jeunes sur le marché du travail, quartier
+d’origine et diplôme : une modélisation dynamique
+ 
+Abstract: We use the survey Generation 98 to study the tra jectories of youth between ?ve states of the labour market: permanent employment contracts, temporary employment contracts, subsidized employments, unemployment, non-participation. These youths are leaving education system in 1998. We use a dynamic multinomial logit model with random e?ects in order to study labour market transitions of young workers. Initial conditions are treated using the method proposed by Heckman (1981). Initial conditions consist in the neighborhood of origin at the time they leave the education system, the level of the diploma and the initial position on the market. Censoring on the location at the time they leave education is formally taken into account in modeling. The model we use allows to disentangle true from spurious state dependence. We assess the impact of neighborhood of origin on youth labour market histories. We evaluate the impact of subsidized employment on labour market transitions on a recent period 
+Length: 45 
+Creation-Date: 2015-05 
+File-URL: https://crest.science/RePEc/wpstorage/2015-01.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2015-01 
+Classification-JEL: C33 ; C34; J60 ; C53; R23 
+Keywords: tra jectoires sur le marché du travail, dépendance d’état, emplois aidés, mobilité, données de panel, e?et de voisinage, e?ets aléatoires, maximum de vraisemblance simulé.
+Handle: RePEc:crs:wpaper:2015-01

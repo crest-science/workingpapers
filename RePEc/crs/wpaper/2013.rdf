@@ -1,0 +1,1300 @@
+﻿Template-Type: ReDIF-Paper 1.0 
+Author-Name: Dong Li 
+Author-Name-First: Dong 
+Author-Name-Last: Li 
+Author-Email: li20072010@gmail.com 
+Author-Workplace-Name: Tsinghua University 
+Author-Name: Shiqing Ling 
+Author-Name-First: Shiqing 
+Author-Name-Last: Ling 
+Author-Email: maling@ust.hk
+Author-Workplace-Name: Hong kong University of Science and Technology 
+Author-Name: Jean-Michel Zakoian 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Zakoian 
+Author-Email: jean-michel.zakoian@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Asymptotic Inference in Multiple-Threshold Nonlinear Time Series Models 
+Abstract: This paper investigates a class of multiple-threshold models, called Multiple Threshold Double AR (MTDAR) models. A sufficient condition is obtained for the existence and uniqueness of a strictly stationary and ergodic solution to the first-order MTDAR model. We study the Quasi-Maximum Likelihood Estimator (QMLE) of the MTDAR model. The estimated thresholds are shown to be n-consistent, asymptotically independent, and to converge weakly to the smallest minimizer of a two-sided compound Poisson process. The remaining parameters are ?n-consistent and asymptotically multivariate normal. In particular, these results apply to the multiple threshold ARCH model, with or without AR part, and to the multiple threshold AR models with ARCH errors. A score-based test is also presented to determine the number of thresholds in MTDAR models. The limiting distribution is shown to be distribution-free and is easy to implement in practice. Simulation studies are conducted to assess the performance of the QMLE and our score-based test in finite samples. The results are illustrated with an application to the quarterly U.S. real GNP data over the period 1947–2013 
+Length: 27 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-51.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-51 
+Classification-JEL: C13, C22 
+Keywords: Compound Poisson process; Ergodicity; Quasi-maximum likelihood estimation; Strict stationarity; MTDAR model, Score test
+Handle: RePEc:crs:wpaper:2013-51
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Frédéric Loss 
+Author-Name-First: Frédéric 
+Author-Name-Last: Loss 
+Author-Email:  
+Author-Workplace-Name: CNAM 
+Author-Name: Estelle Malavolti 
+Author-Name-First: Estelle 
+Author-Name-Last: Malavolti 
+Author-Email:  
+Author-Workplace-Name: ENAC (LEEA) 
+Author-Name: Thibaud Vergé 
+Author-Name-First: Thibaud 
+Author-Name-Last: Vergé 
+Author-Email: thibaud.verge@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Communication and Binary Decision : Is it Better to Communicate ? 
+Abstract: We study information transmission between an informed expert and an uninformed decision-maker when the decision is binary and the expert does not have a systematic bias. Whenever, an equilibrium exists where the decision is delegated to the expert, it is ex-ante Pareto-dominant. Adding a round of multilateral communication does not improve information transmission. The decision-maker can however improve information transmission by communicating sequentially with two experts. However, introduce multiple rounds of communication (i.e., allowing for rebuttal) does not help 
+Length: 21 
+Creation-Date: 2013-09 
+File-URL: https://crest.science/RePEc/wpstorage/2013-50.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-50 
+Classification-JEL: C72, D82, D83 
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-50
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Pierre Biscourp 
+Author-Name-First: Pierre 
+Author-Name-Last: Biscourp 
+Author-Email:  
+Author-Workplace-Name: INSEE 
+Author-Name: Xavier Boutin 
+Author-Name-First: Xavier 
+Author-Name-Last: Boutin 
+Author-Email:  
+Author-Workplace-Name: European Commission and Université Libre de Bruxelles 
+Author-Name: Thibaud Vergé 
+Author-Name-First: Thibaud 
+Author-Name-Last: Vergé 
+Author-Email: thibaud.verge@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: The effects of Retail Regulations on Prices : Evidence from the Loi Galland 
+Abstract: Using a unique dataset merging micro data at product and store level with data on competition within local grocery markets, this paper provides an empirical analysis of a legislation that had the same effect as allowing industry-wide price floors. It shows that, after the introduction of the legislation, the link between retail prices and market concentration has significantly been weakened, especially for branded products. Price dispersion has dropped for branded products more than for store brands and price convergence appears to have taken place across stores. These results are consistent with recent theories on the anticompetitive effects of resale price maintenance in markets with interlocking relationships. 
+Length: 32 
+Creation-Date: 2013-09 
+File-URL: https://crest.science/RePEc/wpstorage/2013-49.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-49 
+Classification-JEL: L42, L81, K23 
+Keywords: retail prices, pricing regulations, resale price maintenance
+Handle: RePEc:crs:wpaper:2013-49
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and Université de Toronto 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST et Banque de France 
+Author-Name: Fulvio Pegoraro 
+Author-Name-First: Fulvio 
+Author-Name-Last: Pegoraro 
+Author-Email: fulvio.pegoraro@banque-france.fr 
+Author-Workplace-Name: Banque de France 
+Author-Name: Jean-Paul Renne 
+Author-Name-First: Jean-Paul 
+Author-Name-Last: Renne 
+Author-Email: jean-paul.renne@banque-france.fr 
+Author-Workplace-Name: Banque de France 
+Title: Regime Switching and Bond Pricing 
+Abstract: This paper proposes an overview of the usefulness of the regime switching approach for building various kinds of bond pricing models and of the roles played by the regimes in these models. Both default-free and defaultable bonds are considered. The regimes can be used to capture stochastic drifts and/or volatilities, to represent discrete target rates, to incorporate business cycles or crises, to introduce contagion, to reproduce zero lower bound spells, or to evaluate the impact of standard or non-standard monetary policies. From a technical point of view, we stress the key role of Markov chains, Compound Autoregressive (Car) processes, Regime Switching Car processes and multi-horizon Laplace transforms 
+Length: 52 
+Creation-Date: 2013-06 
+File-URL: https://crest.science/RePEc/wpstorage/2013-48.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-48 
+Classification-JEL: E43, G12 
+Keywords: Term Structure, Regime Switching, Affine Models, Car Process, Multi-horizon Laplace Transform, Contagion, Default Risk, Monetary Policy
+Handle: RePEc:crs:wpaper:2013-48
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian P. Robert 
+Author-Name-First: Christian P. 
+Author-Name-Last: Robert 
+Author-Email: xian@ceremade.dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Title: Des spécificités de l'approche bayésienne et de ses justifications en statistique inférentielle 
+Abstract: Ce chapitre vise à établir les fondements de l’approche bayésienne en statistique inférentielle, ses racines historiques et ses justifications philosophiques, ainsi qu’`a présenter des illustrations de sa mise en oeuvre pratique. 
+Length: 18 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-47.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-47 
+Classification-JEL:  
+Keywords: inférence bayésienne, statistique inférentielle, loi a priori, probabilités inverses, subjectivité
+Handle: RePEc:crs:wpaper:2013-47
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian P. Robert 
+Author-Name-First: Christian P. 
+Author-Name-Last: Robert 
+Author-Email: xian@ceremade.dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Title: On the jeffreys-Lindley's Paradox 
+Abstract: This paper discusses the dual interpretation of the Jeffreys–Lindley’s paradox associated with Bayesian posterior probabilities and Bayes factors, both as a differentiation between frequentist and Bayesian statistics and as a pointer to the difficulty of using improper priors while testing. We stress the considerable impact of this paradox on the foundations of both classical and Bayesian statistics. While assessing existing resolutions of the paradox, we focus on a critical viewpoint of the paradox discussed by Spanos (2013) in the current journal 
+Length: 15 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-46.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-46 
+Classification-JEL:  
+Keywords: inference, Testing statistical hypotheses,Type I error, significance level, p-value
+Handle: RePEc:crs:wpaper:2013-46
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian P. Robert 
+Author-Name-First: Christian P. 
+Author-Name-Last: Robert 
+Author-Email: xian@ceremade.dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Title: Bayesian Computational Tools 
+Abstract: This chapter surveys advances in the field of Bayesian computation over the past twenty years, from a purely personnal viewpoint, hence containing some ommissions given the spectrum of the field. Monte Carlo, MCMC and ABC themes are thus covered here, while the rapidly expanding area of particle methods is only briefly mentioned and different approximative techniques like variational Bayes and linear Bayes methods do not appear at all. This chapter also contains some novel computational entries on the double-exponential model that may be of interest per se 
+Length: 26 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-45.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-45 
+Classification-JEL:  
+Keywords: ABC algorithms, Bayesian inference, consistence, Gibbs sampler, MCMC methods, simulation
+Handle: RePEc:crs:wpaper:2013-45
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Diego Salmeron 
+Author-Name-First: Diego 
+Author-Name-Last: Salmeron 
+Author-Email:  
+Author-Workplace-Name: CIBERESP 
+Author-Name: Juan Antonio Cano 
+Author-Name-First: Juan Antonio 
+Author-Name-Last: Cano 
+Author-Email:  
+Author-Workplace-Name: Universidad de Murcia 
+Author-Name: Christian Robert 
+Author-Name-First: Christian 
+Author-Name-Last: Robert 
+Author-Email: xian@ceremade.dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Title: Objective bayesian Hypothesis Testing in Binomial Regression Models with Integral Prior Distributions 
+Abstract: In this work we apply the methodology of integral priors to handle Bayesian model selection in binomial regression models with a general link function. These models are very often used to investigate associations and risks in epidemiological studies where one goal is to exhibit whether or not an exposure is a risk factor for developing a certain disease; the purpose of the current paper is to test the effect of specific exposure factors. We formulate the problem as a Bayesian model selection case and solve it using objective Bayes factors. To construct the reference prior distributions on the regression coefficients of the binomial regression models, we rely on the methodology of integral priors that is nearly automatic as it only requires the specification of estimation reference priors and it does not depend on tuning parameters or on hyperparameters within these priors 
+Length: 17 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-44.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-44 
+Classification-JEL:  
+Keywords: Binomial regression model; Integral prior; Jeffreys prior; Markov chain; Objective Bayes factor
+Handle: RePEc:crs:wpaper:2013-44
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Elias Moreno 
+Author-Name-First: Elias 
+Author-Name-Last: Moreno 
+Author-Email:  
+Author-Workplace-Name: Universidad de Grenade 
+Author-Name: Francisco-José Vazquez-Polo 
+Author-Name-First: Francisco-José 
+Author-Name-Last: Vazquez-Polo 
+Author-Email:  
+Author-Workplace-Name: Universidad de Las Palmas de Gran Canaria 
+Author-Name: Christian Robert 
+Author-Name-First: Christian 
+Author-Name-Last: Robert 
+Author-Email: xian@ceremade.dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Title: Two discussions of the paper "Bayesian Measures of Model Complexity and Fit" by D. Spiegelhalter et al. 
+Abstract:  
+Length: 4 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-43.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-43 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-43
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jeong Eun Lee 
+Author-Name-First: Jeong Eun 
+Author-Name-Last: Lee 
+Author-Email: jelee@aut.ac.nz.com 
+Author-Workplace-Name: Auckland University of Technology 
+Author-Name: Christian Robert 
+Author-Name-First: Christian 
+Author-Name-Last: Robert 
+Author-Email: xian@ceremade.dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Title: Imortance Sampling Schemes for Evidence Approximation in Mixture Models 
+Abstract: The marginal likelihood is a central tool for drawing Bayesian inference about the number of components in mixture models. It is often approximated since the exact form is unavailable. A bias in the approximation may be due to an incomplete exploration by a simulated Markov chain (e.g., a Gibbs sequence) of the collection of posterior modes, a phenomenon also known as lack of label switching, as all possible label permutations must be simulated by a chain in order to converge and hence overcome the bias. In an importance sampling approach, imposing label switching to the importance function results in an exponential increase of the computational cost with the number of components. In this paper, two importance sampling schemes are proposed through choices for the importance function; a MLE proposal and a Rao-Blackwellised importance function. The second scheme is called dual importance sampling. We demonstrate that this dual importance sampling is a valid estimator of the evidence and moreover show that the statistical efficiency of estimates increases. To reduce the induced high demand in computation, the original importance function is approximated but a suitable approximation can produce an estimate with the same precision and with reduced computational workload 
+Length: 22 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-42.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-42 
+Classification-JEL:  
+Keywords: Model evidence, Importance sampling, Mixture models, Marginal likelihood
+Handle: RePEc:crs:wpaper:2013-42
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Nicolas Chopin 
+Author-Name-First: Nicolas 
+Author-Name-Last: Chopin 
+Author-Email: nicolas.chopin@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Sumeetpal S. Singh 
+Author-Name-First: Sumeetpal 
+Author-Name-Last: Singh 
+Author-Email: sss40@cal.ac.uk 
+Author-Workplace-Name: Cambridge University 
+Title: On the Particle Gibbs Sampler 
+Abstract: The particle Gibbs sampler is a Markov chain Monte Carlo (MCMC) algorithm which operates on the extended space of the auxiliary variables generated by an interacting particle system. In particular, it samples the discrete variables that determine the particle genealogy. We propose a coupling construction between two particle Gibbs updates from different starting points, which is such that the coupling probability may be made arbitrary large by taking the particle system large enough. A direct consequence of this result is the uniform ergodicity of the Particle Gibbs Markov kernel. We discuss several algorithmic variations of Particle Gibbs, either proposed in the literature or original. For some of these variants we are able to prove that they dominate the original algorithm in asymptotic efficiency as measured by the variance of the central limit theorem's limiting distribution. A detailed numerical study is provided to demonstrate the efficacy of Particle Gibbs and the proposed variants 
+Length: 36 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-41.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-41 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-41
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Eric Gautier 
+Author-Name-First: Eric 
+Author-Name-Last: Gautier 
+Author-Email: eric.gautier@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Alexandre B, Tsybakov 
+Author-Name-First: Alexandre 
+Author-Name-Last: Tsybakov 
+Author-Email: Alexandre.tsybakov@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Pivotal Estimation in High-Dimensional Regression via Linear Programming 
+Abstract: We propose a new method of estimation in high-dimensional linear regression model. It allows for very weak distributional assumptions including heteroscedasticity, and does not require the knowledge of the variance of random errors. The method is based on linear programming only, so that its numerical implementation is faster than for previously known techniques using conic programs, and it allows one to deal with higher dimensional models. We provide upper bounds for estimation and prediction errors of the proposed estimator showing that it achieves the same rate as in the more restrictive situation of fixed design and i.i.d. Gaussian errors with known variance. Following Gautier and Tsybakov (2011), we obtain the results under weaker sensitivity assumptions than the restricted eigenvalue or assimilated conditions 
+Length: 10 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-40.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-40 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-40
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Gerard Kerkyacharian 
+Author-Name-First: Gerard 
+Author-Name-Last: Kerkyacharian 
+Author-Email:  
+Author-Workplace-Name: Université Paris-Diderot 
+Author-Name: Alexandre B. Tsybakov 
+Author-Name-First: Alexandre 
+Author-Name-Last: Tsybakov 
+Author-Email:  
+Author-Workplace-Name: CREST 
+Author-Name: Vladimir Temlyakov 
+Author-Name-First: Vladimir 
+Author-Name-Last: Templyakov 
+Author-Email: tsybakov@ensae.fr 
+Author-Workplace-Name: University of South Carolina 
+Author-Name: Dominique Picard 
+Author-Name-First: Dominique 
+Author-Name-Last: Picard 
+Author-Email:  
+Author-Workplace-Name: Université Paris-Diderot 
+Author-Name: Vladimir Koltchinskii 
+Author-Name-First: Vladimir 
+Author-Name-Last: Koltchinskii 
+Author-Email:  
+Author-Workplace-Name: Georgia Institute of Technology 
+Title: Optimal Exponential Bounds on the Accuracy of Classification 
+Abstract:  
+Length: 27 
+Creation-Date: 2013-11 
+File-URL: https://crest.science/RePEc/wpstorage/2013-39.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-39 
+#Classification-JEL: 62G08, 62G07, 62H05, 68T10 
+Keywords: statistical learning, classification, fast rates, optimal rate of convergence, excess risk, margin condition, Bahadur efficiency
+Handle: RePEc:crs:wpaper:2013-39
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Alexander Rakhlin 
+Author-Name-First: Alexander 
+Author-Name-Last: Rakhlin 
+Author-Email:  
+Author-Workplace-Name: University of Pennsylvania 
+Author-Name: Karthik Sridharan 
+Author-Name-First: Karthik 
+Author-Name-Last: Sridharan 
+Author-Email:  
+Author-Workplace-Name: University of Pennsylvania 
+Author-Name: Alexandre Tsybakov 
+Author-Name-First: Alexandre 
+Author-Name-Last: Tsybakov 
+Author-Email: tsybakov@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Empirical Entropy, Minimax Regret and Minimax Risk 
+Abstract:  
+Length: 33 
+Creation-Date: 2013-08 
+File-URL: https://crest.science/RePEc/wpstorage/2013-38.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-38 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-38
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Gilbert Cette 
+Author-Name-First: Gilbert 
+Author-Name-Last: Cette 
+Author-Email: gilbert.cette@banque-France.fr 
+Author-Workplace-Name: Banque de France and Aix Marseille School of Economics 
+Author-Name: Jimmy Lopez 
+Author-Name-First: Jimmy 
+Author-Name-Last: Lopez 
+Author-Email: jimmy.lopez@u-bourgogne.fr 
+Author-Workplace-Name: Banque de France and Université de Bourgogne 
+Author-Name: Jacques Mairesse 
+Author-Name-First: Jacques 
+Author-Name-Last: Mairesse 
+Author-Email: jacques.mairesse@ensae.fr 
+Author-Workplace-Name: CREST and Maastricht University 
+Title: Upstream Product Market Regulations, ICT, R&D and Productivity 
+Abstract: Our study aims to assess the actual importance of the two main channels via which upstream anti-competitive sector regulations are usually considered to impact productivity growth, i.e. by acting as a disincentive to business investments in R&D and in ICT. We estimate the specific impacts of these two channels and their shares in the total impact as opposed to alternative channels of investments in other forms of intangible capital that we cannot explicitly consider for lack of appropriate data such as improvements in skills, management and organization. To achieve this, we specify an extended production function explicitly relating productivity to R&D and ICT capital as well as to upstream regulations, and we specify two factor demand functions relating R&D and ICT capital to upstream regulations. These relations are estimated on the basis of an unbalanced panel of 15 OECD countries and 13 industries over the period 1987-2007. Confirming the results of previous similar studies, our estimates find that the impact of upstream regulations on total factor productivity can be sizeable, and they provide evidence that a good part of the total impact, though not a predominant one, is transmitted through investments in both R&D and ICT, and particularly the former 
+Length: 50 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-37.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-37 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-37
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Alessandro Ispano 
+Author-Name-First: Alessandro 
+Author-Name-Last: Ispano 
+Author-Email: alessandro.ispano@tse-fr.eu 
+Author-Workplace-Name: TSE and CREST 
+Title: Information acquisition and the value of bad news 
+Abstract: When an interested party controls both the acquisition and the transmission of evidence and some of her information is unverifiable, a tension between selective revelation and benefits of transparency arises. The interested party might hence find it optimal to reveal unfavorable evidence even though disclosure is discretionary. While this revelation policy yields to more accurate decisions, informativeness is non monotone in the extent of voluntary disclosure. The
+model provides a rationale for adverse announcements such as product recalls and earning warnings and implications for mandatory disclosure laws. 
+Length: 31 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-36.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-36 
+Classification-JEL: C72, D82, D83 
+Keywords: persuasion, costly information, adverse disclosure, signaling
+Handle: RePEc:crs:wpaper:2013-36
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and Université de Toronto 
+Title: Procyclité des Régulations des Marchés Financiers 
+Abstract:  
+Length: 88 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-35.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-35 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-35
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Collier 
+Author-Name-First: Olivier 
+Author-Name-Last: Collier 
+Author-Email: olivier.collier@enpc.fr 
+Author-Workplace-Name: Université  Marne la Vallée 
+Author-Name: Arnak S, Dalalyan 
+Author-Name-First: Arnak 
+Author-Name-Last: Dalalyan 
+Author-Email: arnak.dalalyan@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Minimax Rates in Permutation Estimation for Feature Matching 
+Abstract:  
+Length: 29 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-34.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-34 
+Classification-JEL:  
+Keywords: permutation estimation, minimax rate of separation, feature matching
+Handle: RePEc:crs:wpaper:2013-34
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Collier 
+Author-Name-First: Olivier 
+Author-Name-Last: Collier 
+Author-Email: olivier.collier@enpc.fr 
+Author-Workplace-Name: Université Marne la Vallée 
+Author-Name: Arnak S, Dalalyan 
+Author-Name-First: Arnak 
+Author-Name-Last: Dalalyan 
+Author-Email: arnak.dalalyan@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Curve registration by Nonparametric goodness-of-fit Testing 
+Abstract: The problem of curve registration appears in many different areas of applications ranging from neuroscience to road traffic modeling. In the present work, we propose a nonparametric testing framework in which we develop a generalized likelihood ratio test to perform curve registration. We first prove that, under the null hypothesis, the resulting test statistic is asymptotically distributed as a chi-squared random variable. This result, often referred to as Wilks’ phenomenon, provides a natural threshold for the test of a prescribed asymptotic significance level and a natural measure of lack-of-fit in terms of the p-value of the x2-test. We also prove that the proposed test is consistent, i.e., its power is asymptotically equal to 1. Finite sample properties of the proposed methodology are demonstrated by numerical simulations. As an application, a new local descriptor for digital images is introduced and an experimental evaluation of its discriminative power is conducted 
+Length: 26 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-33.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-33 
+Classification-JEL:  
+Keywords: nonparametric inference, hypotheses testing, Wilks’ phenomenon, keypoint matching
+Handle: RePEc:crs:wpaper:2013-33
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI 
+Author-Name: Nicolas Klutchnikoff 
+Author-Name-First: Nicolas 
+Author-Name-Last: Klutchnikoff 
+Author-Email: nicolas.klutchnikoff@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI et Université de Strasbourg 
+Author-Name: Laurent Rouvière 
+Author-Name-First: Laurent 
+Author-Name-Last: Rouvière 
+Author-Email: laurent.rouviere@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI 
+Title: On Clustering Procedures and Nonparametric Mixture Estimation 
+Abstract: This paper deals with nonparametric estimation of conditional densities in mixture models. The proposed approach consists to perform a preliminary clustering algorithm to guess the mixture component of each observation. Conditional densities of the mixture model are then estimated using kernel density estimates applied separately to each cluster. We investigate the expected L1-error of the resulting estimates with regards to the performance of the clustering algorithm. In particular, we prove that these estimates achieve optimal rates over classical nonparametric density classes under mild assumptions on the clustering method used. Finally, we offer examples of clustering algorithms verifying the required assumptions 
+Length: 27 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-32.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-32 
+#Classification-JEL: 62G07, 62H30 
+Keywords: Nonparametric estimation, mixture models, clustering
+Handle: RePEc:crs:wpaper:2013-32
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Johanna Kappus 
+Author-Name-First: Johanna 
+Author-Name-Last: Kappus 
+Author-Email: johanna.kappus@uni-rostock.de 
+Author-Workplace-Name: Intitut für Mathematik-Universität Rostock 
+Author-Name: Gwennaelle Mabon 
+Author-Name-First: Gwennaelle 
+Author-Name-Last: Mabon 
+Author-Email: gwennaelle.mabon@ensae.fr 
+Author-Workplace-Name: CREST and Université Paris-Descartes 
+Title: Adaptive Density Estimation in Deconvolution Problems with Unknown Error Distribution 
+Abstract: A density deconvolution problem with unknown distribution of the errors is considered. To make the target density identifiable, one has to assume that some additional information on the noise is available. We consider two different models: the framework where some additional sample of the pure noise is available, as well as the repeated observation model, where the contaminated random variable of interest can be observed repeatedly. We introduce kernel estimators and present upper risk bounds. The focus of this work lies on the optimal data driven choice of the smoothing parameter using a penalization strategy 
+Length: 23 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-31.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-31 
+Classification-JEL:  
+Keywords: Adaptive estimation. Deconvolution. Density estimation. Mean square risk. Nonparametric methods. Replicate observations
+Handle: RePEc:crs:wpaper:2013-31
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olga Klopp 
+Author-Name-First: Olga 
+Author-Name-Last: Klopp 
+Author-Email: olga.klopp@ensae.fr 
+Author-Workplace-Name: CREST and University Paris- Nanterre 
+Author-Name: Marianna Pensky 
+Author-Name-First: Marianna 
+Author-Name-Last: Pensky 
+Author-Email:  
+Author-Workplace-Name: University of Central Florida 
+Title: Sparse High-dimensional Varying Coefficient Model : Non-asymptotic Minimax Study 
+Abstract: The objective of the present paper is to develop a minimax theory for the varying coefficient model in a non-asymptotic setting. We consider a high- dimensional sparse varying coefficient model where only few of the covariates are present and only some of those covariates are time dependent. Our analysis allows the time dependent covariates to have different degrees of smoothness and to be spatially inhomogeneous. We develop the minimax lower bounds for the quadratic risk and construct an adaptive estimator which attains those lower bounds within a constant (if all time-dependent covariates are spatially homogeneous) or logarithmic factor of the number of observations.
+Length: 24 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-30.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-30 
+#Classification-JEL: 62H12, 62J05, 62C20 
+Keywords: varying coefficient model, sparse model, minimax optimality
+Handle: RePEc:crs:wpaper:2013-30
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Baptiste Bernard 
+Author-Name-First: Jean-Baptiste 
+Author-Name-Last: Bernard 
+Author-Email: jean-baptiste.bernard@insee.fr 
+Author-Workplace-Name: INSEE 
+Author-Name: Guillaume Cleaud 
+Author-Name-First: Guillaume 
+Author-Name-Last: Cleaud 
+Author-Email: guillaume.cleaud@dgtresor.gouv.fr 
+Author-Workplace-Name: CREST 
+Title: Oil Price : The nature of the Shocks and the Impact on the French Economy 
+Abstract: Since the late 70s and the first two oil shocks, many economic studies have explored the link between changes in oil prices and global economic growth. However, the causes of the variations in oil price have changed over this period. Thus the impact of these shocks on the economy may also differ. Developing a structural VAR model and the bootstrap-after-bootstrap methodology, this paper offers to identify three types of exogenous shocks to explain the dynamic of the real price of oil. This study then analyzes the impact on the French economy of these three shocks by identifying the channels through which these effects transit with a VARX model integrating data on exports and interest rates. We find that the effects of an increase in the real price of oil, and the channels through which it affects the French economy, greatly differ depending on the nature of the shocks. The 80s were mostly dominated by oil supply shocks. Restricting oil production results in a significant decrease in the French Gross Domestic Product (GDP). The shock of the late 2000s can be explained by the development of global activity and the high demand for oil in emerging economies. A positive global activity shock causes a significant increase in French GDP, while the general price level is not impacted by the increase in oil prices 
+Length: 25 
+Creation-Date: 2013 
+File-URL: https://crest.science/RePEc/wpstorage/2013-29.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-29 
+Classification-JEL: E32, Q41, Q43 
+Keywords: real price of oil, SVAR, historical decomposition, bootstrap-after-bootstrap, transmission channels
+Handle: RePEc:crs:wpaper:2013-29
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Alexis Blasselle 
+Author-Name-First: Alexis 
+Author-Name-Last: Blasselle 
+Author-Email:  
+Author-Workplace-Name: Université Pierre et Marie Curie 
+Author-Name: Aurélien Poissonnier 
+Author-Name-First: Aurélien 
+Author-Name-Last: Poissonnier 
+Author-Email: aurelien.poissonnier@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: The Frontier of indeterminacy in a Neo-Keynesian Model with Staggered Prices and Wages 
+Abstract: We consider a neo-keynesian model with staggered prices and wages. When both contracts exhibit sluggish adjustment to market conditions, the policy maker faces a trade-off between stabilizing three welfare relevant variables : output, price inflation and wage inflation. We consider a monetary policy rule designed accordingly : the Central Banker can react to both inflations and the output gap. We generalize the Taylor principle in this case : it embeds the frontier of determinacy derived with staggered prices only, it is also symmetric in price and wage inflations. It follows that when staggered labour contracts are considered, wage inflation is also an illegible and efficient target for the Central Banker. 
+Length: 25 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-28.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-28 
+Classification-JEL: C62, C68, E12, E58, E61 
+Keywords: dynamic stochastic General Equilibrium model, Monetary Policty Rule, Sun Spot Equilibria, Taylor Principle
+Handle: RePEc:crs:wpaper:2013-28
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: CREST (ENSAE) 
+Title: The Limits of Granularity Adjustments 
+Abstract: We provide a rigorous proof of granularity adjustment (GA) formulas to evaluate loss distributions and risk measures (value-at-risk) in the case of heterogenous portfolios, multiple systematic factors and random recoveries. As a significant improvement with respect to the literature, we detail all the technical conditions of validity and provide an upper bound of the remainder term at a finite distance. Moreover, we deal explicitly with the case of general loss distributions, possibly with masses. For some simple portfolio models, we prove empirically that the granularity adjustments do not always improve the infinitely granular first-order approximations. This stresses the importance of checking some conditions of regularity before relying on such techniques. Smoothing the underlying loss distributions through random recoveries or exposures improves the GA performances in general 
+Length: 50 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-27.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-27 
+Classification-JEL: G32; G17 
+Keywords: Credit portfolio model; Granularity adjustment; Value-at-risk; Fourier Transform
+Handle: RePEc:crs:wpaper:2013-27
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jean-david.fermanian@ensae.fr 
+Author-Workplace-Name: CREST (ENSAE) 
+Author-Name: Hassan Malongo 
+Author-Name-First: Hassan 
+Author-Name-Last: Malongo 
+Author-Email: hassan.malongo@amundi.com 
+Author-Workplace-Name: Amundi et université Paris-Dauphine 
+Title: On the Stationarity of Dynamic Conditional Correlation Models 
+Abstract: We provide conditions for the existence and the unicity of strictly stationary solutions of the usual Dynamic Conditional Correlation GARCH models (DCC-GARCH). The proof is based on Tweedie's (1988) criteria, after having rewritten DCC-GARCH models as nonlinear Markov chains. Moreover, we study the existence of their finite moments 
+Length: 34 
+Creation-Date: 2013-09 
+File-URL: https://crest.science/RePEc/wpstorage/2013-26.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-26 
+Classification-JEL:  
+Keywords: Multivariate dynamic models, conditional correlations, stationarity, DCC
+Handle: RePEc:crs:wpaper:2013-26
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Email: jan-david.fermanian@ensae.fr 
+Author-Workplace-Name: CREST (ENSAE) 
+Author-Name: Dragan Radulovic 
+Author-Name-First: Dragan 
+Author-Name-Last: Radulovic 
+Author-Email: radulovic@fau.edu 
+Author-Workplace-Name: Florida Atlantic University 
+Author-Name: Marten Wegkamp 
+Author-Name-First: Marten 
+Author-Name-Last: Wegkamp 
+Author-Email: marten.wegkamp@cornell.edu 
+Author-Workplace-Name: Cornell University 
+Title: A Asymptotic Total Variation Test for Copulas 
+Abstract: We propose a new goodness-of-fit test for copulas, based on empirical copula processes and nonparametric bootstrap counterparts. The standard Kolmogorov-Smirnov type test for copulas that takes the supremum of the empirical copula process indexed by orthants is extended by test statistics based on the supremum of the empirical copula process indexed by families of Ln disjoint boxes, with Ln slowly tending to infinity. Although the underlying empirical process does not converge, the critical values of our new test statistic can be consistently estimated by nonparametric bootstrap techniques, under simple or composite null assumptions. Simulations confirm that the power of the new procedure is oftentimes higher than the power of the standard Kolmogorov-Smirnov or the Cramer-von Mises tests for copulas 
+Length: 33 
+Creation-Date: 2013 
+File-URL: https://crest.science/RePEc/wpstorage/2013-25.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-25 
+#Classification-JEL: Primary 60F17, 60K35; secondary 60G99 
+Keywords: Bootstrap, copula, empirical copula process, goodness-of-fit Test, weak Convergence
+Handle: RePEc:crs:wpaper:2013-25
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Loisel 
+Author-Name-First: Olivier 
+Author-Name-Last: Loisel 
+Author-Email: olivier.loisel@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: The Implementation of Stabilization Policy 
+Abstract: This paper addresses the issue of what path for the economy a policymaker can implement as the unique local equilibrium, given her observation set. I consider a broad class of locally linearizable dynamic stochastic discrete-time infinite-horizon rational-expectations models, which includes most existing DSGE models. I consider various alternative observation sets for the policymaker, depending on what she observes of the private sector's actions, its expectations, and exogenous shocks, and allowing for observation lags of any length. For each observation set and any local path that is consistent with the structural equations and this observation set, I provide conditions for the existence of a policy- instrument rule that is consistent with this observation set and implements that path as the unique local equilibrium. I also show how to design this rule arithmetically, and thus obtain its coefficients as rational functions of the parameters of the model and path considered. I apply these results to, and derive some of their implications for, the implementation of optimal monetary policy, monetary policy based on constant-interest-rate forecasts, debt-stabilizing tax policy, and optimal tax policy 
+Length: 58 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-24.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-24 
+Classification-JEL: E52, E61 
+Keywords: dynamic stochastic rational-expectations models, stabilization policy, local equilibrium de- terminacy, local path implementation
+Handle: RePEc:crs:wpaper:2013-24
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Serge Darolles 
+Author-Name-First: Serge 
+Author-Name-Last: Darolles 
+Author-Email: serge.darolles@dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST et Université de Toronto 
+Title: The Effects of Management and Provision Accounts on Hedge Fund Returns - Part II : The Loss Carry Forward Scheme 
+Abstract: In addition to active portfolio management, hedge funds are characterized by the allocation of portfolio performance between the external investors and the management firm accounts. This allocation can take different forms, such as the Loss Carry Forward scheme, and some of them can be coupled with performance smoothing techniques. This paper shows that this additional smoothing component might explain some empirical facts observed on the distribution and the dynamics of hedge fund returns 
+Length: 22 
+Creation-Date: 2013-09 
+File-URL: https://crest.science/RePEc/wpstorage/2013-23.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-23 
+Classification-JEL:  
+Keywords: Hedge Fund, Sharpe Performance, Manager Incentive, Loss Carry Forward, Performance Smoothing
+Handle: RePEc:crs:wpaper:2013-23
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Serge Darolles 
+Author-Name-First: Serge 
+Author-Name-Last: Darolles 
+Author-Email: serge.darolles@dauphine.fr 
+Author-Workplace-Name: Université Paris-Dauphine et CREST 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST et Université de Toronto 
+Title: The Effects of Management and Provision Accounts on Hedge Fund Returns - Part I : The High Water Mark Scheme 
+Abstract: A characteristic of hedge funds is not only an active portfolio management, but also the allocation of portfolio performance between different accounts, which are the accounts for the external investors and an account for the management firm, respectively. Despite a lack of transparency in hedge fund market, the strategy of performance allocation is publicly available. This paper shows that, for the High Water Mark Scheme, these complex performance allocation strategies might explain empirical facts observed in hedge fund returns, such as return persistence, skewed return distribution, bias ratio, or implied increasing risk appetite 
+Length: 31 
+Creation-Date: 2013-09 
+File-URL: https://crest.science/RePEc/wpstorage/2013-22.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-22 
+Classification-JEL:  
+Keywords: Hedge Fund, Sharpe Performance, Manager Incentive, Risk Appetite, High Water Mark
+Handle: RePEc:crs:wpaper:2013-22
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Frédérique Bec 
+Author-Name-First: Fréderique 
+Author-Name-Last: Bec 
+Author-Email: bec@ensae.fr 
+Author-Workplace-Name: University de Cergy and CREST 
+Author-Name: Matteo Mogliani 
+Author-Name-First: Matteo 
+Author-Name-Last: Mogliani 
+Author-Email: matteo.mogliani@banque-France.fr 
+Author-Workplace-Name: Banque de France 
+Title: Nowcasting French GDP in Real-Time from Survey Opinions : Information or Forecast Combinations ? 
+Abstract: This paper investigates the predictive accuracy of two alternative forecasting strategies, namely the forecast and information combinations. Theoretically, there should be no role for forecast combinations in a world where information sets can be instantaneously and costlessly combined. However, following some recent works which claim that this result holds in population but not necessarily in small samples, our paper questions this postulate empirically in a real-time and mixed-frequency framework. An application to the quarterly growth rate of French GDP reveals that, given a set of predictive models involving coincident indicators, a simple average of individual forecasts outperforms the individual forecasts, as long as no individual model encompasses the others. Furthermore, the simple average of individual forecasts outperforms, or it is statistically equivalent to, more sophisticated forecast combination schemes. However, when a predictive encompassing model is obtained by combining information sets, this model outperforms the most accurate forecast combination strategy 
+Length: 34 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-21.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-21 
+Classification-JEL: C22, C52, E37 
+Keywords: Forecast Combinations; Pooling Information; Macroeconomic Nowcasting; Real-time data; Mixed-frequency data
+Handle: RePEc:crs:wpaper:2013-21
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Author-Name: Jean-Cyprien Heam 
+Author-Name-First: Jean-Cyprien 
+Author-Name-Last: Heam 
+Author-Email: jean-cyprien.heam@acp.banque-France.fr 
+Author-Workplace-Name: CREST, Banque de France 
+Title: Funding Liquidity Risk from A Regulatory Perspective 
+Abstract: In the Basel regulation the required capital of a financial institution is based on conditional measures of the risk of its future equity value such as Value-at-Risk, or Expected Shortfall. In Basel 2 the uncertainty on this equity value is captured by means of changes in asset prices (market risk) and default of borrowers (credit risk), and concerns mainly the asset component of the balance-sheet. Our paper extends this analysis by taking also into account the funding and market liquidity risks. These latter risks are consequences of changes in customers or investors’ behaviors and usually concern the liability component of the balance sheet. In this respect our analysis is in the spirit of the most recent Basel 3 and Solvency 2 regulations. Our analysis highlights the role of the different types of risks in the total required capital. Our analysis leads to clearly distinguish defaults due to liquidity shortage and defaults due to a lack of solvency and, in a regulatory perspective, to introduce two reserve accounts, one for liquidity risk, another one for solvency risk. We explain how to fix the associated required capitals 
+Length: 44 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-20.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-20 
+Classification-JEL:  
+Keywords: Regulation, Funding Liquidity Risk, Liquidity Shortage, Solvency 2, Value-at-Risk, Asset/Liability Management
+Handle: RePEc:crs:wpaper:2013-20
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Julyan Arbel 
+Author-Name-First: Julyan 
+Author-Name-Last: Arbel 
+Author-Email: julyan.arbel@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Ghislaine Gayraud 
+Author-Name-First: Ghislaine 
+Author-Name-Last: Gayraud 
+Author-Email: ghislaine.gayraud@ensae.fr
+Author-Workplace-Name: CREST 
+Author-Name: Judith Rousseau 
+Author-Name-First: Judith 
+Author-Name-Last: Rousseau 
+Author-Email: Judith.Rousseau@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Bayesian Optimal Adaptive Estimation Using a Sieve prior 
+Abstract: We derive rates of contraction of posterior distributions on nonparametric models resulting from sieve priors. The aim of the paper is to provide general conditions to get posterior rates when the parameter space has a general structure, and rate adaptation when the parameter space is, e.g., a Sobolev class. The conditions employed, although standard in the literature, are combined in a different way. The results are applied to density, regression, nonlinear autoregression and Gaussian white noise models. In the latter we have also considered a loss function which is different from the usual l2 norm, namely the pointwise loss. In this case it is possible to prove that the adaptive Bayesian approach for the l2 loss is strongly suboptimal and we provide a lower bound on the rate. 
+Length: 32 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-19.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-19 
+Classification-JEL:  
+Keywords: adaptation, minimax criteria, nonparametric models, rate of contraction, sieve prior, white noise model
+Handle: RePEc:crs:wpaper:2013-19
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Marie-Laure Allain 
+Author-Name-First: Marie-Laure 
+Author-Name-Last: Allain 
+Author-Email: marie-laure.allain@polytechnique.edu 
+Author-Workplace-Name: Ecole Polytechnque, CREST 
+Author-Name: Claire Chambolle 
+Author-Name-First: Claire 
+Author-Name-Last: Chambolle 
+Author-Email: claire.chambolle@ivry.inra.fr 
+Author-Workplace-Name: INRA, Ecole Polytechnique 
+Author-Name: Stéphane Turolla 
+Author-Name-First: Stéphane 
+Author-Name-Last: Turolla 
+Author-Email: stephane.turolla@rennes.inra.fr 
+Author-Workplace-Name: INRA 
+Author-Name: Sofia B. Villas-Boas 
+Author-Name-First: Sofia 
+Author-Name-Last: Villas-Boas 
+Author-Email: sberto@berkeley.edu 
+Author-Workplace-Name: University of California, Berkeley 
+Title: The Impact of Retail Mergers on Food Prices : Evidence from France 
+Abstract: This paper analyzes the impact of a merger in the French retail sector on food prices, using a consumer panel data. We perform a difference-in-differences analysis by comparing price changes in stores for which the local market structure is affected by the merger to unaffected stores. In addition, we empirically investigate economic forces behind the observed price changes. On average, we find that the merger significantly raised competitors' prices contemporaneously with merging firms' price increases. Further, we show that competitor prices increase more in local markets that experience larger structural changes in concentration and chain differentiation. 
+Length: 38 
+Creation-Date: 2013-12 
+File-URL: https://crest.science/RePEc/wpstorage/2013-18.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-18 
+Classification-JEL: K21, L11, L66 
+Keywords: Ex-post merger evaluation, Retail grocery sector, Difference-in-differences
+Handle: RePEc:crs:wpaper:2013-18
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Davezies 
+Author-Name-First: Laurent 
+Author-Name-Last: Davezies 
+Author-Email: laurent.daveziez@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Xavier d'Haultfoeuille 
+Author-Name-First: Xavier 
+Author-Name-Last: d'Haultfoeuille 
+Author-Email: xavier.dhaultfoeuille@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Endogenous Attrition in Panels 
+Abstract: We consider endogenous attrition in panels where the probability of attrition may depend on current and past outcomes. We show that this probability is nonparametrically identified provided that instruments affecting the outcomes but not directly attrition, and whose distribution is identified, are available. We thus complement Hirano et al. (2001)’s framework, which does not rely on such instruments. Contrary to their approach, neither a refreshment sample nor an additive decomposition on the probability of attrition are needed. We also show that the exclusion restriction has testable implications. We propose an efficient estimation and a test of the exclusion restriction when the outcome and instruments are discrete. The continuous case, which shares some similar features with nonparametric instrumental variable additive models, is also investigated. Finally, we apply our results to the French labor force survey, and provide evidence that attrition is related to transitions on the employment status 
+Length: 38 
+Creation-Date: 2013-10 
+File-URL: https://crest.science/RePEc/wpstorage/2013-17.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-17 
+Classification-JEL: C14, C21, C25 
+Keywords: Panel data, Endogenous attrition, Instrumental variables
+Handle: RePEc:crs:wpaper:2013-17
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gourieroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gourieroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: Crest, University of Toronto 
+Author-Name: Yang Lu 
+Author-Name-First: Yang 
+Author-Name-Last: Lu 
+Author-Email: yang.lu@normalsup.org 
+Author-Workplace-Name: SCOR and Crest 
+Title: Long Term Care and Longevity 
+Abstract: The increase of the expected lifetime, that is the longevity phenomenon, is accompanied by an increase of the number of seniors with a severe disability. Because of the significant costs of long term care facilities, it is important to analyze the time spent in long term care, as well as the probability of entering into this state during its lifetime, and how they evolve with longevity. Our paper considers such questions, when lifetime data are available, but long term care data are either unavailable, or too aggregated, or unreliable, as it is usually the case. We specify a joint structural model of long term care and mortality, and explain why parameters of such models are identifiable from only the lifetime data. The methodology is applied to the mortality data of French males, first with a deterministic trend and then with a dynamic factor process. Prediction formulas are then provided and illustrated using the same data. We show in particular that the expected cost of the long term care is increasing less fast than the residual life expectancy at age 50 
+Length: 63 
+Creation-Date: 2013-10 
+File-URL: https://crest.science/RePEc/wpstorage/2013-16.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-16 
+Classification-JEL:  
+Keywords: Longevity, Long term care (LTC), Semi-competing risks, Unobserved heterogeneity, Dynamic frailty, Affine process, Partial Observability, Identification, Markov chain Monte-Carlo
+Handle: RePEc:crs:wpaper:2013-16
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Céline Grislain-Letremy 
+Author-Name-First: Céline 
+Author-Name-Last: Grislain-Letremy 
+Author-Email: celine.grislain.letremy@ensae.fr 
+Author-Workplace-Name: INSEE-CREST 
+Title: Natural Disters : Exposure and Underinsurance 
+Abstract: Insurance coverage for natural disasters remains low in many exposed areas. A limited supply of insurance is commonly identified as a primary causal factor in this low insurance coverage. The French overseas departments provide a rare natural experiment of a well-developed supply of natural disasters insurance in highly exposed regions. The French system of natural disasters insurance is underwritten and regulated by the French government; instituted initially for metropolitan France only, it was extended to overseas departments in the state of emergency following Hurricane Hugo in 1989. This natural experiment makes it possible to analyze the determinants of insurance coverage on the demand side. Based on unique household-level microdata, I estimate an insurance market model which had not yet been empirically tested. Using this structural approach, I show that underinsurance in the French overseas departments is neither due to perception biases nor to unaffordable insurance, but mainly to uninsurable housing and to the anticipation of assistance, which crowds out insurance. Individual insurance decisions are influenced by neighbors’ insurance choices through peer effects and neighborhood eligibility for assistance 
+Length: 54 
+Creation-Date: 2013-10 
+File-URL: https://crest.science/RePEc/wpstorage/2013-15.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-15 
+Classification-JEL: Q54,G22,H84,D12 
+Keywords: Natural Disters, Insurant, Disaster aid, Public assistance
+Handle: RePEc:crs:wpaper:2013-15
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Xavier d'Haultfoeuille 
+Author-Name-First: Xavier 
+Author-Name-Last: d'Haultfoeuille 
+Author-Email: xavier.dhaultfoeuille@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Isis Durrmeyer 
+Author-Name-First: Isis 
+Author-Name-Last: Durrmeyer 
+Author-Email: isis.durrmeyer@ensae.fr 
+Author-Workplace-Name: University of Mannheim 
+Author-Name: Philippe Février 
+Author-Name-First: Philippe 
+Author-Name-Last: Février 
+Author-Email: philippe.fevrier@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: The Effect of Public Policies on Consumers' Preferences : Lessons from the French Automobile Market 
+Abstract: In this paper, we investigate whether French consumers have modified their preferences towards environmentally-friendly vehicles between 2003 and 2008. We estimate a model of demand for automobiles incorporating both consumers’ heterogeneity and CO2 emissions of the vehicles. Our results show that there has been a shift in preferences towards low-emitting cars, with an average increase of 367 euros of the willingness to pay for a reduction of 10 grams of carbon dioxide per kilometer. We also stress a large heterogeneity in the evolution of preferences between consumers. Rich and young people are more sensitive to environmental issues, and our results are in line with votes for the green party at the presidential elections. We relate these changes with two environmental policies that were introduced at these times, namely the obligation of indicating energy labels by the end of 2005 and a feebate based on CO2 emissions of new vehicles in 2008. Our results suggest that such policies have been efficient tools to shift consumers utility towards environmentally-friendly goods, the shift in preferences accounting for 20% of the overall decrease in average CO2emissions of new cars on the period 
+Length: 35 
+Creation-Date: 2013-10 
+File-URL: https://crest.science/RePEc/wpstorage/2013-14.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-14 
+Classification-JEL: D12, H23,L62,Q51 
+Keywords: Environmental policy, Consumers'preferences, CO2 emissions, Automobiles
+Handle: RePEc:crs:wpaper:2013-14
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Eve Caroli 
+Author-Name-First: Eve 
+Author-Name-Last: Caroli 
+Author-Email: eve.caroli@dauphine.fr 
+Author-Workplace-Name: University Paris Dauphine 
+Author-Name: Mathilde Godard 
+Author-Name-First: Mathilde 
+Author-Name-Last: Godard 
+Author-Email: mathilde.godard@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Does Job Insecurity Deteriorate Health ? A Causal Approach for Europe 
+Abstract: This paper estimates the causal effect of perceived job insecurity - i.e. the fear of involuntary job loss - on health in a sample of 22 European countries. We rely on an original instrumental variable approach based on the idea that workers perceive greater job security in countries where employment is strongly protected by the law, and relatively more so if employed in industries where employment protection legislation is more binding, i.e. in industries with a higher natural rate of dismissals. Using cross-country data from the 2010 European Working Conditions Survey, we show that when the potential endogeneity of job insecurity is not accounted for, the latter appears to deteriorate almost all health outcomes. After controlling for endogeneity, the health-damaging effect of job insecurity is confirmed for a subgroup of health outcomes, namely self-rated health, being sick in the past 12 months, suffering from skin problems, headaches or eyestrain and stomach ache. As for other health variables, the impact of job insecurity appears to be insignificant at conventional 
+Length: 32 
+Creation-Date: 2013-10 
+File-URL: https://crest.science/RePEc/wpstorage/2013-13.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-13 
+Classification-JEL:  
+Keywords: Job insecurity, Health, Instrumental Variables
+Handle: RePEc:crs:wpaper:2013-13
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.aurey@ensai.fr 
+Author-Workplace-Name: CREST-ENSAI 
+Author-Name: David L. Fuller 
+Author-Name-First: David 
+Author-Name-Last: Fuller 
+Author-Email: david.fuller@concordia.ca 
+Author-Workplace-Name: Concordia University 
+Author-Name: damba  Lkhagvasuren 
+Author-Name-First: Damba 
+Author-Name-Last: Lkhagvasuren 
+Author-Email: damba.lkhagvasuren@concordia.ca 
+Author-Workplace-Name: Concordia University 
+Title: Unemployment Insurance Take-up Rate"s in an Equilibrium Search Model 
+Abstract: In the US unemployment insurance (UI) system, only a fraction of those eligible for benefits actually collect them. We estimate this fraction using CPS data and detailed state-level eligibility criteria. It averaged 77% from 1989 - 2012 and is negatively correlated with the unemployment rate. These empirical facts are explained in an equilibrium search model where firms finance UI benefits and are heterogeneous with respect to their specific tax rate, which is experience rated. In equilibrium, low tax firms effectively offer workers an alternative UI scheme featuring a faster job arrival rate and a higher wage offer. Some eligible workers prefer the “market" scheme and thus do not collect UI. The model captures the negative correlation between the take-up and unemployment rate. If all eligible unemployed collect, benefit expenditures increase by 16% and welfare increases. Average search effort decreases, but the unemployment rate and duration decrease as vacancy creation increases 
+Length: 48 
+Creation-Date: 2013-10 
+File-URL: https://crest.science/RePEc/wpstorage/2013-12.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-12 
+Classification-JEL: E61, J32,J64,J65 
+Keywords: Unemployment insurance, Take-up, Matching frictions, Search
+Handle: RePEc:crs:wpaper:2013-12
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Francq 
+Author-Name-First: Christian 
+Author-Name-Last: Francq 
+Author-Email: christian.francq@ensae.fr 
+Author-Workplace-Name: CREST,University Lille 3 
+Author-Name: Jean-Michel Zakoian 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Zakoian 
+Author-Email: jean-michel.zakoian@ensae.fr 
+Author-Workplace-Name: CREST,University Lille 3 
+Title: Inference in Non Stationary Asymmetric Garch Models 
+Abstract: This paper considers the statistical inference of the class of asymmetric power-transformed GARCH(1,1) models in presence of possible explosiveness. We study the explosive behavior of volatility when the strict stationarity condition is not met. This allows us to establish the asymptotic normality of the quasi-maximum likelihood estimator (QMLE) of the parameter, including the power but without the intercept, when strict stationarity does not hold. Two important issues can be tested in this framework: asymmetry and stationarity. The tests exploit the existence of a universal estimator of the asymptotic covariance matrix of the QMLE. By establishing the local asymptotic normality (LAN) property in this nonstationary framework, we can also study optimality issues 
+Length: 45 
+Creation-Date: 2013-08 
+File-URL: https://crest.science/RePEc/wpstorage/2013-11.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-11 
+Classification-JEL:  
+Keywords: GARCH models, Inconsistency of estimators, Local power of tests, Non stationarity, Quasi Maximum Likelihood estimation
+Handle: RePEc:crs:wpaper:2013-11
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Filatriau 
+Author-Name-First: Olivier 
+Author-Name-Last: Filatriau 
+Author-Email: olivier.filatriau@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Denis Fougère 
+Author-Name-First: Denis 
+Author-Name-Last: Fougère 
+Author-Email: denis.fougere@ensae.fr 
+Author-Workplace-Name: CREST and CNRS 
+Author-Name: Maxime To 
+Author-Name-First: Maxime 
+Author-Name-Last: To 
+Author-Email: maxime.to@ensae.fr 
+Author-Workplace-Name: CREST and Sciences Po 
+Title: Will Sooner Be Better ? The Impact of Early Preschool Enrollment on Cognitive and Noncognitive Achievement of Children 
+Abstract: In this paper we measure the effect of entering preelementary school at age 2 rather than 3 in France. Our identification strategy relies on ratios between the number of young children and the capacity of preelementary schools observed at the very local level. This information allows us to solve the endogeneity issue due to the potential correlation between unobserved determinants of early enrollment decision and children achievement. We measure this effect on schooling achievement in primary and lower secondary schools. We show that early enrollment in preelementary school improves cognitive and noncognitive skills at age six, and both literacy and numeracy from the third to the ninth grades. 
+Length: 39 
+Creation-Date: 2013-05 
+File-URL: https://crest.science/RePEc/wpstorage/2013-10.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-10 
+Classification-JEL: I21, J13 
+Keywords: Schooling decision, Preschool, Human capital, Cognitive and noncognitive skills
+Handle: RePEc:crs:wpaper:2013-10
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: Crest, University of Toronto 
+Author-Name: Yang Lu 
+Author-Name-First: Yang 
+Author-Name-Last: Lu 
+Author-Email: lu@ensae.fr 
+Author-Workplace-Name: SCOR and Crest 
+Title: Love and Death : A Freund Model with Frailty 
+Abstract: We introduce new models for analyzing the mortality dependence between individuals in a couple. The mortality risk dependence is usually taken into account in the actuarial literature by introducing an Archimedean copula. This practice implies symmetric effects on the remaining lifetime of the surviving spouse. The new model allows for both asymmetric reactions by means of a Freund model, and risk dependence by means of an unobservable common risk factor (or frailty). These models allow for distinguishing in the lifetime dependence the component due to common lifetime (frailty) from the broken-heart syndrome (Freund model). The model is applied to insurance products such as joint life policy, last survivor insurance, or contracts with reversionary annuities 
+Length: 35 
+Creation-Date: 2013-04 
+File-URL: https://crest.science/RePEc/wpstorage/2013-09.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-09 
+Classification-JEL:  
+Keywords: Life Insurance, Coupled Lives, Frailty, Freund Model, Broken-Heart, Copula, Last Survivor Insurance, Reversionary Annuities.
+Handle: RePEc:crs:wpaper:2013-09
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Yoann Demoli 
+Author-Name-First: Yoann 
+Author-Name-Last: Demoli 
+Author-Email: yoann.demoli@ensae.fr 
+Author-Workplace-Name: Observatoire Sociologique du Changement et CREST 
+Title: Les propriétés sociales des conducteurs de 4X4 : Style de vie et rapport à l'espace 
+Abstract: Alors que l'automobile a été peu étudiée par la sociologie de la consommation [Lannoy, 2003], elle constitue un objet pertinent pour en discuter les analyses classiques et contemporaines. A partir d'un objet original, le 4x4, engin permettant à la fois de sur-performer au sein de la concurrence pour la route et de pouvoir également s'en extraire, par ses capacités tout-terrain, il s'agit de discuter les remises en cause dont le modèle de La distinction [Bourdieu, 2000] a fait l'objet. A partir de l'exploitation de l'Enquête Nationale Transport et Déplacements (2007-2008) menée par l'INSEE, il s'agit de comparer des mouvements de diffusion d'un objet en France et aux Etats-Unis, et d'appréhender les groupes sociaux au coeur de cette appropriation. Ce sera aussi l'opportunité de discuter les analyses de David Gartman. Si, comme l'affirme ce dernier, « l'essor d'une pluralité de sous-groupes non-hiérarchisés, non liés à une classe sociale, a fragmenté le marché de masse, de telle sorte que chaque groupe exige des biens différents pour exprimer sa propre identité » [Gartman, 2002], le marché automobile ne serait plus un marché de classes. Or, le segment du 4x4 est un terrain pertinent pour tester une telle hypothèse. Il s'agira de répondre à ces questions : le 4x4 est-il propre à une classe sociale et/ou à un style de vie homogène ? Que nous apprennent les phénomènes de diffusion d'un tel bien aux Etats-Unis et en France sur les logiques symboliques de l'automobile au sein de ces deux pays ? 
+Length: 17 
+Creation-Date: 2013-04 
+File-URL: https://crest.science/RePEc/wpstorage/2013-08.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-08 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-08
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Gildas Lamé 
+Author-Name-First: Gildas 
+Author-Name-Last: Lamé 
+Author-Email: gildas.lame@insee.fr 
+Author-Workplace-Name: INSEE-CREST 
+Title: Was there a "Greenspan conundrum" in the Euro Area ? 
+Abstract: This paper implements an affine term structure model that accommodates "unspanned" macro risks for the Euro area, i.e. distinct from yield-curve risks. I use a Near-Cointegrated VAR-like approach to obtain a better estimation of the historical dynamics of the pricing factors, thus providing more accurate estimates of the term premium incorporated into the Eurozone’s sovereign yield curve. I then look for notable episodes of the monetary cycle where long yields display a puzzling behavior vis-à-vis the short rate in contrast with the Expectation Hypothesis. The Euro-area bond market appears to have gone through its own "Greenspan conundrum". At least three "conundra" episodes can be singled out in the Eurozone between January 1999 and August 2008. The term premium substantially contributed to these odd phenomena. 
+Length: 33 
+Creation-Date: 2013-03 
+File-URL: https://crest.science/RePEc/wpstorage/2013-07.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-07 
+Classification-JEL: C51,E43, E44, E47, E52, G12 
+Keywords: Affine term structure models, Unspanned macro risks, Monetary policy, Expectation Hypothesis, Term Premium, Macroeconomy
+Handle: RePEc:crs:wpaper:2013-07
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Jean-Cyprien Heam 
+Author-Name-First: Jean-Cyprien 
+Author-Name-Last: Heam 
+Author-Email: jean-cyprien.heam@acp.banque-France.fr 
+Author-Workplace-Name: CREST  and ACP 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST and University of Maastricht 
+Title: Liquidation Equilibrium with Seniority and Hidden CDO 
+Abstract: The aim of our paper is to price credit derivatives written on a single name when this name is a bank. Indeed, due to the special structure of the balance sheet of a bank and to the interconnections with other institutions of the financial system, the standard pricing formulas do not apply and their use can imply severe mispricing. The pricing of credit derivatives written on a single bank name requires a joint analysis of the risks of all banks directly or indirectly interconnected with the bank of interest. Each name cannot be priced in isolation, but the banking system must be treated as a whole. It is necessary to analyze the contagion of losses among banks, especially the equilibrium of joint defaults and recovery rates at liquidation time. We show the existence and uniqueness of such an equilibrium. Then the standard pricing formulas are modified by adding a premium to capture the contagion effects.
+
+ 
+Length: 44 
+Creation-Date: 2013-02 
+File-URL: https://crest.science/RePEc/wpstorage/2013-06.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-06 
+Classification-JEL:  
+Keywords: Collateralized Debt Obligation, Contagion, Solvency Risk, Value-of-the Firm Model, Liquidation Equilibrium, Contagion premium, Systemic Risk, Stress-Test
+Handle: RePEc:crs:wpaper:2013-06
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Joann Jasiak 
+Author-Name-First: Joann 
+Author-Name-Last: Jasiak 
+Author-Email: jasiakj@yorku.ca 
+Author-Workplace-Name: York University 
+Author-Name: Peng Xu 
+Author-Name-First: Peng 
+Author-Name-Last: Xu 
+Author-Email: xup@essec.fr 
+Author-Workplace-Name: ESSEC Business School 
+Title: Non-tradable S&P 500 Index and the Pricing of Its Traded Derivatives 
+Abstract:  
+Length: 51 
+Creation-Date: 2013-01 
+File-URL: https://crest.science/RePEc/wpstorage/2013-05.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-05 
+Classification-JEL:  
+Keywords: Index Derivatives, Non-tradable Index, Generalized Method of Moments, Mispricing
+Handle: RePEc:crs:wpaper:2013-05
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Jean-Michel Zakoian 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Zakoian 
+Author-Email: jean-michel.zakoian@ensae.fr 
+Author-Workplace-Name: CREST and University Lille 3 
+Title: Explosive Bubble Modelling by Noncausal Process 
+Abstract: The linear mixed causal and noncausal autoregressive processes provide often a better fit to economic and financial time series than the standard causal linear autoregressive processes. By considering the example of the noncausal Cauchy autoregressive process, we show that it might be explained by the special associated nonlinear causal dynamics. Indeed, this causal dynamics can include unit root, bubble phenomena, or asymmetric cycles often observed on financial markets. The noncausal Cauchy autoregressive process provides a new modelling for explosive multiple bubbles and their transmission in a multivariate dynamic framework. We also explain why standard unit root tests will fail in detecting such explosive bubbles 
+Length: 48 
+Creation-Date: 2013-02 
+File-URL: https://crest.science/RePEc/wpstorage/2013-04.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-04 
+Classification-JEL:  
+Keywords: Causal Innovation, Explosive Bubble, Noncausal Process, Unit Root, Bubble Cointegration
+Handle: RePEc:crs:wpaper:2013-04
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Alain Monfort 
+Author-Name-First: Alain 
+Author-Name-Last: Monfort 
+Author-Email: alain.monfort@ensae.fr 
+Author-Workplace-Name: CREST, Banque de France and University of Maastricht 
+Author-Name: Jean-Paul Renne 
+Author-Name-First: Jean-Paul 
+Author-Name-Last: Renne 
+Author-Email: jeanpaul.renne@banque-France.fr 
+Author-Workplace-Name: Banque de France 
+Title: Pricing Default Events : Surprise, Exogeneity and Contagion 
+Abstract: In order to derive closed-form expressions of the prices of credit derivatives, the standard models for credit risk usually price the default intensities but not the default events themselves. The default indicator is replaced by an appropriate prediction and the prediction error, that is the default-event surprise, is neglected. Our paper develops an approach to get closed-form expressions for the prices of credit derivatives written on multiple names without neglecting default-event surprises. The approach differs from the standard one, since the default counts cause the factor process under the risk-neutral probability Q, even if this is not the case under the historical probability. This implies that the default intensities under Q do not exist. A numerical illustration shows the potential magnitude of the mispricing when the surprise on credit events is neglected. We also illustrate the effect of the propagation of defaults on the prices of credit derivatives. 
+Length: 39 
+Creation-Date: 2013-01 
+File-URL: https://crest.science/RePEc/wpstorage/2013-03.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-03 
+Classification-JEL:  
+Keywords: Credit Derivative, Default Event, Default Intensity, Frailty, Contagion, Mispricing
+Handle: RePEc:crs:wpaper:2013-03
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jordan Roulleau-Pasdeloup 
+Author-Name-First: Jordan 
+Author-Name-Last: Roulleau-Pasdeloup 
+Author-Email: jordan.roulleau-pasdeloup@ensae.fr 
+Author-Workplace-Name: CREST and Paris School of Economics 
+Title: The Productive Government Spending Multiplier, In and Out of The Zero Lower Bound 
+Abstract: Recently, a series of papers have argued that output multipliers of government spending can be potentially large during times when the Zero Lower Bound on nominal interest rates is binding (Christiano et al. (2011)). This literature generally considers "excess-savings" liquidity traps and identifies the reaction of real interest rates —that follows the effect of government purchases on marginal cost and, hence, inflation —as the main channel of propagation. Here, I show that taking explicitly into account the fact that government spending is productive can mitigate this result. The higher the share of productive government spending in total stimulus spending, the lower the gap between the government spending multipliers in and out of the Zero Lower Bound. Furthermore, a sufficient share of productive government spending in total stimulus spending will imply a higher multiplier when the Zero Lower Bound is not binding. It follows that the government spending multiplier need not be unusually large when the economy is in an "excess-savings" liquidity trap. In a "expectationsdriven" liquidity trap (Mertens & Ravn (2010)) however, the government spending multiplier will be larger than in normal times for a sufficient share of productive government spending. But for this to happen, a rise in inflation is still needed. While the predictions of the model with an "expectations-driven" liquidity trap are difficult to compare with the data, I show that the model with an "excess-savings" liquidity trap is at odds with recent empirical evidence on the behavior of key macroeconomic variables in a recession. In contrast, the simple New-keynesian model augmented with a sufficient share of productive government spending is qualitatively consistent with aforementioned evidence. 
+Length: 41 
+Creation-Date: 2013-02 
+File-URL: https://crest.science/RePEc/wpstorage/2013-02.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-02 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-02
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Bruno Crépon 
+Author-Name-First: Bruno 
+Author-Name-Last: Crépon 
+Author-Email: bruno.crepon@ensae.fr 
+Author-Workplace-Name: CREST and JPAL 
+Author-Name: Marc Gurgand 
+Author-Name-First: Marc 
+Author-Name-Last: Gurgand 
+Author-Email: marc.gurgand@pse.ens.fr 
+Author-Workplace-Name: Paris School of Economics, CREST and JPAL 
+Author-Name: Thierry Kamionka 
+Author-Name-First: Thierry 
+Author-Name-Last: Kamionka 
+Author-Email: thierry.kamionka@ensae.fr 
+Author-Workplace-Name: CREST-CNRS 
+Author-Name: Laurent Lequien 
+Author-Name-First: Laurent 
+Author-Name-Last: Lequien 
+Author-Email: laurent.lequien@sante.gouv.fr 
+Author-Workplace-Name: DARES and CREST 
+Title: Is Counseling Welfare Recipients Cost-Effective ? Lessons from a Random Experiment 
+Abstract: Job-search counseling is a potentially desirable labor market policy because it reduces market frictions, but it is strongly work-intensive as it requires repeated individual contact between job-seeker and case worker. Although it has become widely used, little is known about its cost-efficiency. This paper uses an experiment where individuals who have been on welfare for more than two years in a French district were randomly allocated to a counseling firm. We show that the policy causal impact is to increase employment and decrease the amounts of welfare transfers paid to the beneficiaries. However, the effects are small relative to the cost charged by the providing firm. Therefore, the net public cost, accounting for gains in welfare transfer payment, remains larger than reason- able social values that can be attached to having a former welfare recipient on a job. Although this is true for the policy as a whole, as implemented in this experiment, there is significant heterogeneity. In particular, it is more efficient and more cost-effective on a population of limited seniority on welfare 
+Length: 38 
+Creation-Date: 2013-02 
+File-URL: https://crest.science/RePEc/wpstorage/2013-01.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2013-01 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2013-01

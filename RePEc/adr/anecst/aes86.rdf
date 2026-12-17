@@ -1,0 +1,140 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Georges Erhardt
+Author-Name: Matteo Marsili
+Author-Name: Fernando Vega-Redondo
+Title: Emergence and resilience of social networks : a general theoretical framework
+Handle: RePEc:adr:anecst:y:2007:i:86:p:1-13
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 1-13
+File-URL: http://www.jstor.org/stable/20079189
+File-Format: text/html
+Abstract: The paper first introduces a general dynamic setup that embodies abstract formulations of the following two forces: (a) homophily, i.e. the idea that networking is favored by similarity in behavior; (b) conformity, i.e. the pressure towards similar behavior induced by interaction. This general framework is then specialized into three alternative directions, corresponding to different specific manifestations of those two forces. For each such particularization of the general model, we find that (i) sharp transitions, (ii) hysteresis, and (iii) equilibrium multiplicity are salient characteristics of the long-run social dynamics. Since features (i)-(iii) are often reported for a variety of social (network) phenomena where (a)-(b) play an important role, we sugget that the former may indeed be the result of some common mechanism at work that relies on the interplay of the latter.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Francis Bloch
+Title: Comment on 'Emergence and Resilience of Social Networks' by Fernando Vega-Redondo
+Handle: RePEc:adr:anecst:y:2007:i:86:p:15-17
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 15-17
+File-URL: http://www.jstor.org/stable/20079190
+File-Format: text/html
+Abstract: The study of complex networks is one of the mort exciting recent developments in network theory. Drawing from different fields, like game theory, statistical physics, epidemiology and sociology, this is truly an inter-disciplinary venture, with applications ranging from public health to economics or social sciences in general. The basic idea is that large social networks are very complicated objects, which are best analyzed using the tools developed to study systems of particles in statistical physics. The new insights gained by this approach complement the recent economic theory of network formation (see JACKSON [2005] and GOYAL [2007]).
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Tristan Tomala
+Title: "The Emergence of Complex Social Networks", a Discussion
+Handle: RePEc:adr:anecst:y:2007:i:86:p:19-23
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 19-23
+File-URL: http://www.jstor.org/stable/20079191
+File-Format: text/html
+Abstract: In his lecture, FERNANDO VEGA-REDONDO presents a dynamic model of network formation. N agents have opportunities to form links with each other. An agent may form new links under favourable conditions, white existing links may disappear through decay of relationship. The aim is to compute the average connectivity of the resulting network in the long-run and to study how this connectivity varies with the parameters of the process, that is with the rate at which links are formed of destroyed.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Ken Binmore
+Title: Rational Decisions in Large Worlds
+Handle: RePEc:adr:anecst:y:2007:i:86:p:25-41
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 25-41
+File-URL: http://www.jstor.org/stable/20079192
+File-Format: text/html
+Abstract: This paper argues that we need to look beyond Bayesian decision the, for an answer to the general problem of making national decision under uncertainty. The view that Bayesian decision theory is only genuinely valid in a small world was asserted very firmly by SAVAGE [1951] when laying down the principles of the theory in his path - breaking Foundations of Statistics. He makes the distinction between small and large worlds in a folksy way by quoting the proverbs "Look before you leap" and "Cross that bridge when you corne to it". You are in a small world if it is feasible always to look before you leap. You are in a large world if there are some bridges that you cannot cross before you corne to them.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Francis Bloch
+Title: Comment on "Making Decisions in Large Worlds' by Ken Binmore
+Handle: RePEc:adr:anecst:y:2007:i:86:p:43-45
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 43-45
+File-URL: http://www.jstor.org/stable/20079193
+File-Format: text/html
+Abstract: In this brilliant, provocative new piece, KEN BINMORE continues in his efforts to "debayes" game theory. The current paper, given as the ADRES 2006 lecture in Marseilles, is part of a broad research agenda, where Professer BINMORE aims at refounding game the, by questioning some of its basic tenets. In this lecture, he focusses attention on the inadequacy of Bayesian reasoning to handle decision making and strategic interaction in large worlds.
+The distinction between small and large worlds in SAVAGES Foundation of Statistics, is hardly format or precise. A small world is a situation where the decision maker understands all the contingencies, and Bayesian decision making applies; a large world is characterized by uncertainty (about the events and their likelihood), and ambiguity. Clearly, the tools and methods of Bayesian statistics are inadequate to handle decision-making in large worlds.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Fabrice Le Lec
+Author-Name: Alain Leroux
+Title: Comment on 'Making Decisions in Large Worlds' by Ken Binmore
+Handle: RePEc:adr:anecst:y:2007:i:86:p:47-53
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 47-53
+File-URL: http://www.jstor.org/stable/20079194
+File-Format: text/html
+Abstract: In this article, KEN BINMORE [2007] questions the relevance and robustness of bayesianism in game theory, and more generally in economics. He does not intend to cast doubts on the consistency of bayesian decision in some environments but rather challenges the idea that such a methodology could lay the ground for a general foundation of game theory. In other words, he contests the idea that bayesianism  could be an appropriate answer to all kinds of decision issues. The remainder of this comment is structured as follows: first, section 2. we will recall briefly the author's argumentation; secondly. we will point out to some ambiguities in the critiques made by BINMORE (section 3), to eventually show that BINMORE being right on bayesianism might lead to a more radical, but not illegitimate, questioning of rationality in general.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Stéfan Lollivier
+Title: Endogénéité dans les modèles qualitatifs sur données longitudinales
+Handle: RePEc:adr:anecst:y:2007:i:86:p:55-76
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 55-76
+File-URL: http://www.jstor.org/stable/20079195
+File-Format: text/html
+Abstract: Statistical methods taking into account endogenous variables are now available with longitudinal data if the explanatory variables are continuous. But few papers deal with qualitative data. The paper proposes a method to estimate a model in which the female decision of activity depends on a qualitative endogenous explanatory variable (the number of children). Rather than a full parametric framework, the paper proposes a three-step method with less specification restrictions and more convenient to implement with panel data. Conditional on usual explanatory variables, the endogeneity of the number of children is rejected, as in cross-section. Moreover, panel data allow the identification of the effects of time-varying variables, as the partner's income.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Thierry Kamionka
+Author-Name: Cyriaque Edon
+Title: Modélisation dynamique de la participation au marché du travail des femmes en couple
+Handle: RePEc:adr:anecst:y:2007:i:86:p:77-108
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 77-108
+File-URL: http://www.jstor.org/stable/20079196
+File-Format: text/html
+Abstract: We consider a dynamic model for the participation decision to the labour market of the women who live in couple. We estimate a dynamic probit model with random effects using the french part of the Europanel, for the period going from 1994 to 2001 and using a simulated maximum likehood estimator. These estimates are made on a monthly and an annual basis taking into account the initial conditions problem. The decision of participation of the women who live in couple depends on the individual characteristics and is characterized by a significant state dependence. The unobserved components of heterogeneity play a central role in the dynamics of the participation to the labour market. This unobserved heterogeneity reflect differences in the preferences relative to the arbitrage between consumption and leisure. We find that the error terms of the model are negatively correlated. Moreover, we show the importance of the permanent income component in the participation decision.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hélène Couprie
+Author-Name: Xavier Joutard
+Title: Contraintes horaires sur le marché du travail français: une caractérisation du sous-emploi et du sur-emploi féminin
+Handle: RePEc:adr:anecst:y:2007:i:86:p:109-138
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 109-138
+File-URL: http://www.jstor.org/stable/20079197
+File-Format: text/html
+Abstract: A mismatch between labour demand and supply occurs very often and in several ways. Besides the so-called "constrained" part-time which implies under-employment, over-employment can take place. In the spirit of Van Soest et al. [1990], we estimate a structural microeconometric model of female labour supply in the presence of hours restrictions. The hours distribution is split between full-time (40 hours), reduced-time (35 hours) and part-time (20 hours). This fits quite well the French case as three usual contracting agreements are usually encountered. Moreover, we estimate the effect of individual heterogeneity on the probability to find a job. Young people and people born in France appear to have an increased probability to receive job offers. We find an excess of part-time demand on the French labour market. Finally, we stress the fact that 1 over 5 employed women could have an increased welfare by adjusting her working time.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Sébastien Lotz
+Author-Name: Andrei Shevchenko
+Author-Name: Christopher Waller
+Title: Intensive vs extensive margin tradeoffs in a simple monetary search model 
+Handle: RePEc:adr:anecst:y:2007:i:86:p:139-148
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 139-148
+File-URL: http://www.jstor.org/stable/20079198
+File-Format: text/html
+Abstract: We introduce ex-post heterogeneity into monetary search models with lotteries. Heterogeneity allows lotteries over goods to exist in equilibrium. These lotteries over goods create an intensive margin (expected production in a match) that is non-existent in all indivisible goods monetary search models. We then show there can be a tradeoff between the intensive margin and extensive margin (number of matches) when choosing the optimal monetary stock.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Daniel Laskar
+Title: Politique monétaire en union monétaire et en change flexible : une approche analytique
+Handle: RePEc:adr:anecst:y:2007:i:86:p:149-185
+Journal: Annals Of Economics and Statistics
+Year: 2007
+Issue: 86
+Pages: 149-185
+File-URL: http://www.jstor.org/stable/20079199
+File-Format: text/html
+Abstract: Using a two-country model of the "New Open-Economy Macroeconomics" which is analytically solved through a second-order approximation, we consider optimal monetary policies in a monetary union and in a flexible exchange rate regime. Comparing these two regimes, we show that a monetary union is preferred in case of mark-up shocks which affect price determination, and that the symmetry or asymmetry of shocks is not necessarily relevant anymore.
+

@@ -1,0 +1,236 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrick Feve
+Author-Name: Stéphane Gregoir
+Title: L'économétrie de la politique économique / Econometrics of Economic Policy
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:1-19
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 1-19
+File-URL: http://www.jstor.org/stable/20076340
+File-Format: text/html
+Abstract: L'évaluation quantitative des effets de la politique économique a toujours représenté un enjeu majeur de l'analyse économique en mobilisant tous les champs de la discipline théorie, mesure, statistique et économétrie. Cet aspect de l'analyse économique apparaît naturellement dès que l'on ouvre un manuel de macro-économie de premier cycle. Très rapidement apparaissent dans l'analyse des paramètres simples tels qu'un multiplicateur de dépenses publiques dont les valeurs dépendent du comportement des agents privés. Estimer la valeur de ces paramètres à partir d'observations semble en général possible, mais il importe de connaître le degré de confiance que l'on peut attribuer à ces évaluations si on souhaite en faire usage dans une comparaison de simulations de différentes politiques économiques. La quantification de ces effets pose de nombreux problèmes liés aux propriétés du modèle retenu : est-il-bien spécifié ? est-il une approximation acceptable de l'économie ? ses paramètres sont-ils invariants à la politique économique envisagée ?... L'objectif de l'économétrie de la politique économique est précisément de fournir un cadre statistique et des méthodes adaptées pour traiter ces questions et ainsi clarifier certains enjeux de la modélisation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: David F. Hendry
+Title: Forecast Failure, Expectations Formation and the Lucas Critique
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:21-40
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 21-40
+File-URL: http://www.jstor.org/stable/20076341
+File-Format: text/html
+Abstract: Since forecast failure is due to unanticipated location shifts, 'sensible' agents should adopt 'robust forecasting rules'. In such a non-stationary world, causal variables can dominate non-causal in forecasting, so 'rational expectations' do not have a sound basis: agents cannot know how all relevant information enters the data density at every point in time. Although econometric models 'break down' intermittently, that is not due to the Lucas critique and need not preclude policy analyses.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hans-Martin Krolzig
+Author-Name: Juan Toro
+Title: Testing for Super-Exogeneity in the Presence of Common Deterministic Shifts
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:41-71
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 41-71
+File-URL: http://www.jstor.org/stable/20076342
+File-Format: text/html
+Abstract: This paper introduces the concept of common deterministic shifts (CDS). This concept is simple, intuitive and relates to the common structure of shifts or policy interventions. We propose a Reduced Rank technique to investigate the presence of CDS. The proposed testing procedure has standard asymptotics and good small-sample properties. We further link the concept of CDS to that of super-exogeneity. It is shown that CDS tests can be constructed which allow to test for super-exogeneity. The Monte Carlo evidence indicates that the CDS test for super-exogeneity dominates testing procedures proposed in the literature.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marine Carrasco
+Author-Name: Stéphane Gregoir
+Title: Policy Evaluation in Macroeconometric Doubly Stochastic Models
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:73-109
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 73-109
+File-URL: http://www.jstor.org/stable/20076343
+File-Format: text/html
+Abstract: We consider descriptive macroeconometric models with random coefficients in order to capture the possible relationship between the coefficients in the equations of the variables under the (partial) control of the authorities and those in the behavioral equations as observed in the rational expectation framework. This relationship is the main element of the Lucas Critique. This model family allows us to test for the immunity to this critique and implicitly for the presence of contemporaneous breaks as in the approach proposed by Hendry [1988] and Engle and Hendry [1993]. When the immunity is rejected, we then can also propose a measure of the consequences of some particular changes in the coefficients involved in the policy equation on modeled macroeconomic variables. We illustrate this approach on French data. Starting from descriptive considerations, we specify a system of linear equations with random coefficients to study the response of the French household consumption to the changes in monetary policy linked to the entry in EMS and the Maastricht Treaty.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Roger E. A. Farmer
+Title: Why Does Data Reject the Lucas Critique
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:111-129
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 111-129
+File-URL: http://www.jstor.org/stable/20076344
+File-Format: text/html
+Abstract: This paper examines the consequences for macroeconomic theory of the Favero-Hendry finding that the Lucas critique of econometric policy evaluation is rejected by the data. l revisit the idea that this failure may be explained by models with indeterminate equilibria and l develop a class of expectations rules that l call generalized adaptive expectations. l illustrate how these rules may be implemented in a series of examples.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Maria-José Gutierrez
+Author-Name: Jésus Vasquez
+Title: Present Value Models with Feedback: Dynamic Properties of Alternative RE Equilibria
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:131-154
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 131-154
+File-URL: http://www.jstor.org/stable/20076345
+File-Format: text/html
+Abstract: This paper analyzes the dynamic features displayed by alternative rational expectations equilibria in the context of a simple present value model with feedback. We show how these features change for small perturbations of the parameters characterizing the forcing variable process. Moreover, we derive some implications of the analysis for both econometric practice and econometric policy evaluation. In particular, our analysis illustrates scenarios where we cannot rule out the possibility that an economy may switch from a 'Lucas proof' equilibrium to an equilibrium which is not immune to the Lucas critique when some economic policies are implemented.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jesper Linde
+Title: Monetary Policy Analysis in Backward-Looking Models
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:155-182
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 155-182
+File-URL: http://www.jstor.org/stable/20076346
+File-Format: text/html
+Abstract: In this paper, I use a dynamic general equilibrium model to quantify how sensitive a typical backward-looking model used in monetary policy analysis is to the Lucas critique. The results show that the backward-looking model exhibit significant parameter instability that is economically important, but that a standard econometric test for detecting this instability fails to do so accurately in small samples. These findings suggest that the relative merits of alternative monetary policy rules should be checked in an equilibrium framework.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Fabrice Collard
+Author-Name: Patrick Feve
+Author-Name: François Langot
+Title: Structural Inference and the Lucas Critique
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:183-206
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 183-206
+File-URL: http://www.jstor.org/stable/20076347
+File-Format: text/html
+Abstract: We develop a structural model that aims at characterizing a set of restrictions allowing for a statistical evaluation of the effect of changes in monetary policy rules on aggregate dynamics at business cycle frequency. Standard econometric tools are first used to reveal and estimate changes in monetary policy rules over two sub-samples. We then test the ability of our model to match a set of moments summarizing the distribution of the data over the two sub-samples. We find that --holding the deep parameters of the model (preferences and technology) constant-- monetary policy parameters adjust to match the data, therefore illustrating the empirical relevance of the Lucas critique.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Filippo Altissimo
+Author-Name: Stefano Siviero
+Author-Name: Daniele Terlizzese
+Title: How Deep are the Deep Parameters?
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:207-226
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 207-226
+File-URL: http://www.jstor.org/stable/20076348
+File-Format: text/html
+Abstract: Policy evaluation based on the estimation of dynamic stochastic general equilibrium models rests on the assumption that a representative agent can be identified, whose behavioural parameters are policy-independent. Building on earlier work by Geweke [1985], this paper shows that in the presence of agents' heterogenity the representative agent, if any, is not structural, as its estimated behavioural parameters are not policy-independent. The paper identifies two sources of non-structurality and provides an example illustrating its effects.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Gerard J. Van Den Berg
+Author-Name: Aïco Van Vuuren
+Title: Using Firm Data to Assess the Performance of Equilibrium Search Models of the Labor Market
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:227-256
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 227-256
+File-URL: http://www.jstor.org/stable/20076349
+File-Format: text/html
+Abstract: Equilibrium search models are useful tools for the evaluation of labor market policies. Recently developed equilibrium search models of the labor market are able to fit the wage distribution perfectly with longitudinal labor supply data, by estimating an appropriate distribution of labor productivity across firms. This paper formally compares such structural estimates to their directly observed counterparts in firm data. More generally, we investigate the extent to which these models are able to explain the observed distributions of wages, productivities and firm sizes across firms, as well as the extent to which they are able to explain the observed relationships between these variables across firms. The parameters that capture search frictions are estimated with worker data that are matched to the firm data.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Marc Robin
+Author-Name: Sébastien Roux
+Title: An Equilibrium Model of the Labor Market with Endogenous Capital and Two-Sided Search
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:257-307
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 257-307
+File-URL: http://www.jstor.org/stable/20076350
+File-Format: text/html
+Abstract: In this paper we extend the equilibrium search models of Burdett and Mortensen [1998], Burdett and Vishwanath [1988] and Mortensen and Vishwanath [1994] to allow for endogenous matching and endogenous capital determination. In our model, in order to attract a positive measure of workers, firms must produce a specific hiring effort which is by itself costly (cost of advertising posts, training new employees). Workers then draw firms in proportion to their hiring effort. Moreover, as in the model of Acemoglu and Shimer [1997], upon entering the market firms must choose a determined amount of capital which is then fixed for ever and indexes labour productivity. We characterize the equilibrium and derive expressions for the endogenous equilibrium wage distributions. In particular, we show that with convex or concave hiring costs, the Nash equilibrium of the equilibrium search game is such that all operating firms must choose a different amount of capital from a continuous distribution, and a one-to-one mapping exists between capital and wages. We calibrate the model on French firm data and proceed to various simulations of tax reforms. We thus show that a reform which transfers labour taxes from low wages to high wages, by reducing the monopsony power of large firms, is welfare improving: unemployment is reduced, total output is increased as well as government revenue.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christopher J. Flinn
+Title: Interpreting Minimum Wage Effects on Wage Distributions : A Cautionary Tale
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:309-355
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 309-355
+File-URL: http://www.jstor.org/stable/20076351
+File-Format: text/html
+Abstract: We develop a behavioral model that can be utilized with wage data collected before and after a change in the statutory minium wage to determine whether the change was welfare-improving or not. The tests we develop are nonparametric and are implemented using bootstrap methods. We present some empirical evidence that the 1997 minimum wage change from $4,75 to $5,15 in the U.S. increased welfare in the population of youths aged 16-24 but that the 1996 change from $4,25 to $4,75 did not.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Éric Jondeau
+Author-Name: Hervé Le Bihan
+Title: Evaluating Monetary Policy Rules in Estimated Forward-Looking Models: A Comparison of US and German Monetary Policies
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:357-388
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 357-388
+File-URL: http://www.jstor.org/stable/20076352
+File-Format: text/html
+Abstract: We estimate two small macroeconomic models with forward-looking components, for the US and Germany. The models, which include a Phillips curve, an I-S curve and a monetary policy rule, are estimated using the full-information maximum-likelihood procedure. They are shown to have some robustness with respect to the Lucas critique. Then, we compute optimal monetary policy rules in the class of dynamic Taylor rules. Optimal policies imply a strong degree of interest-rate smoothing. Moreover, German optimal policy is found to require a more persistent and slightly stronger response to inflation and output than the US optimal policy.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: V. Anton Muscatelli
+Author-Name: Patrizio Tirelli
+Author-Name: Carmine Trecroci
+Title: Monetary Policy on the Road to EMU: The Dominance of External Constraints on Domestic Objectives
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:389-414
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 389-414
+File-URL: http://www.jstor.org/stable/20076353
+File-Format: text/html
+Abstract: We estimate forward-looking interest-rate reaction functions Exchange Rate Model for four ERM countries. Reputational factors and convergence to the German inflation rate are found to be the main policy goals. We cannot detect evidence that the target zone band was exploited to implement countercyclical policies: Thus, their enthusiastic joining of EMU is not particularly surprising, as the ECB's policies are more likely to take into account their national preferences than the Bundesbank did under the ERM regime.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Guglielmo Maria Caporale
+Author-Name: Michael Chui
+Author-Name: Stephen G. Hall
+Author-Name: S. G. B. Henry
+Title: Modelling Economic Policy Responses with an Application to the G3
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:415-433
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 415-433
+File-URL: http://www.jstor.org/stable/20076354
+File-Format: text/html
+Abstract: There is a range of formal approaches to the modelling of policy responses. This paper will give a very short summary of the broad approaches, which are currently used, then a new approach will be proposed. The main objective of this paper is to explain the motivation and workings of a new algorithm, which allows the calculation of optimal feedback rules designed to minimise the variance of the models responses to economic shocks. This algorithm is tractable even when the model being used is very large. We will place the new algorithm in context by very briefly outlining the development of the treatment of policy formation in econometric models. We will then outline the new algorithm. We will then present an illustration of how the algorithm can be used to calculate optimal feedback rules under various game structures (Nash or co-operative for example).
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pierre-Yves Henin
+Author-Name: Marie Podevin
+Title: Assessing the Effects of Policy Changes: Lesson from the European 1992 Experience
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:435-461
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 435-461
+File-URL: http://www.jstor.org/stable/20076355
+File-Format: text/html
+Abstract: The paper focuses on the experience of the EMS breakdown in September 1992 as a 'crucial experiment', allowing to identify subsequent changes in policy rules and to assess the invariance of private agents' behaviour to these changes. After a brief summary of the facts, the breakdown and the aftermath, we provide estimates of the change in monetary and budget policy rules for Germany (the benchmark), two 'stayers' (France and the Netherlands) and three 'leavers' (Italy, Spain and the UK). Finally, we perform tests of super exogeneity and invariance of reduced form equations for real activity, inflation and the term structure of interest rates.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Kai Leitemo
+Author-Name: Oistein Roisland
+Title: The Choice of Monetary Policy Regime for Small Open Economies
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:463-494
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 463-494
+File-URL: http://www.jstor.org/stable/20076356
+File-Format: text/html
+Abstract: Inflation targeting and exchange rate targeting, including monetary union, are analyzed in a simple, estimated macroeconomic model of a small open economy. Flexible inflation targeting produces lower nominal and real variability than exchange rate targeting because the latter gives rise to persistent oscillations in the real interest rate and the real exchange rate due to the 'Walters' effect'. We find, however, that with commitment to simple instrument rules, the performance of flexible inflation targeting can almost be matched.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Gunnar Bardsen
+Author-Name: Eilev Jansen
+Author-Name: Ragnar Nymoen
+Title: Model Specification and Inflation Forecast Uncertainty
+Handle: RePEc:adr:anecst:y:2002:i:67-68:p:495-517
+Journal: Annals Of Economics and Statistics
+Year: 2002
+Issue: 67-68
+Pages: 495-517
+File-URL: http://www.jstor.org/stable/20076357
+File-Format: text/html
+Abstract: Three classes of inflation models are discussed: Standard Phillips curves, New Keynesian Phillips curves and Incomplete Competition Models. Their relative merits in explaining and forecasting inflation are investigated theoretically and empirically. We establish that Standard Phillips-curve forecasts are robust to types of structural breaks that harm the Incomplete Competion model forecasts, but exaggerate forecast uncertainty in periods with no breaks. As the potential biases in after-break forecast errors for the Incomplete Competition model can be remedied by intercept corrections, it offers the best prospect of successful inflation forecasting.
+

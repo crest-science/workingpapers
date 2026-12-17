@@ -1,0 +1,683 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Alain MONFORT
+Author-Email: alain.monfort@ensae.fr
+Author-Workplace-Name: CREST
+Author-Name: Jean-Paul RENNE
+Author-Email: jean-paul.renne@unil.ch
+Author-Workplace-Name: University of Lausanne, HEC
+Author-Name: Guillaume ROUSSELLET
+Author-Email: guillaume.roussellet@mcgill.ca
+Author-Workplace-Name: Desautels Faculty of Management, McGill University
+Title: Affine Modeling of Credit Risk, Pricing of Credit Events and Contagion
+Abstract: We propose a discrete-time affi ne pricing model that simultaneously allows for (i) the presence of systemic entities by departing from the no-jump condition on the factors'conditional distribution, (ii) contagion effects, (iii) and the pricing of credit events. Our a ffine framework delivers explicit pricing formulas for default-sensitive securities like bonds and credit default swaps (CDS). We estimate a multi-country version of the model and address economic questions related to the pricing of sovereign credit risk. Speci cally, using euro-area data, we explore the in fluence of allowing for the pricing of credit events, we compare frailty and contagion channels, and we extract measures of depreciation-at-default from CDS denominated indifferent currencies.
+Classification-JEL: E43, G12.
+Keywords: a ffine credit risk model, Gamma-zero distribution, no-jump condition, contagion, credit-eventrisk, sovereign credit risk and exchange rates.
+Length: 80 pages
+Creation-Date: 2020-01-01
+Number: 2020-01
+File-URL: https://crest.science/RePEc/wpstorage/2020-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1125463 bytes
+Handle: RePEc:crs:wpaper:2020-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Olivier Gossner
+Author-Email: Olivier.GOSSNER@cnrs.fr
+Author-Workplace-Name: CNRS – CREST, Ecole polytechnique, and London School of Economics
+Title: Group Testing against COVID-19
+Abstract: We show how group testing can be used in three applications to multiply the efficiency of tests against COVID-19: estimating virus prevalence, releasing group to the work force, and testing for individual infectious status. For an infection level around 2%, group testing could potentially allow to save 94% of tests in the first application, 95% in the second, and 85% in the third one.
+Length: 8 pages
+Creation-Date: 2020-03-28
+Number: 2020-02
+File-URL: https://crest.science/RePEc/wpstorage/2020-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 177256 bytes
+Handle: RePEc:crs:wpaper:2020-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christophe BELLEGO
+Author-Email: christophe.bellego@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Romain DE NIJS
+Author-Email: romain.de-nijs@polytechnique.edu
+Author-Workplace-Name: CREST-ENSAE and Ecole polytechnique
+Title: The Unintended Consequences of Anti-Piracy Laws on Markets with Asymmetric Piracy: The Case of the French Movie Industry
+Abstract: Using the French anti-piracy law known as HADOPI as a natural experiment,we study the asymmetric effects of online piracy on cinema admissions. Applying four estimation strategies at different levels of observation (town, movie, country, and consumer), we find that the introduction of the law is associated with a 9% increase in the market share of American movies.This increase occurs at the expense of other movies. Although we find an increase in overall admissions, this effect is not statistically significant. These findings primarily originate from a high initial level of asymmetric piracy between American and other movies, which was attenuated by the anti-piracy law, resulting in a fiercer competition between movies. The results can also be explained by the behavior of younger consumers, and might be caused by consumers' budget or time constraints. We exclude positive shocks on the relative quality of American movies, the advent of 3D movies, supply side reactions by firms, and word of mouth effects of illegal downloads as explanations for this redistributive effect.
+Keywords: Internet; Online piracy; Redistributive effects; Natural Experiments; Movies.
+Length: 69 pages
+Creation-Date: 2020-03-07
+Number: 2020-03
+File-URL: https://crest.science/RePEc/wpstorage/2020-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1194311 bytes
+Handle: RePEc:crs:wpaper:2020-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Gollier
+Author-Email: christian.gollier@tse-fr.eu
+Author-Workplace-Name: Toulouse School of Economics, University of Toulouse-Capitole
+Author-Name: Olivier Gossner
+Author-Email: Olivier.GOSSNER@cnrs.fr
+Author-Workplace-Name: CNRS – CREST, Ecole polytechnique, and London School of Economics
+Title: Group Testing against COVID-19
+Abstract: It is well-known that group testing is an e cient strategy to screen for the presence of a virus. It consists in pooling n individual samples with a single test using RT-PCR. If no individual in the group is infected, the group test is negative. Thus, a single test may reveal this crucial information. We show how group testing can be optimized in three applications to multiply the power of tests against Covid-19: Estimating virus prevalence to measure the evolution of the pandemic; bringing negative groups back to work to exit the current lockdown; and testing for individual infectious status to treat sick people. For an infection level around 2%, group testing could multiply the power of testing by a factor 20. The implementation of this strategy in the short run requires limited investments and could bypass the current immense shortage of testing capacity.
+Length: 11 pages
+Creation-Date: 2020-03-28
+Revision-Date: 2020-04-02
+Number: 2020-04
+File-URL: https://crest.science/RePEc/wpstorage/2020-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 268933 bytes
+Handle: RePEc:crs:wpaper:2020-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Julien ALBERTINI
+Author-Email: julien.albertini@univ-lyon2.fr
+Author-Workplace-Name: Univ Lyon, Université Lumière Lyon 2, GATE UMR 5824, F-69130 Ecully, France
+Author-Name: Stéphane AURAY
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-ENSAI and ULCO
+Author-Name: Hafedh BOUAKEZ
+Author-Email: hafedh.bouakez@hec.ca
+Author-Workplace-Name: Department of Applied Economics and CIREQ, HEC Montréal, 3000 chemin de la Côte-Sainte-Catherine,Montréal, Québec, Canada H3T 2A7
+Author-Name: Aurélien EYQUEM
+Author-Email: aurelien.eyquem@univ-lyon2.fr
+Author-Workplace-Name: Univ Lyon, Université Lumière Lyon 2, GATE UMR 5824, F-69130 Ecully, France, and Institut Universitaire de France
+Title: Taking off into the Wind: Unemployment Risk and State-Dependent Government Spending Multipliers
+Abstract: We propose a model within voluntary unemployment, incomplete markets, and nominal rigidity, in which the effects of government spending are state-dependent. An increase in government purchases raises aggregate demand, tightens the labor market and reduces unemployment. This in turn lowers unemployment risk and thus precautionary saving, leading to a larger response of private consumption than in a model with perfect insurance. The output multiplier is further amplified through a composition effect, as the fraction of high-consumption households in total population increases in response to the spending shock. These features, along with the matching frictions in the labor market, generate significantly larger multipliers in recessions than in expansions. As the pool of jobseekers is larger during down turns than during expansions, the concavity of the job-finding probability with respect to market tightness implies that an increase in government spending reduces unemployment risk more in the former case than in the latter, giving rise to counter cyclical multipliers.
+Classification-JEL: D52, E21, E62.
+Keywords: Government spending, Multipliers, Precautionary saving, State dependence, Unemployment risk.
+Length: 44 pages
+Creation-Date: 2020-03-03
+Number: 2020-05
+File-URL: https://crest.science/RePEc/wpstorage/2020-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size:  bytes
+Handle: RePEc:crs:wpaper:2020-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane AURAY
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-ENSAI and ULCO
+Author-Name: Vincent CAPONI
+Author-Email: vincenzo.caponi@ensai.fr
+Author-Workplace-Name: CREST-ENSAI and IZA
+Title: A Vector Autoregressive Model of Forecast Electricity Consumption in France
+Abstract: This provides a VARX approach for the estimation of electricity demand in metropolitan France. Our methodology takes into account the complex relation- ship between weather variables and electricity demand, especially in the short and medium run, and the correlation in the longer run, between electricity and macroeconomic variables. We are able to provide a reliable conditional forecasting that, within the VAR framework, takes into account the common dependency of electricity consumption and other variables. While the VAR approach is not novel within this literature, our main contributions lie on the use of exible functions that capture the role of weather to explain electricity consumption together with macroeconomic trend and cycle variables, and on the use of very detailed and comprehensive data on actual metered consumption of electricity in France. In- sample and out-sample forecasts provide evidence that our method is reliable for predicting future scenarios conditional on exogenous variables.
+Classification-JEL: Q43, Q47.
+Keywords: Electricity Forecast.
+Length: 25 pages
+Creation-Date: 2020-02-12
+Number: 2020-06
+File-URL: https://crest.science/RePEc/wpstorage/2020-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size:  bytes
+Handle: RePEc:crs:wpaper:2020-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane AURAY
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-ENSAI and ULCO
+Author-Name: David L. FULLER
+Author-Email: fullerd@uwosh.edu
+Author-Workplace-Name: University of Wisconsin-Oshkosh
+Author-Name: Guillaume VANDENBROUCKE
+Author-Email: guillaumevdb@gmail.com
+Author-Workplace-Name: Research Division, Federal Reserve Bank of St. Louis, P.O. Box 442, St. Louis, MO 63166, USA
+Title: Comparative Advantage and Moonlighting
+Abstract: The prevalence of multiple job holders in the U.S. data is trending down since the mid 1990s, and cross-sectional data reveal two seemingly contradictory patterns regarding multiple job holders: (i) conditional on education the most productive workers are the least likely to hold multiple jobs; (ii) the most educated workers are the most likely to hold multiple jobs, even though they are the most productive. We develop an equilibrium model of the labor market to understand these facts. A dominating income effect explains both the negative correlation with productivity and the downward trend overtime, while a higher part-to-fulltime pay differential for skilled workers (a comparative advantage) explains the positive correlation with education. We provide empirical evidence of the comparative advantage using CPS data. We calibrate the model to 1994 and assess its ability to reproduce the 2017 data. There are three exogenous driving forces: productivity, number of children and the proportion of skilled workers. The model accounts for 64.1% of the moonlighting trend for college-educated workers, and 96.7% for high school-educated workers.
+Classification-JEL: E1,J2,J22,J24,O4.
+Keywords: Macroeconomics, labor supply, multiple job holders, productivity, full-time job, part-time job, comparative advantage, income effect.
+Length: 50 pages
+Creation-Date: 2020-03-01
+Number: 2020-07
+File-URL: https://crest.science/RePEc/wpstorage/2020-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size:  bytes
+Handle: RePEc:crs:wpaper:2020-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane AURAY
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-Ensai and Université du Littoral Côte d'Opale. ENSAI, Campus de Ker-Lann, Rue Blaise Pascal, BP37203, 35172 BRUZ Cedex, France
+Author-Name: Michel B. DEVEREUX
+Author-Email: michael.devereux@ubc.ca
+Author-Workplace-Name: Vancouver School of Economics, University of British Columbia 6000, Iona Drive, Vancouver B.C. CANADA V6T 1L4, CEPR and NBER
+Author-Name: Aurélien EYQUEM
+Author-Email: aurelien.eyquem@univ-lyon2.fr
+Author-Workplace-Name: Univ Lyon, Université Lumière Lyon 2, GATE L-SE UMR 5824, and Institut Universitaire de France. 93 Chemin des Mouilles, BP167, 69131 Ecully Cedex, France
+Title: The Demand for Trade Protection over the Business Cycle
+Abstract: We build measures of the demand for trade protection, and relate it to permanent productivity and transitory monetary policy shocks identified from the U.S. monthly and quarterly data. The demand for protection is counter-cyclical conditional on productivity shocks and pro-cyclical conditional on monetary policy shocks. We then layout a two-country dynamic general equilibrium model with trade in intermediate and final goods, sticky prices, incomplete financial markets and endogenous monetary policy rules, and propose a repeated non-cooperative policy game that determines tariffs endogenously. These tradepolicies (i) are consistent with small but positive tariffs, as in the data, and (ii) fit empirical evidence about the cyclical pattern of the demand for trade protection under a wide range of plausible model calibrations. We then use the model to quantify the macroeconomic and welfare effects of a change in tariff setters' preferences that induces tariffs to rise in both countries.
+Classification-JEL: F30,F40,F41.
+Keywords: Protectionism, Tariffs, Business Cycle.
+Length: 34 pages
+Creation-Date: 2020-01-01
+Number: 2020-08
+File-URL: https://crest.science/RePEc/wpstorage/2020-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size:  bytes
+Handle: RePEc:crs:wpaper:2020-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marie-Laure ALLAIN
+Author-Email: marielaure.allain@polytechnique.edu
+Author-Workplace-Name: CREST, CNRS, Ecole Polytechnique, Institut Polytechnique de Paris, Palaiseau, France
+Author-Name: Claire CHAMBOLLE
+Author-Email: claire.chambolle@inra.fr
+Author-Workplace-Name: Université Paris-Saclay, INRAE, UR ALISS, 94205, Ivry-sur-Seine, France; CREST, Institut Polytechnique de Paris
+Author-Name: Patrick REY
+Author-Email: patrick.rey@tse-fr.eu
+Author-Workplace-Name: Toulouse School of Economics, University Toulouse Capitole, Toulouse, France
+Author-Name: Sabrina TEYSSIER
+Author-Email: sabrina.teyssier@inra.fr
+Author-Workplace-Name: Univ. Grenoble Alpes, INRA, CNRS, Grenoble INP, GAEL, 38000 Grenoble, France
+Title: Vertical Integration as a Source of Hold-up: an Experiment
+Abstract: In a vertical chain in which two rivals invest before contracting with one of two competing suppliers, partial vertical integration may create hold-up problems for the rival. We develop an experiment to test this theoretical prediction in two setups, in which suppliers can either pre-commit ex ante to appropriating part of the joint profit, or degrade ex post the support they provide to their customer. Our experimental results confirm that vertical integration creates hold-up problems in both setups. However, we observe more departures from theory in the second one. Bounded rationality and social preferences provide a rationale for these departures.
+Classification-JEL: C91,D90,L13,L41,L42.
+Keywords: Vertical Integration, Hold-up, Experimental Economics, Bounded Rationality, Social Preferences.
+Length: 110 pages
+Creation-Date: 2020-03-13
+Number: 2020-09
+File-URL: https://crest.science/RePEc/wpstorage/2020-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size:  bytes
+Handle: RePEc:crs:wpaper:2020-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Guillaume HOLLARD
+Author-Email: guillaume.hollard@polytechnique.edu
+Author-Workplace-Name: CREST Ecole polytechnique CNRS
+Author-Name: Fabien PEREZ
+Author-Email: fabien.perez@ensae.fr
+Author-Workplace-Name: CREST, INSEE
+Title: Self-Selection Filters Irrationality in One-shot Games
+Abstract: In the field, individual scan choose to self-select into strategic interactions. Incontrast, once seated in the lab, subject shave little choice but to play games that they may have other wise avoided. We here add an explicit self-selection stage, in order to enhance the external validity of laboratory experiments. Using one-shot games, we show that self-selection is mainly driven by two variables: risk-aversion, and a measure of confidence that is new in the context of strategic interactions. Self-selection also greatly reduces the gap between theoretical predictions and actual behavior (for example, the fraction of subjects playing Nash equilibrium doubles).
+Classification-JEL: C72, C9.
+Keywords: Experiments; Self-selection; non-cooperative games; External Validity.
+Length: 41 pages
+Creation-Date: 2020-04-11
+Number: 2020-10
+File-URL: https://crest.science/RePEc/wpstorage/2020-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1486848 bytes
+Handle: RePEc:crs:wpaper:2020-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian GOURIEROUX
+Author-Email: gouriero@ensae.fr
+Author-Workplace-Name: University of Toronto, Toulouse School of Economics and CREST
+Author-Name: Joann JASIAK
+Author-Email: jasiakj@yorku.ca
+Author-Workplace-Name: York University, Canada
+Title: Time Varying Markov Process with Partially Observed Aggregate Data; An Application to Coronavirus
+Abstract: A major difficulty in the analysis of propagation of the coronavirus is that many infected individuals show no symptoms of Covid-19. This implies a lack of information on the total counts of infected individuals and of recovered and immunized individuals. In this paper, we consider parametric time varying Markov processes of Coronavirus propagation
+and show how to estimate the model parameters and approximate the unobserved counts from daily numbers of infected and detectedi ndividuals and total daily death counts. This model-based approach is illustrated in an application to French data.
+Classification-JEL:
+Keywords: Markov Process; Partial Observability; Information Recovery; Estimating Equations; SIR Model; Coronavirus; Infection Rate.
+Length: 32 pages
+Creation-Date: 2020-03-31
+Revision-Date: 2020-05-08
+Number: 2020-11
+File-URL: https://crest.science/RePEc/wpstorage/2020-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 492414 bytes
+Handle: RePEc:crs:wpaper:2020-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: David BENATIA
+Author-Email: david.benatia@ensae.fr
+Author-Workplace-Name: CREST (UMR 9194), ENSAE, Institut Polytechnique de Paris
+Title: Reaching New Lows? The Pandemic's Consequences for Electricity Markets
+Abstract: The large reductions in electricity demand caused by the COVID-19 crisis have disrupted electricity systems worldwide. This article draws insights from New York into the consequences of the pandemic for electricity markets. It disentangles the effects of the demand reductions, increased forecast errors, and fuel price drops on the day-ahead and real-time markets. From March 16 to May 31, New York has experienced a 6.5% demand reduction, prices have dropped, and producers have lost $87 million (-18%). This estimate extrapolates to $2.6 billion for the entire US. Looking forward, these new lows signal the needs for market design adjustments.
+Classification-JEL: L94, Q02, Q41, Q47.
+Keywords: COVID-19, Demand, Energy, Electricity Markets.
+Length: 36 pages
+Creation-Date: 2020-06-05
+Revision-Date: 
+Number: 2020-12
+File-URL: https://crest.science/RePEc/wpstorage/2020-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1212416 bytes
+Handle: RePEc:crs:wpaper:2020-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marie-Laure ALLAIN
+Author-Email: allain@ensae.fr
+Author-Workplace-Name: CREST, CNRS, Ecole Polytechnique, Institut Polytechnique de Paris
+Author-Name: RÃ©mi AVIGNON
+Author-Email: remi.avignon@ensae.fr
+Author-Workplace-Name: CREST, Institut Polytechnique de Paris
+Author-Name: Claire CHAMBOLLE
+Author-Email: claire.chambolle@inra.fr
+Author-Workplace-Name: ALISS UR1303, INRA, UniversitÃ© Paris-Saclay, F-94200 Ivry-sur-Seine, France, and CREST
+Title: Purchasing Alliances and Product Variety
+Abstract: We analyze the impact of purchasing alliances on product variety and profit sharing in a setting, in which capacity constrained retailers operate in separated markets and select their assortment in a set of differentiated products offered by heterogeneous suppliers (multinationals vs. local SMEs). Retailers may either have independent listing strategies or build a buying group, thereby committing to a joint listing strategy. This alliance may cover the whole product line (full buying group) or only the products of large suppliers (partial buying group). We show that a buying group may enhance the retailersâ€™ buyer power and reduce the overall product variety to the detriment of consumers. Our most striking result is that partial buying groups do not protect the small suppliers from being excluded or from bearing profit losses; they may even be more profitable for retailers than full buying groups.
+Classification-JEL: L13, L42, L81.
+Keywords: Vertical relations, buying group, purchasing alliance, buyer power, vertical foreclosure.
+Length: 65 pages
+Creation-Date: 2020-06-12
+Revision-Date: 
+Number: 2020-13
+File-URL: https://crest.science/RePEc/wpstorage/2020-13.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 983040 bytes
+Handle: RePEc:crs:wpaper:2020-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jean-Baptiste MICHAU
+Author-Email: jean-baptiste.michau@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique, France
+Title: Fiscal Policy under Secular Stagnation: An Optimal Pump Priming Strategy
+Abstract: This paper provides a new perspective on Â…scal policy. A permanent depression in aggregate demand results in multiple equilibria: a secular stagnation equilibrium characterized by a binding zero lower bound, low inÂ‡ation, and underemployment; and a neoclassical equilibrium where inÂ‡ation is suÂ¢ ciently high for the zero lower bound to be non-binding at the (very low) natural real interest rate, resulting in full employment. The optimal Â…scal policy under secular stagnation consists in moving the economy to the neoclassical equilibrium. This requires a temporary, but massive, amount of government spending to overheat the economy such as to raise the inÂ‡ation anchor. The lack of Â…scal space cannot prevent the government from pump priming the economy through Â…scal policy. It may in fact help spur inÂ‡ation. To keep a tight control over the price level, the government can Â…nance the stimulus through a sufficiently long maturity structure of government debt.
+Classification-JEL: E12, E62, E63, H63.
+Keywords: Fiscal policy, Liquidity trap, Ponzi scheme, Secular stagnation.
+Length: 57 pages
+Creation-Date: 2020-06-12
+Revision-Date: 
+Number: 2020-14
+File-URL: https://crest.science/RePEc/wpstorage/2020-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1011712 bytes
+Handle: RePEc:crs:wpaper:2020-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: BenoÃ®t SCHMUTZ
+Author-Email: benoit.schmutz@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique and CREST, France
+Author-Name: Modibo SIDIBÃ‰
+Author-Email: modibo.sidibe@duke.edu
+Author-Workplace-Name: Duke University, USA
+Author-Name: Ã‰lie VIDAL-NAQUET
+Author-Email: elie.vidal-naquet@univ-amu.fr
+Author-Workplace-Name: Aix-Marseille School of Economics, France
+Title: Why are Low-Skilled Workers less Mobile ? The role of Mobility Costs and Spatial Frictions
+Abstract: Workersâ€™ propensity to migrate to another local labor market varies a lot by occupation. We use the model developed by Schmutz and SidibÃ© (2019) to quantify the impact of mobility costs and search frictions on this mobility gap. We estimate the model on a matched employer-employee panel dataset describing labor market transitions within and between the 30 largest French cities for two groups at both ends of the occupational spectrum and find that: (i)mobility costs are very comparable in the two groups, so they are three times higher for blue-collar workers relative to their respective expected income; (ii)Depending on employment status, spatial frictions are between 1.5 and 3.5 times higher for blue-collar workers; (iii)Moving subsidies have little (and possibly negative) impact on the mobility gap, contrary to policies targeting spatial frictions.
+Classification-JEL: J61, J64, R12, R23.
+Keywords: mobility costs, spatial frictions, migration, local labor markets, occupation.
+Length: 23 pages
+Creation-Date: 2020-06-15
+Revision-Date: 
+Number: 2020-15
+File-URL: https://crest.science/RePEc/wpstorage/2020-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 385024 bytes
+Handle: RePEc:crs:wpaper:2020-15
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Bertrand GARBINTI
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: Banque de France and CREST 
+Author-Name: FrÃ©dÃ©rique SAVIGNAC
+Author-Email: frederique.savignac@banque-france.fr
+Author-Workplace-Name: Banque de France
+Title: Accounting for Intergenerational Wealth Mobility in France over the 20th Century: Method and Estimations
+Abstract: We propose a new and simple method to study intergenerational wealth correlation between
+two generations, which is easy to implement in wealth (and housing) surveys and aims at overcoming the strong data limitation faced in most of the countries. We show that the ownership of housing assets can be used to proxy for three wealth groups for all cohorts. Misclassification induces a low and downward bias in the estimate of the intergenerational correlation. Using France as an example, we estimate intergenerational wealth correlation for cohorts covering the 20th century and focusing on the wealth positions measured at the midlife cycle of both children and parents. First, we find increasing probabilities to belong to top wealth groups with the wealth of the parents. Moreover, these probabilities have increased over time for most of the top wealth groups. Second, the higher we move up along the children's wealth distribution, the larger the role of parental wealth: the persistence in the top 50% is 38% higher than under perfect mobility, and the deviations from perfect mobility are larger in higher top wealth groups. Third, about 50% to 60% of the intergenerational correlation is accounted for by a mix of direct intergenerational wealth transfers, fathers' occupation and children's education. Fourth, gifts and bequests explain a larger share of the link between parental wealth and the probability to belong to the top 10% compared to larger top wealth groups. We also find evidence of persistence of the effect of parental wealth over the life-cycle.
+Classification-JEL: 
+Keywords: 
+Length: 87 pages
+Creation-Date: 2020-06-25
+Revision-Date: 
+Number: 2020-16
+File-URL: https://crest.science/RePEc/wpstorage/2020-16.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2396160 bytes
+Handle: RePEc:crs:wpaper:2020-16
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marianne BLÃ‰HAUT
+Author-Email: marianne.blehaut@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Xavier D'HAULTFOEUILLE
+Author-Email: xavier.dhaultfoeuille@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: JÃ©rÃ©my L'HOUR
+Author-Email: jeremy.l.hour@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Alexandre B. TSYBAKOV
+Author-Email: alexandre.tsybakov@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Title: An alternative to synthetic control for models with many covariates under sparsity
+Abstract: The synthetic control method is a an econometric tool to evaluate causal effects when only one unit is treated. While initially aimed at evaluating the effect of large-scale macroeconomic changes with very few available control units, it has increasingly been used in place of more well-known microeconometric tools in a broad range of applications, but its properties in this context are unknown. This paper introduces an alternative to the synthetic control method, which is developed both in the usual asymptotic framework and in the high-dimensional scenario. We propose an estimator of average treatment effect that is doubly robust, consistent and asymptotically normal. It is also immunized against first-step selection mistakes. We illustrate these properties using Monte Carlo simulations and applications to both standard and potentially high-dimensional settings, and offer a comparison with the synthetic control method.
+Classification-JEL: 
+Keywords: treatment effect, synthetic control, covariate balancing, high-dimension.
+Length: 40 pages
+Creation-Date: 2020-05-26
+Revision-Date: 
+Number: 2020-17
+File-URL: https://crest.science/RePEc/wpstorage/2020-17.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 598016 bytes
+Handle: RePEc:crs:wpaper:2020-17
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: BenoÃ®t SCHMUTZ
+Author-Email: benoit.schmutz@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique and CREST
+Author-Name: GrÃ©gory VERDUGO
+Author-Email: gregory.verdugo@univ-evry.fr
+Author-Workplace-Name: UniversitÃ© Paris-Saclay
+Title: Do Politicians Shape the Electorate ? Evidence from French Municipalities
+Abstract: When public housing is managed at the local level, politicians might strategically influence admission policies to attract inhabitants more likely to vote for them. Using thirty years of municipal elections in France, we show that in cities where a left- instead of right-wing mayor has been elected, the share of immigrants in the population increases by 1p.p. within six years after the elections. Most of this increase reflects an increase in the share of non-European immigrants in municipal public housing. In cities initially endowed with more public housing, the effects are higher, more persistent, and associated with longer-lasting incumbent advantage.
+Classification-JEL: D72, H4, H7, R38
+Keywords: Immigration, Public Housing, Local Elections, Incumbency Advantage.
+Length: 56 pages
+Creation-Date: 2020-07-02
+Revision-Date: 2021-04-01
+Number: 2020-18
+File-URL: https://crest.science/RePEc/wpstorage/2020-18.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1820053 bytes
+Handle: RePEc:crs:wpaper:2020-18
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Olivier GOSSNER
+Author-Email: Olivier.gossner@cnrs.fr
+Author-Workplace-Name: CNRS CREST, Institut Polytechnique de Paris and Department of Mathematics, London School of Economics
+Author-Name: Jean-FranÃ§ois MERTENS
+Author-Email: 
+Author-Workplace-Name: CORE, UniversitÃ© Catholique de Louvain.
+Title: The Value of Information in Zero-Sum Games
+Abstract: We study the description and value of information in zero-sum games. We define a series of informational relations between information schemes, and show that informational equivalence classes are captured by canonical information structures. Moreover, two information schemes induce the same value in every game if and only if they are informationally equivalent.
+Classification-JEL: 
+Keywords:
+Length: 33 pages
+Creation-Date: 2020-07-06
+Revision-Date: 
+Number: 2020-19
+File-URL: https://crest.science/RePEc/wpstorage/2020-19.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 462848  bytes
+Handle: RePEc:crs:wpaper:2020-19
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Lionel WILNER
+Author-Email: lionel.wilner@insee.fr
+Author-Workplace-Name: INSEE-CREST
+Title: How do citizens perceive centralization reforms? Evidence from the merger of French regions
+Abstract: Using the 2016 merger of French regions as a natural experiment, this paper adopts a difference-in-difference identification strategy to recover its causal impact on individual subjective well-being. No depressing effect is found; life satisfaction has even increased in regions that were absorbed from both economic and political view points. The empirical evidence at stake suggests that local economic performance has enhanced in these regions, which includes a faster decline of the unemployment rate. In the context of a unitary state, economic gains have therefore outweighed cultural attachment to administrative regions.
+Classification-JEL: H75; I31
+Keywords: Merger of regions, natural experiment, difference-in-difference, subjective well-being, centralization
+Length: 54 pages
+Creation-Date: 2020-07-09
+Revision-Date: 2021-06-07
+Number: 2020-20
+File-URL: https://crest.science/RePEc/wpstorage/2020-20.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1512454 bytes
+Handle: RePEc:crs:wpaper:2020-20
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Julien Royer
+Author-Email: julien.royer@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, Institut Polytechnique de Paris
+Title: Conditional asymmetry in ARCH($\infty$) models
+Abstract: We consider an extension of ARCH($\infty$) models to account for conditional asymmetry in the presence of high persistence. After stating existence and stationarity conditions, this paper develops the statistical inference of such models and proves the consistency and asymptotic distribution of a Quasi Maximum Likelihood estimator. Some particular specifications are studied and tests for asymmetry and GARCH validity are derived. Finally we present an application on a set of equity indice store examine the preeminence of GARCH (1,1) specifications. We find strong evidences that the short memory feature of such models is not suitable for lightly traded assets.
+Classification-JEL: C22, C51, C58
+Keywords: ARCH($\infty$) models, conditional asymmetry, Quasi Maximum Likelihood Estimation
+Length: 69 pages
+Creation-Date: 2020-07-07
+Revision-Date: 
+Number: 2020-21
+File-URL: https://crest.science/RePEc/wpstorage/2020-21.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2297856 bytes
+Handle: RePEc:crs:wpaper:2020-21
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: David BENATIA
+Author-Email: david.benatia@ensae.fr
+Author-Workplace-Name: CREST (UMR 9194), ENSAE, Institut Polytechnique de Paris
+Title: Ring the Alarm! Electricity Markets, Renewables, and the Pandemic
+Abstract: The pandemic's impacts on European electricity markets have been enormous, especially in countries with abundant near-zero marginal cost of production like France. This article provides an in-depth quantitative study of the impacts of the crisis on the French electricity sector. During the lockdown episode, France has experienced unparalleled demand reductions (-12%) and energy price falls (-40%) resulting in revenue losses of 1.2 billion â‚¬ (-45%) for market participants. This paper argues that the observed market outcomes during the crisis are somehow indicative of outcomes in a future with abundant renewable power, where prices will fall in a more sustainable way.
+Classification-JEL: L94, Q02, Q41, Q47
+Keywords: Energy Transition, COVID-19, Demand, Electricity Markets
+Length: 54 pages
+Creation-Date: 2020-09-30
+Revision-Date: 2020-11-09
+Number: 2020-22
+File-URL: https://crest.science/RePEc/wpstorage/2020-22.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1253376 bytes
+Handle: RePEc:crs:wpaper:2020-22
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Mathilde POULHES
+Author-Email: 
+Author-Workplace-Name: CREST, SDES (Ministry of Housing), Insee and SciencesPo (Paris)
+Title: Housing Market Responses to Transfer Taxes: Evidence from a French Reform
+Abstract: This paper estimates the impact of the rise in the housing transfer tax (the rÃ©gime de droit commun) in France in 2014. It exploits both time and geographical discontinuities in the implementation of this reform that gave the right to local authorities to raise their housing transfer tax, an entitlement that most dÃ©partements have chosen to exercise. In the short term, I provide evidence that buyers anticipated the reform to avoid the additional tax burden. I then use an event-study design to examine whether there was any lock-in effect in the volume of dwelling sales. I show there is evidence of a long-term negative effect of the tax increase on the number of transactions, but only in markets where supply was high relative to demand. Finally, I find no effect on pre-tax sale prices, meaning that the burden of the transfer tax rests now on the buyer. My findings highlight the price rigidity of the French housing market and suggest that lowering housing transfer taxes could be used as a fiscal stimulus in the short term.
+Classification-JEL: 
+Keywords:
+Length: 37 pages
+Creation-Date: 2020-10-30
+Revision-Date: 
+Number: 2020-23
+File-URL: https://crest.science/RePEc/wpstorage/2020-23.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3522560 bytes
+Handle: RePEc:crs:wpaper:2020-23
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Antoine BOZIO
+Author-Email: antoine.bozio@ipp.eu
+Author-Workplace-Name: PSE, EHESS
+Author-Name: Bertrand GARBINTI
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-IP Paris, WIL
+Author-Name: Malka GUILLOT
+Author-Email: malka.guillot@ipp.eu
+Author-Workplace-Name: ETH ZÃ¼rich, IPP, WIL
+Author-Name: Jonathan GOUPILLE-LEBRET
+Author-Email: jonathan.goupille-lebret@ens-lyon.fr
+Author-Workplace-Name: Univ Lyon, CNRS, ENS de Lyon, GATE UMR 5824, F69342 Lyon, France
+Author-Name: Thomas PIKETTY
+Author-Email: piketty@psemail.eu
+Author-Workplace-Name: PSE, EHESS
+Title: Predistribution vs. Redistribution: Evidence from France and the U.S.
+Abstract: We construct series of post-tax income for France over the 1900-2018 period and compare them with U.S. series. We quantify the extent of redistribution and estimate the impact of redistribution vs pretax inequality on post-tax inequality. We obtain three major findings. First, redistribution has increased in both countries to reach similar levels today. Second, the long-run decline in post-tax inequality in France is due mostly to the fall in pretax inequality. Third, the relative lower post-tax inequality in France is entirely explained by differences in pretax inequality. This suggests that more attention should be paid to policies affecting pretax inequality.
+Classification-JEL: D3, H2, H3, H5
+Keywords: inequality, redistribution, predistribution, taxes, transfers
+Length: 90 pages
+Creation-Date: 2020-10-29
+Number: 2020-24
+File-URL: https://crest.science/RePEc/wpstorage/2020-24.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 8853233 bytes
+Handle: RePEc:crs:wpaper:2020-24
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jacques MAIRESSE
+Author-Email: mairesse@ensae.fr
+Author-Workplace-Name: CREST ENSAE (France); UNU-MERIT, Maastricht University (Netherlands); EHESS (France); NBER (USA)
+Author-Name: Michele PEZZONI
+Author-Email: michele.pezzoni@unice.fr
+Author-Workplace-Name: GREDEG, CNRS, UniversitÃ© CÃ´te dâ€™Azur (France); OST, HCERES, (France); ICRIOS, Bocconi University (Italy)
+Author-Name: Fabiana VISENTIN
+Author-Email: visentin@merit.unu.edu
+Author-Workplace-Name: UNU-MERIT, Maastricht University (Netherlands)
+Title: Does Gender Matter for Promotion in Science? Evidence from Physicists in France
+Abstract: In this study, we investigate what are the factors of the promotion of female and male scientists at the French Institute of Physics (INP) at CNRS, one of the largest European public research organizations. We construct a long panel of INP physicists combining various data sources on their research activities and career. Using event history analysis, we find that female and male physicists have the same rate of promotion from junior to senior positions when controlling for research productivity and a variety of other promotion factors. Our results also suggest that promotion factors such as family characteristics, mentoring, professional network, research responsibilities have different impacts on female and male researchers.
+Classification-JEL: I23, J16
+Keywords: Gender disparity, Promotion, Research productivity, Family characteristics, Research Responsibilities, Mentoring activities, Panel Data, Event history analysis.
+Length: 55 pages
+Creation-Date: 2020-11-03
+Revision-Date: 
+Number: 2020-25
+File-URL: https://crest.science/RePEc/wpstorage/2020-25.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 720896 bytes
+Handle: RePEc:crs:wpaper:2020-25
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gilbert CETTE
+Author-Email: gilbert.cette@banque-france.fr
+Author-Workplace-Name: Banque de France (France) and UniversitÃ© d'Aix-Marseille
+Author-Name: Jimmy LOPEZ
+Author-Email: jimmy.lopez@u-bourgogne.fr
+Author-Workplace-Name: LEDI, UniversitÃ© de Bourgogne-Franche-ComtÃ© (France) and Banque de France (France)
+Title: Economic Adjustment during the Great Recession: The Role of Managerial Quality
+Author-Name: Jacques MAIRESSE
+Author-Email: mairesse@ensae.fr
+Author-Workplace-Name: CREST ENSAE (France); UNU-MERIT, Maastricht University (Netherlands); EHESS (France); NBER (USA)
+Author-Name: Giuseppe NICOLETTI
+Author-Email: Giuseppe.nicoletti@oecd.org
+Author-Workplace-Name: Economics Department, OECD (France)
+Title: Economic Adjustment during the Great Recession: The Role of Managerial Quality
+Abstract: This study investigates empirically how managerial practices have affected macroeconomic adjustment during the Great Recession after the 2008 economic crisis. We start by constructing a country*industry balanced panel data over the 2007-2015 period for eighteen industries in ten OECD countries, and complementing it by two indicators: an indicator of management quality at the country level based on the managerial practices categorical scores at firm level from Bloom et al. (2012); and an indicator at the industry level for the shocks stemming from the 2008 economic crisis. We then rely on the local projection method pioneered by JordÃ  (2005) to estimate the direct impacts of country management quality indicators and industry economic shocks as well as their joint impacts, on five variables of interest: value-added, employment, labor productivity, wage per employee and labor share during the Great Recession. We find that, in countries where management quality is higher, production and employment are more resilient during the Great Recession, with less production losses and employment damages, no effects on productivity, wage moderation and a slight increase in the labor shares. It appears, moreover, that this resilience is increasing with the size of industry shocks.
+Classification-JEL: E24, M11, M54
+Keywords: Economic adjustment, Employment, Wage, Management quality, Great Recession, Local projection cross-country analysis, Dynamic modelling.
+Length: 30 pages
+Creation-Date: 2020-11-03
+Revision-Date: 
+Number: 2020-26
+File-URL: https://crest.science/RePEc/wpstorage/2020-26.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1167360 bytes
+Handle: RePEc:crs:wpaper:2020-26
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pauline GIVORD
+Author-Email: pauline.givord@gmail.com
+Author-Workplace-Name: INSEE-CREST-LIEPP
+Title: How age at entry at school affects future educational and socio-emotional outcomes: evidence from PISA
+Abstract: This study provides new empirical evidences of birthday effects over a range of educational and socio-emotional outcomes. It relies on data from the recent cycles of the Program for International School Assessment (PISA), for 6 European countries. The age at entry has a significant and sizeable impact on cognitive outcomes as measured in PISA for 15-year-old students. The magnitude of the birthday effects on no cognitive dimensions varies, but overall the results suggest that those students who enter school relatively young have a more negative relationships at school with their teachers and peers. These students have also lower intrinsic motivation and self-esteem, and have less more ambitious educational expectation than their peers who entered school older.
+Classification-JEL: 
+Keywords: Birthday effects, PISA, Instrumental Variables, socio-emotional outcomes.
+Length: 32 pages
+Creation-Date: 2020-11-10
+Revision-Date: 
+Number: 2020-27
+File-URL: https://crest.science/RePEc/wpstorage/2020-27.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 520192 bytes
+Handle: RePEc:crs:wpaper:2020-27
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: FrÃ©dÃ©ric BEC
+Author-Email: 
+Author-Workplace-Name: THEMA, CY Cergy Paris UniversitÃ© and CREST, Paris.
+Author-Name: Alain GUAY
+Author-Email: 
+Author-Workplace-Name: UniversitÃ© du QuÃ©bec Ã  MontrÃ©al and Chaire en macroÃ©conomie et prÃ©visions ESG-UQAM.
+Title: A simple unit root test consistent against any stationary alternative
+Abstract: This paper proposes t-like unit root tests which are consistent against any stationary alternatives, nonlinear or noncausal ones included. It departs from existing tests in that it uses an unbounded grid set including all possible values taken by the series. In our setup, thanks to the very simple nonlinear stationary alternative specification and the particular choice of the thresholds set, the proposed unit root test contains the standard ADF test as a special case. This, in turn, yields a sufficient condition for consistency against any ergodic stationary alternative. From a Monte-Carlo study, it turns out that the power of our unbounded non adaptive tests, in their average and exponential versions, outperforms existing bounded tests, either adaptive or not. This is illustrated by an application to interest rate spread data.
+Classification-JEL: C12, C22, C32, E43.
+Keywords: Unit root test, Threshold autoregressive model, Interest rate spread.
+Length: 18 pages
+Creation-Date: 2020-11-30
+Revision-Date: 
+Number: 2020-28
+File-URL: https://crest.science/RePEc/wpstorage/2020-28.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 352256 bytes
+Handle: RePEc:crs:wpaper:2020-28
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Olivier GOSSNER
+Author-Email: olivier.gossner@cnrs.fr
+Author-Workplace-Name: CNRS â€“ CREST, Institut Polytechnique de Paris and Department of Mathematics, London School of Economics.
+Title: The Robustness of Incomplete Penal Codes in Repeated Interactions.
+Abstract: We study the robustness of equilibria with regards to small payoff perturbations of the dynamic game. We show that complete penal codes, that specify playersâ€™ strategies after every history, have only limited robustness. We define incomplete penal codes as partial descriptions of equilibrium strategies and introduce a notion of robustness for incomplete penal codes. We prove a Folk Theorem in robust incomplete codes that generates a Folk Theorem in a class of stochastic games.
+Classification-JEL: 
+Keywords: Repeated games, stochastic games, Folk Theorem, robust equilibrium.
+Length: 38 pages
+Creation-Date: 2020-12-09
+Revision-Date: 
+Number: 2020-29
+File-URL: https://crest.science/RePEc/wpstorage/2020-29.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 266760 bytes
+Handle: RePEc:crs:wpaper:2020-29
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Anthony EDO
+Author-Email: anthony.edo@cepii.fr
+Author-Workplace-Name: CEPII.
+Author-Name: Jacques MELITZ
+Author-Email: j.melitz@hw.ac.uk
+Author-Workplace-Name: CREST, CEPII and Heriot-Watt University.
+Title: Wealth and Shifting Demand Pressures on the Price Level in England After the Black Death.
+Abstract: The scale of the rise in personal wealth following the Black Death calls the life-cycle hypothesis of consumption into consideration. This paper shows for the first time that the wealth effect of the Black Death on the price level continued in England for generations, up to 1450. Indeed, in absence of consideration of the wealth effect, other influences on the price level do not even appear in the econometric analysis. The separate roles of coinage, population, trade, wages and annual number of days worked for wages all also receive attention and new results follow for adjustment in the labor market.
+Classification-JEL: N13, J11, F33, J46.
+Keywords: Black Death, fourteenth-century England, price level, Great Famine.
+Length: 35 pages
+Creation-Date: 2020-12-09
+Revision-Date: 
+Number: 2020-30
+File-URL: https://crest.science/RePEc/wpstorage/2020-30.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 337755 bytes
+Handle: RePEc:crs:wpaper:2020-30
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Sean ELLIOTT
+Author-Email: sean.elliott@mail.utoronto.ca
+Author-Workplace-Name: University of Toronto.
+Author-Name: Christian GOURIEROUX
+Author-Email: gouriero@ensae.fr
+Author-Workplace-Name: University of Toronto, Toulouse School of Economics, and CREST.
+Title: Uncertainty on the Reproduction Ratio in the SIR Model.
+Abstract: The aim of this paper is to understand the extreme variability on the estimated reproduction ratio R0 observed in practice. For expository purpose we consider a discrete time stochastic version of the Susceptible-Infected-Recovered (SIR) model, and introduce different approximate maximum likelihood (AML) estimators of R0. We carefully discuss the properties of these estimators and illustrate by a Monte-Carlo study the width of confidence intervals on R0.
+Classification-JEL: 
+Keywords: SIR Model, Reproduction Ratio, COVID-19, Approximate Maximum Likelihood, EpiEstim, Final Size.
+Length: 54 pages
+Creation-Date: 2020-12-09
+Revision-Date: 
+Number: 2020-31
+File-URL: https://crest.science/RePEc/wpstorage/2020-31.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1497198 bytes
+Handle: RePEc:crs:wpaper:2020-31
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: LÃ©a BOU SLEIMAN
+Author-Email: lea.bousleiman@ensae.fr
+Author-Workplace-Name: CREST, Polytechnique.
+Author-Name: Germain GAUTHIER
+Author-Email: germain.gauthier@polytechnique.edu
+Author-Workplace-Name: CREST, Polytechnique.
+Title: COVID-19: Reduced forms have gone viral, but what do they tell us?.
+Abstract: This paper discusses mitigation policy evaluation in the context of a pandemic. We take the SIRD model as a benchmark for epidemic dynamics and describe the theoretical implications of these dynamics for reduced form estimation. We show that, without additional theoretical structure, agnostic reduced form estimations that have been used in the literature are subject to an omitted variable bias, which in turn affects both the identification of treatment effects and counterfactual analysis.
+Classification-JEL: 
+Keywords: 
+Length: 25 pages
+Creation-Date: 2020-12-16
+Revision-Date: 2021-01-18
+Number: 2020-32
+File-URL: https://crest.science/RePEc/wpstorage/2020-32.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1279771 bytes
+Handle: RePEc:crs:wpaper:2020-32

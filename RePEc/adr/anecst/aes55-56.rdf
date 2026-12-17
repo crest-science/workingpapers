@@ -1,0 +1,244 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrick Sevestre
+Title: 1977-1997 Changements et continuités en économétrie des données de panel / 1977-1997 Changes and Continuities in Panel Data Econometrics
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:1-25
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 1-25
+File-URL: http://www.jstor.org/stable/20076190
+File-Format: text/html
+Abstract: Il y a un peu plus de 20 ans paraissait le numéro 30-31 d'Annales de l'Insee consacré à l'économétrie des données de panel. Ce numéro, dont plusieurs articles font encore référence, reprenait l'ensemble des contributions présen-tées à la conférence organisée à l'Insee en août 1977 par Pascal MAZ0DIER, Jacques MAIRESSE et Alain TROGNON. Une dizaine d'années plus tard, une autre conférence fut organisée, sur le même thème, à l'Université Paris XII - Val-de-Marne, à l'initiative des chercheurs de l'ERUDITE. Si celle-ci n'attira pas une participation aussi prestigieuse ni aussi nombreuse que la conférence de 1977, elle inaugura toutefois une série qui se poursuit aujour-d'hui et qui, grâce à l'aide de Pietro BALESTRA, Badi BALTAGI, Jacques MAIRESSE et Alain TROGNON entre autres, est passée du statut de « Journées d'étude » à celui de « Conférence internationale » et a pris place parmi les lieux de rencontre privilégiés des spécialistes du domaine.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jacques Mairesse
+Author-Name: Bronwyn H. Hall
+Author-Name: Benoît Mulkay
+Title: Firm-Level Investment in France and the United States: An Exploration of What We Have Learned in Twenty Years
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:27-67
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 27-67
+File-URL: http://www.jstor.org/stable/20076191
+File-Format: text/html
+Abstract: Our two related goals in this paper are the following: Firstly and mainly, we want to examine the effects of major changes in modelling strategy and econometric methodology, over the past twenty years, on estimation of firm-level investment equations using panel data. Secondly, we try to assess whether the differences in the estimated investment equations, as between recent years and ten to twenty years ago in the French and U.S. Manufacturing industries, are 'real' and economically meaningful. Thus our paper consists of a series of comparisons: a simple accelerator-profit specification versus one with error correction, traditional between- and within-firm estimation versus GMM estimation, the investment behavior of French firms versus that of U.S. firms, and investment behavior in recent years versus ten to twenty years ago. Although the important econometric advances of the past twenty years have been far from being as successful as we had hoped for, we do find some significant improvement in the specification, estimation and interpretation of firm investment equations; we also find some real changes in the investment behavior of French and U.S. firms during these twenty years.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Nicolas Cote-Colisson
+Author-Name: François Legendre
+Title: Capital-Labor Substitution Heterogeneity with Endogenous Switching Regression
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:69-96
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 69-96
+File-URL: http://www.jstor.org/stable/20076192
+File-Format: text/html
+Abstract: The aim of this paper is to show that it would be easier, for firms, to substitute capital for low skilled labor than to substitute capital for high skilled labor. To test this conjecture, we use panel data spanned from 1980 to 1987 on nearly 800 French manufacturing firms. We first propose a semi-reduced form obtained conditionally to a specific price setting rule as, at the micro level, the selling price is not observed. We next argue for estimating a system of two equations as the production function alone is not the best way to reveal the elasticity of substitution in production. Our system can be interpreted as the following recursive firms' behavior. On the one hand, firms choose the optimal capital per worker level; on the other hand, the optimal production and price levels. We also can capture the between-firms heterogeneity by means of individualizing a deep production function parameter. Finally, we propose to trace heterogeneity in elasticity of substitution by considering the presence of two groups of firms. The first group includes the low elasticity of substitution firms; the second group includes the high elasticity of substitution firms. We develop a switching regression model to carry out firms classification, by endogenous selection. Eventually, we find that the average skills of the work force is a factor which contributes to accounting for the probability that a firm belongs in either one group or another. This paper then gives a (soft) evidence to support the French current policy to subsidize the "low wages jobs".
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Michael Lechner
+Title: The Effects of Enterprise-Related Training in East Germany on Individual Employment and Earnings
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:97-128
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 97-128
+File-URL: http://www.jstor.org/stable/20076193
+File-Format: text/html
+Abstract: The paper studies the returns from enterprise-related continuous vocational training on individual earnings, unemployment probabilities, and other labour market indicators in East Germany after unification. It attempts to solve the intrinsic identification problem of such evaluation problems nonparametrically by using restrictions "produced" by unification as well as by using very informative panel data (GSOEP, 1990-1994). The estimation is performed with nonparametric methods taking account of the panel structure. The results suggest that there are no effects with respect to employment and unemployment probabilities, but that there are large and positive earnings effects.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Robert Moffitt
+Author-Name: John Fitzgerald
+Author-Name: Peter Gottschalk
+Title: Sample Attrition in Panel Data: The Role of Selection on Observables
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:129-152
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 129-152
+File-URL: http://www.jstor.org/stable/20076194
+File-Format: text/html
+Abstract: The traditional formulation of the attrition problem in econometrics treats it as a special case of the partial-population section bias model in which selection (attrition) is based on model unobservables. This paper considers instead the treatment of attrition as a special case of selection on observables. The analysis compares and contrasts the identification assumptions and estimation procedures for this case with those of the usual case of selection on unobservables. Selection on observables case has rarely been considered in the econometric literature on the problem and hence the framing of the problem in these terms, as presented here, is apparently new. The selection on observables problem is made nontrivial by the assumption that selection occurs on endogenous observables; leading examples are lagged dependent variables from earlier periods in the panel. Among other things, it is shown in the paper that (i) weighted least squares using estimated attrition equations to construct the weights is one method of consistent estimation in thise case; (ii) simply conditioning on the observables does not, by itself, generate consistent estimates; and (iii) that the model is closely related to the choice-based sampling model.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: María Engracia Rochina-Barrachina
+Title: A New Estimator for Panel Data Sample Selection Models
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:153-181
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 153-181
+File-URL: http://www.jstor.org/stable/20076195
+File-Format: text/html
+Abstract: In this paper we are concerned with the estimation of a panel data sample selection model where both the selection and the regression equation contain individual effects allowed to be correlated with the observable variables. In this direction, some estimation techniques have been recently developed. We propose a new method for correcting for sample selection bias. Our estimation procedure is an extension of the familiar two-step sample selection technique to the case where one correlated selection rule in two different time periods generates the sample. Some non-parametric components are allowed. The finite sample properties of the estimator are investigated by Monte Carlo simulation experiments.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Lee A. Lillard
+Title: Job Turnover Heterogeneity and Person-Job-Specific Time-Series Wages
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:183-210
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 183-210
+File-URL: http://www.jstor.org/stable/20076196
+File-Format: text/html
+Abstract: This paper introduces and tests for the endogeneity of job tenure and number of jobs in the wage equation using panel data uniquely suited for that purpose -- the National Longitudinal Survey of Youth (NLSY). The model is multi-level in that there is wage dynamics -- random intercept, random growth path and autocorrelated transitory variation -- at the person-career level and at the job-specific level. The NLSY wage data is unique in that wage values are associated with a specific job (employer) and thus can be used to form a (monthly) time series of job-specific wages. The resulting job-specific time series of wages includes a variable number of unequally spaced points in time and has more missing values than complete data points from beginning to end. The multiple job-specific time series for a person may overlap in time so that the person-specific time series may include multiple wages at any given survey date. The data is also unique in that the begin and end dates of all jobs are available over the person's career so that precise measures of number of jobs and of months of work experience and tenure on the job may be constructed as of the date of each reported wage value. This data also allows the modeling of job turnover and job duration in continuous time jointly with the wage time series for that job. The model is designed to test the exogeneity of number of jobs held and of job tenure in the wage equation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Gary Chamberlain
+Author-Name: Keisuke Hirano
+Title: Predictive Distributions based on Longitudinal Earnings Data
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:211-242
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 211-242
+File-URL: http://www.jstor.org/stable/20076197
+File-Format: text/html
+Abstract: Consider an individual trying to forecast his future earnings, in order to guide savings and other decisions. We envision an individual seeking advice from a financial planner. The individual provides data on his earnings history and on various personal characteristics such as age and education. The planner has access to longitudinal data sets that provide data on earnings histories and personal characteristics for samples of individuals. We devise optimal ways to combine the individual's information with the survey data in order to provide the individual with a conditional distribution for his future earnings. We work with data from the Panel Study of Income Dynamics, and our main modification of previous models is to allow for heterogeneity in volatility. This has important consequences, in that the spread of the predictive distribution becomes sensitive to the variability in the earnings history.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jason Abrevaya
+Author-Name: Jerry A. Hausman
+Title: Semiparametric Estimation with Mismeasured Dependent Variables: An Application to Duration Models for Unemployment Spells
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:243-275
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 243-275
+File-URL: http://www.jstor.org/stable/20076198
+File-Format: text/html
+Abstract: This paper considers mismeasurement of the dependent variable in a general linear index model, which includes qualitative choice models, proportional and additive hazard models, and censored models as special cases. The monotone rank estimator of Cavanagh and Sherman [1998] is shown to be consistent in the presence of any mismeasurement process that obeys a simple stochastic-dominance condition. The emphasis is on measurement error which is independent of the covariates, but extensions to covariate-dependent measurement error are also discussed. We consider the proportional hazard duration model in detail and apply the estimator to mismeasured unemployment duration data from the Survey of Income and Program Participation (SIPP).
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Badi H. Baltagi
+Title: Specification Tests in Panel Data Models Using Artificial Regressions
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:277-297
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 277-297
+File-URL: http://www.jstor.org/stable/20076199
+File-Format: text/html
+Abstract: This paper surveys some applications of artificial regressions including the Gauss-Newton, Double-Length and Binary Response Model regressions as testing tools for panel data models. In addition, several other artificial regression tests are reviewed including Hausman's [1978] specification test, Chamberlain's [1982] omnibus goodness-of-fit test and Wooldridge's [1995] simple variable addition tests for selection bias. The important point to emphasize is that in many cases these artificial regressions provide the easiest way to compute specification tests, and in most cases provide a reasonably easy way to do so.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Clive W. J. Granger
+Author-Name: Namwon Hyung
+Title: Spurious Stochastics in a Short Time-Series Panel Data
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:299-315
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 299-315
+File-URL: http://www.jstor.org/stable/20076200
+File-Format: text/html
+Abstract: This paper analyzes the effects of individual-specific size factors in a dynamic panel regression model. Theory and simulation show that an individual-specific size factor, with a fat-tailed distribution or a time-varying property, may cause spurious stochastics. If a pair of panel variables depends on size in some way, then they appear to find a strong relationship, if the size variable is not used in the regression, even if the variables are otherwise independent. Moreover, forecasts based on models that have omitted size-factors are affected seriously by the property of the size-factors. A pooling regression with very short time-series appears to fit well in sample, but forecasts poorly out-of-sample if the neglected individual-specific size-factor has a fat-tailed distribution.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Costas Meghir
+Author-Name: Frank Windmeijer
+Title: Moment Conditions for Dynamic Panel Data Models with Multiplicative Individual Effects in the Conditional Variance
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:317-330
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 317-330
+File-URL: http://www.jstor.org/stable/20076201
+File-Format: text/html
+Abstract: Moment conditions are derived for dynamic linear panel data models with linear individual specific effects in the mean and multiplicative individual effects in the conditional ARCH type variance function. The relation and correlation between the linear and multiplicative effects are unrestrained. Moment conditions are derived for non-autocorrelated error processes, MA(q) processes, and for models that allow for time varying parameters on both the linear mean effects and multiplicative variance effects. The small sample performance of a GMM estimator is investigated in a Monte Carlo simulation study.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Tom J. Wansbeek
+Author-Name: Thijs Knaap
+Title: Estimating a Dynamic Panel Data Model with Heterogenous Trends
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:331-349
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 331-349
+File-URL: http://www.jstor.org/stable/20076202
+File-Format: text/html
+Abstract: This paper is concerned with the estimation of a dynamic panel data model with individual fixed effects and a linear trend term with heterogenous coefficients. We expand the available methods for the standard dynamic panel data model to this case, and discuss modified OLS, IV and GMM methods. We hint at the potential of LIML estimation to reduce small sample bias. Although the methods pertain to a more complex model than the standard dynamic model, the simplicity of the various approaches can also be brought to bear on the standard model.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Rodolfo Cermeño
+Title: Median-Unbiased Estimation in Fixed-Effects Dynamic Panels
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:351-368
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 351-368
+File-URL: http://www.jstor.org/stable/20076203
+File-Format: text/html
+Abstract: This paper extends Andrews' [1993] median-unbiased estimation for autoregressive/unit root time series to panel data dynamic fixed effects models. It is shown that median-unbiased estimation applies straightforwardly to models that include linear time trends as well as to those including more general time specific effects. Using Monte Carlo simulations, median-unbiased LSDV estimators are computed and found to be robust to groupwise heteroskedastic and cross-sectionally correlated disturbances. The behavior of these estimators in the presence of exogenous regressors as well as AR parameter heterogeneity is also evaluated in this paper. As an application, these estimators are used to evaluate conditional convergence in the cases of 48 USA states, 13 OECD countries, and two wider samples from Summers and Heston's Penn World Tables, with 57 and 100 countries. It is found that median-unbiased estimates support conditional convergence only among USA states and OECD countries.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marc Nerlove
+Title: Likelihood Inference for Dynamic Panel Models
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:369-410
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 369-410
+File-URL: http://www.jstor.org/stable/20076204
+File-Format: text/html
+Abstract: The likehood principle is applied to the problem of inference in dynamic panel models. The prin ciple states that the likelihood function contains "... all the information which the data provide concerning the relative merits of..." alternative parametric hypotheses. The usual asymptotic theory of maximum likelihood is based on a qua dratic approximation to the likelihood function in the nearby neighborhood of a local maximum of the function. One needs to look at the entire function more broadly in order to ascertain the true significance of the data for the hypo theses under consideration, not only because of the possibilities of multiple local maxima and boundary solutions, but also because the data are typically differentially informative with respect to different regions of the parameter space. In order to handle cases in which the likelihood function depends on more than two parameters, the devices of "concentrating" and of "slicing" or sectioning the function in the direction of a hyperplane or surface reflecting the varia tion of all but two of the parameters are introduced. The likelihood functions for two basic dynamic panel models: (1) a model involving individual-specific effects which reflect the influence of latent time-persistent variables; (2) a model involving individual-specific time trends which reflect the nonstationarity introduced by trending latent variables, are derived. The methods are applied to the analysis of cross-country economic growth. The findings demonstrate the power and feasibility of general methods of likelihood inference, especially to reveal problems of inference and areas of ignorance.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Guillaume Gaulier
+Author-Name: Christophe Hurlin
+Author-Name: Philippe Jean-Pierre
+Title: Testing Convergence: A Panel Data Approach
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:411-427
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 411-427
+File-URL: http://www.jstor.org/stable/20076205
+File-Format: text/html
+Abstract: This paper briefly presents new empirical tests of the convergence hypothesis based on panel data. We apply a modified Evans and Karras [1996] testing procedure to three samples (Europe, OECD and World). We propose a nested tests procedure to characterize various convergence processes: absolute or conditional, with or without a common speed of convergence. In the conditional convergence context, we are particularly concerned with the information included in individual effects. We find evidence supporting the existence of an absolute and common convergence process for per capita GDP in the European Union sample (1960-1990). As concerns the OECD sample, structural disparities imply only a conditional convergence process occurring at country-specific speeds. For our World sample (86 countries) there is no convergence process at all. For OECD countries, a first study of fixed effects is proposed. It shows that only the private and public investment ratios are significantly linked to those unobservable structural disparities.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: G. S. Maddala
+Title: On the Use of Panel Data Methods with Cross-Country Data
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:429-448
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 429-448
+File-URL: http://www.jstor.org/stable/20076206
+File-Format: text/html
+Abstract: The recent work on cross-country regressions can be compared to looking at "a black cat in a dark room". Whether or not all this work has accomplished anything on the substantive economic issues is a moot question. But the search for "a black cat" has led to some progress on the econometric front. The purpose of this paper is to comment on this progress. We discuss the problems with the use of cross-country panel data in the context of two problems: The analysis of economic growth and that of the purchasing power parity (PPP) theory.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrick T. Hultberg
+Author-Name: M. Ishaq Nadiri
+Author-Name: Robin C. Sickles
+Title: An International Comparison of Technology Adoption and Efficiency: A Dynamic Panel Model
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:449-474
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 449-474
+File-URL: http://www.jstor.org/stable/20076207
+File-Format: text/html
+Abstract: We propose a dynamic model that estends the neoclassical growth model by including technology diffusion and possible inefficiency caused by institutional rigidities. We use alternative panel data methods to estimate the model for three regions: Europe, Latin America and East Asia. Our results strongly indicate that the technology gap to the leader nation is a significant source of growth, but that regions differ in their absorption capability. In addition, countries show large heterogeneity. When combining the country-specific effects with regional absorption capabilities, we obtain robust "efficiency" results for each country. The estimated efficiency levels are consistent with common beliefs and significantly explained by institutional variables such as bureaucratic efficiency and political and civil rights.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Yair Mundlak
+Author-Name: Donald F. Larson
+Author-Name: Rita Butzer
+Title: Rethinking Within and Between Regressions: The Case of Agricultural Production Functions
+Handle: RePEc:adr:anecst:y:1999:i:55-56:p:475-501
+Journal: Annals Of Economics and Statistics
+Year: 1999
+Issue: 55-56
+Pages: 475-501
+File-URL: http://www.jstor.org/stable/20076208
+File-Format: text/html
+Abstract: The canonical form of regressions estimated with panel data consists of within-unit-time, between-unit and between-time regressions. These components represent different outcomes of the underlying economic processes. This is demonstrated in the paper by presenting results for the cross-country agricultural production function where the choice of inputs is convoluted with the choice of techniques. The results shed new light on resource productivity in agriculture and its relationship with the implemented technology.
+

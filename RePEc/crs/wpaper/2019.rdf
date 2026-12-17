@@ -1,0 +1,504 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Benjamin Poignard
+Author-Email: poignard@sigmath.es.osakau.ac.jp
+Author-Workplace-Name: Osaka University, Graduate School of Engineering Science.
+Author-Name: Jean-David Fermanian
+Author-Email: jean-david.fermanian@ensae.fr
+Author-Workplace-Name: CREST; ENSAE.
+Title: The finite sample properties of Sparse M-estimators with Pseudo-Observations
+Abstract: We provide finite sample properties of general regularized statistical criteria in the presence of pseudo-observations. Under the restricted strong convexity assump-tion of the unpenalized loss function and regularity conditions on the penalty, we derive non-asymptotic error bounds on the regularized M-estimator that hold with high probability. This penalized framework with pseudo-observations is then ap-plied to the M-estimation of some usual copula-based models. These theoretical results are supported by an empirical study.
+Keywords: Non-convex regularizer; copulas; pseudo-observations; statistical consis-tency; exponential bounds.
+Length: 38 pages
+Creation-Date: 2019-01-04
+Number: 2019-01
+File-URL: https://crest.science/RePEc/wpstorage/2019-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 389209 bytes
+Handle: RePEc:crs:wpaper:2019-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Gouriéroux
+Author-Email: Christian.Gourieroux@ensae.fr
+Author-Workplace-Name: CREST; University of Toronto; Toulouse School of Economics.
+Author-Name: Yang Lu
+Author-Email: luyang000278@gmail.com
+Author-Workplace-Name: University of Paris 13
+Title: Non-causal Affine Processes with Applications to Derivative Pricing
+Abstract: Linear factor models, where the factors are affine processes, play a key role in Finance, since they allow for quasi-closed form expressions of the term structure of risks. We introduce the class of noncausal affine linear factor models by considering factors that are affine in reverse time. These models are especially relevant for pricing sequences of speculative bubbles. We show that they feature much more complicated non affine dynamics in calendar time, while still providing (quasi) closed form term structures and derivative pricing formulas. The framework is illustrated with zero-coupon bond and European call option pricing examples.
+Keywords: Derivative Pricing, Term Structure, Affine Process, Noncausal Process, Speculative Bubble, Reverse Time.
+Length: 46 pages
+Creation-Date: 2019-01-01
+Number: 2019-02
+File-URL: https://crest.science/RePEc/wpstorage/2019-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 496260 bytes
+Handle: RePEc:crs:wpaper:2019-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre Pora
+Author-Email: pierre.pora@insee.fr
+Author-Workplace-Name: CREST; INSEE.
+Author-Name: Lionel Wilner
+Author-Email: lionel.wilner@ensae.fr
+Author-Workplace-Name: CREST; INSEE.
+Title: Decomposition of Labor Earnings Growth: Recovering Gaussianity?
+Abstract: Recent works have concluded to non-Gaussian features of labor earnings growth. We argue in this paper that it is mainly due to working hours'volatility. Using the non-parametric approach developed by Guvenen et al. (2016), we find on French data that labor earnings changes exhibit strong asymmetry as well as high peakedness. However, after decomposing labor earnings growth into wage and working time growth, the log-normality of hourly wages remains a quite plausible assumption since deviations from Gaussianity stem mainly from working time changes. The joint dynamics of hourly wages and working time help explain those deviations which relate most likely to labor supply decisions at the extensive margin.
+Classification-JEL: E24, J22, J31
+Keywords: Labor earnings growth; non-Gaussian distributions; skewness; kurtosis.
+Length: 44 pages
+Creation-Date: 2019-02-15
+Number: 2019-03
+File-URL: https://crest.science/RePEc/wpstorage/2019-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2680761 bytes
+Handle: RePEc:crs:wpaper:2019-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurent Ferrara
+Author-Email: laurent.ferrara@banque-france.fr
+Author-Workplace-Name: Banque de France
+Author-Name: Anna Simoni
+Author-Email: simoni.anna@gmail.com
+Author-Workplace-Name: CREST; CNRS.
+Title: When are Google data useful to nowcast GDP? An approach via pre-selection and shrinkage
+Abstract: Nowcasting GDP growth is extremely useful for policy-makers to assess macroe-conomic conditions in real-time. In this paper, we aim at nowcasting euro area GDP with a large database of Google search data. Our objective is to check whether this specific type of information can be useful to increase GDP nowcasting accuracy, and when, once we control for official variables. In this respect, we estimate shrunk bridge regressions that integrate Google data optimally screened through a targeting method, and we empirically show that this approach provides some gain in pseudo-real-time nowcasting of euro area GDP quarterly growth. Especially, we get that Google data bring useful information for GDP nowcasting for the four first weeks of the quarter when macroeconomic information is lacking. However, as soon as official data become available, their relative nowcasting power vanishes. In addition, a true real-time anal-ysis confirms that Google data constitute a reliable alternative when official data are lacking.
+Keywords: Nowcasting, Big data, Google search data, Sure Independence Screening, Ridge Regularization.
+Length: 29 pages
+Creation-Date: 2019-02-21
+Number: 2019-04
+File-URL: https://crest.science/RePEc/wpstorage/2019-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 813655 bytes
+Handle: RePEc:crs:wpaper:2019-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pauline Barraud de Lagerie
+Author-Email: pauline.barrauddelagerie@dauphine.psl.eu
+Author-Workplace-Name: Université Paris-Dauphine, PSL, IRISSO.
+Author-Name: Julien Gros
+Author-Email: julien.gros@ensae.fr
+Author-Workplace-Name: CNRS, LEST, chercheur associé au CREST.
+Author-Name: Luc Sigalo Santos
+Author-Email: luc.sigalo-santos@univ-amu.fr
+Author-Workplace-Name: Université Aix-Marseille, LEST.
+Title: Emportés par la foule Pourquoi l’estimation de 250 000 micro-travailleurs en France est exagérée
+Abstract: Plusieurs articles de presse ont récemment mobilisé l’étude d’une équipe de chercheurs, pour avancer le chiffre de 250 000 micro-travailleurs réalisant des tâches sur les plateformes numériques en France. À la lecture de cette étude et d’après notre propre enquête, ce chiffre paraît exagérer l’ampleur du phénomène. Il nous semble important de revenir dessus pour éviter qu’il ne nuise à la compréhension du problème et à sa bonne prise en charge par les pouvoirs publics.
+Length: 10 pages
+Creation-Date: 2019-03-20
+Number: 2019-05
+File-URL: https://crest.science/RePEc/wpstorage/2019-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 483636 bytes
+Handle: RePEc:crs:wpaper:2019-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre C. Boyer
+Author-Email: pierre.boyer@polytechnique.edu
+Author-Workplace-Name: CREST, École Polytechnique, France
+Author-Name: Thomas Delemotte
+Author-Email: thomas.delemotte@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, France
+Author-Name: Germain Gauthier
+Author-Email: germain.gauthier@polytechnique.edu
+Author-Workplace-Name: CREST, École Polytechnique, France
+Author-Name: Vincent Rollet
+Author-Email: vincent.rollet@polytechnique.edu
+Author-Workplace-Name: CREST, École Polytechnique, France
+Author-Name: Benoît Schmutz
+Author-Email: benoit.schmutz@polytechnique.edu
+Author-Workplace-Name: CREST, École Polytechnique, France
+Title: Les déterminants de la mobilisation des "gilets jaunes"
+Abstract: Cet article présente les résultats d'une étude sur les territoires dont sont originaires les "gilets jaunes". Dès le premier samedi de mobilisation le 17 novembre 2018, ce mouvement se démarque par son caractère local et sa couverture nationale. A partir de données inédites de la mobilisation sur Facebook, nous montrons une forte corrélation entre mobilisation online (sur Facebook) et o ine (blocages des ronds-points). Nous réalisons alors une cartographie  ne et contrastée de la contestation. L'étude économétrique met en évidence le rôle de la mobilité pour expliquer les origines du mouvement, au travers notamment du passage des routes à 80km/h et des distances domicile-travail.
+Classification-JEL: F15 ; J40 ; J60 ; J80 ; C83.
+Keywords: Gilets jaunes ; manifestation ; économie urbaine ; mobilisation réseaux sociaux.
+Length: 18 pages
+Creation-Date: 2019-03-28
+Revision-Date: 2019-07-26
+Number: 2019-06
+File-URL: https://crest.science/RePEc/wpstorage/2019-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 4686562 bytes
+Handle: RePEc:crs:wpaper:2019-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Alexis Derumigny
+Author-Email: alexis.derumigny@ensae.fr
+Author-Workplace-Name: CREST
+Author-Name: Lucas Girard
+Author-Email: lucas.girard@ensae.fr
+Author-Workplace-Name: CREST
+Author-Name: Yannick Guyonvarch
+Author-Email: yannick.guyonvarch@ensae.fr
+Author-Workplace-Name: CREST
+Title: On the construction of confidence intervals for ratios of expectations
+Abstract: In econometrics, many parameters of interest can be written as ratios of expectations. The main approach to construct confidence intervals for such parameters is the delta method. However, this asymptotic procedure yields intervals that may not be relevant for small sample sizes or, more generally, in a sequence-of-model framework that allows the expectation in the denominator to decrease to 0 with the sample size. In this setting, we prove a generalization of the delta method for ratios of expectations and the consistency of the nonparametric percentile bootstrap. We also investigate finite-sample inference and show a partial impossibility result: nonasymptotic uniform confidence intervals can be built for ratios of expectations but not at every level. Based on this, we propose an easy-to-compute index to appraise the reliability of the intervals based on the delta method. Simulations and an application illustrate our results and the practical usefulness of our rule of thumb.
+Classification-JEL: C18, C19.
+Keywords: delta method, confidence regions, uniformly valid inference, sequence of models, nonparametric percentile bootstrap.
+Length: 60 pages
+Creation-Date: 2019-04-15
+Number: 2019-07
+File-URL: https://crest.science/RePEc/wpstorage/2019-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 916964 bytes
+Handle: RePEc:crs:wpaper:2019-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christophe Bellégo
+Author-Email: christophe.bellego@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Joeffrey Drouard
+Author-Email: joeffrey.drouard@univ-rennes1.fr
+Author-Workplace-Name: University of Rennes 1 and CREM
+Title: Does It Pay to Fight Crime? Evidence From the Pacification of Slums in Rio de Janeiro
+Abstract: This paper studies the effects of policies fighting drug gangs. We exploit the pacification program of slums in Rio de Janeiro, whose progressive rollout across several districts allows the identification of its causal effects on several crime indicators measured from o cial crime data. By combining a proxy variable and by adding simple structure to the empirical model, we correct the endogeneity bias resulting from the unobserved crime reporting change associated with the policy. We find that the program decreases murder rate by 7 percent, but increases assault rate by 51 percent, resulting in a rise in the total number of crimes. Our results are explained both by marginal and absolute crime deterrence effects, and the fact that drug gangs secure the territories under their control.
+Classification-JEL: D74, K42
+Keywords: Crime, Criminal Governance, Reporting Rate, Pacification Policy, Drug Gangs, Brazil
+Length: 72 pages
+Creation-Date: 2019-05-21
+Number: 2019-08
+File-URL: https://crest.science/RePEc/wpstorage/2019-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 14617215 bytes
+Handle: RePEc:crs:wpaper:2019-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Frédérique BEC
+Author-Email: bec@ensae.fr
+Author-Workplace-Name: CREST; Thema, University of Cergy-Pontoise.
+Author-Name: Heino BOHN NIELSEN
+Author-Email: heino.bohn.nielsen@econ.ku.dk
+Author-Workplace-Name: Department of Economics, University of Copenhagen.
+Author-Name: Sarra SAÏDI
+Author-Email: sarra.saidi@u-cergy.fr
+Author-Workplace-Name: Thema, University of Cergy-Pontoise.
+Title: Mixed Causal-Noncausal Autoregressions: Bimodality Issues in Estimation and Unit Root Testing
+Abstract: This paper stresses the bimodality of the widely used Student's t likelihood function applied in modelling Mixed causal-noncausal AutoRegressions (MAR). It first shows that a local maximum is very often to be found in addition to the global Maximum Likelihood Estimator (MLE), and that standard estimation algorithms could end up in this local maximum. It then shows that the issue becomes more salient as the causal root of the process approaches unity from below. The consequences are important as the local maximum estimated roots are typically interchanged, attributing the noncausal one to the causal component and vice-versa, which severely changes the interpretation of the results. The properties of unit root tests based on this Student's t MLE of the backward root are obviously a ected as well. To circumvent this issues, this paper proposes an estimation strategy which i) increases noticeably the probability to end up in the global MLE and ii) retains the maximum relevant for the unit root test against a MAR stationary alternative. An application to Brent crude oil price illustrates the relevance of the proposed approach.
+Classification-JEL: C12, C22, Q41
+Keywords: Mixed autoregression, non-causal autoregression, maximum likelihood estimation, unit root test, Brent crude oil price.
+Length: 22 pages
+Creation-Date: 2019-06-16
+Number: 2019-09
+File-URL: https://crest.science/RePEc/wpstorage/2019-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 679349 bytes
+Handle: RePEc:crs:wpaper:2019-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jean-Baptiste MICHAU
+Author-Email: jean-baptiste.michau@polytechnique.edu
+Author-Workplace-Name: CREST; Ecole Polytechnique. 
+Title: Helicopter Drops of Money under Secular Stagnation
+Abstract: What are the effects of helicopter drops of money under secular stagnation? This paper shows that, if the government cannot sustain a Ponzi debt scheme under full employment, then helicopter drops of money cannot transfer real wealth to households under secular stagnation. In that case, despite being in a permanent liquidity trap, a one-off helicopter drop triggers an upward jump in the price level, without any real effect on the economy. Conversely, if a Ponzi scheme can be sustained, then the helicopter drop can stimulate aggregate demand by raising household wealth. If the stagnation real interest rate is larger than the economic growth rate, the economy converges to full employment and a sustainable Ponzi scheme and, otherwise, it gradually reverts back to stagnation. Finally, continuous helicopter drops of money under stagnation must induce the economy to reach a full employment steady state, with or without a Ponzi scheme.
+Classification-JEL: E12, E31, E63, H63.
+Keywords: Helicopter drops of money, Liquidity trap, Ponzi scheme, Secular stagnation.
+Length: 34 pages
+Creation-Date: 2019-06-01
+Number: 2019-10
+File-URL: https://crest.science/RePEc/wpstorage/2019-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 679349 bytes
+Handle: RePEc:crs:wpaper:2019-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jérôme TRINH
+Author-Email: jerome.trinh@ensae.fr
+Author-Workplace-Name: Institut Polytechnique de Paris, CREST; Thema, University of Cergy-Pontoise.
+Title: Temporal disaggregation of short time series with structural breaks: Estimating quarterly data from yearly emerging economies data
+Abstract: his article develops a methodology to compute up-to-date quarterly macroeconomic data for emerging countries by adapting a well known method of temporal disaggregation to time series with small sample size and instable relationships between them. By incorporating di erent procedures of structural break detection, the prediction of higher-frequency estimations of yearly oficial data can be improved. A methodology with a model selection procedure and disaggregation formulas is proposed. Its predictive performance is assessed by using empirical advanced countries data and simulated time series. An application to the Chinese national accounts allows the estimation of the cyclical components of the Chinese expenditure accounts and shows the Chinese economy to have second order moments more in line with emerging countries than advanced economies like the United States.
+Keywords: Time series, macroeconomic forecasting, disaggregation, structural change, business cycles, emerging economies,
+Length: 41 pages
+Creation-Date: 2019-06-27
+Number: 2019-11
+File-URL: https://crest.science/RePEc/wpstorage/2019-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 434666 bytes
+Handle: RePEc:crs:wpaper:2019-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jean-Baptiste MICHAU
+Author-Email: jean-baptiste.michau@polytechnique.edu
+Author-Workplace-Name: CREST; Ecole Polytechnique.
+Title: The Preference for Net Wealth
+Abstract: This paper provides a definition of the preference for wealth such that households do not su¤er from any wealth illusion from the ownership of government bonds. People understand that public indebtedness will translate into future taxes. Each household is therefore assumed to own a share government liabilities equal to the future taxes that these liabilities will cause. A household's net wealth is defined as the sum its private wealth and of its own share of public liabilities. The preference for net wealth ensures that the Ricardian equivalence holds. The endogeneity of the ownership share through distortionary taxes is carefully investigated.
+Classification-JEL: D15, E21, E62, H63.
+Keywords: Government debt, Preference for wealth, Ricardian equivalence.
+Length: 13 pages
+Creation-Date: 2019-07-29
+Number: 2019-12
+File-URL: https://crest.science/RePEc/wpstorage/2019-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 166416 bytes
+Handle: RePEc:crs:wpaper:2019-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christophe BELLEGO
+Author-Email: Christophe.Bellego@ensae.fr
+Author-Workplace-Name: CREST; ENSAE.
+Author-Name: Louis-Daniel PAPE
+Author-Email: Louis.PAPE@ensae.fr
+Author-Workplace-Name: CREST; Ecole Polytechnique.
+Title: Dealing with the log of zero in regression models
+Abstract: Log-linear and log-log regressions are one of the most used statistical model. However, handling zeros in the dependent and independent variable has remained obscure despite the prevalence of the situation. In this paper, we discuss how to deal with this issue. We show that using Pseudo-Poisson Maximum Likelihood (PPML) is a good practice compared to other approximate solutions. We then introduce a new complementary solution to deal with zeros consisting in adding a positive value specific to each observation that avoids some numerical issues faced by the former.
+Keywords: Log(0), Log of zero, Log-log, Bias, Elasticity, PPML
+Length: 16 pages
+Creation-Date: 2019-08-28
+Number: 2019-13
+File-URL: https://crest.science/RePEc/wpstorage/2022-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 286219 bytes
+Handle: RePEc:crs:wpaper:2019-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Anthony Edo
+Author-Email: anthony.edo@cepii.fr
+Author-Workplace-Name: CEPII.
+Author-Name: Jacques Melitz
+Author-Email: J.Melitz@hw.ac.uk
+Author-Workplace-Name: CREST; CEPII.
+Title: The Primary Cause of European Inflation in 1500-1700: Precious Metals or Population? The English Evidence
+Abstract: We perform the first econometric test to date of the influences of inflows of precious metals and population growth on the “Great Inflation” in Europe following the discovery of the New World. The English evidence strongly supports the near-equivalent importance of both influences. For 1500-1700, silver is the only relevant precious metal in the estimates. The study controls for urbanization, government spending, mortality crises and climatic changes. The series for inflows of the precious metals into Europe from America and European mining are newly constructed based on the secondary sources.
+Classification-JEL: E31, F00, J10, N13, N33
+Keywords: The Great Inflation, Demography, Precious metals, European economic history 1500-1700
+Length: 44 pages
+Creation-Date: 2019-09-01
+Number: 2019-14
+File-URL: https://crest.science/RePEc/wpstorage/2019-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1335514 bytes
+Handle: RePEc:crs:wpaper:2019-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurent LAMY
+Author-Email: laurent.lamy78@gmail.com
+Author-Workplace-Name: CIRED, Ecole des Ponts, ParisTech.
+Author-Name: Manasa PATNAM
+Author-Email: mpatnam1@gmail.com
+Author-Workplace-Name: IMF.
+Author-Name: Michael VISSER
+Author-Email: michael.visser@ensae.fr
+Author-Workplace-Name: CREST; ENSAE; CRED, University of Paris 2.
+Title: Distinguishing Incentive from Selection Effects in Auction-Determined Contracts
+Abstract: This paper develops a novel approach to estimate how contract and principal-agent characteristics influence an ex-post performance outcome when the matching between agents and principals derives from an auction process. We propose a control-function approach to account for the endogeneity of contracts and matching. This consists of, first, estimating the primitives of an interdependent values auction model - which is shown to be non-parametrically identified from the bidding data - second, constructing control functions based on the distribution of the unobserved private signals conditional on the auction outcome. A Monte Carlo study shows that our augmented outcome equation corrects well of the endogeneity biases, even in small samples. We apply our methodology to a labor market application: we estimate the effect of sports players’ auction-determined wages on their individual performance.
+Classification-JEL: C01; C29 ; C57; D44; M52; Z22.
+Keywords: Econometrics of Contracts, Econometrics of Auctions; Structural Econometrics; Endogenous Matching; Polychotomous Sample Selection; Wage-Performance Elasticity.
+Length: 63 pages
+Creation-Date: 2019-09-20
+Number: 2019-15
+File-URL: https://crest.science/RePEc/wpstorage/2019-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 403215 bytes
+Handle: RePEc:crs:wpaper:2019-15
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jérémy BOCCANFUSO
+Author-Email: jeremy.boccanfuso@psemail.eu
+Author-Workplace-Name: Paris School of Economics; EHESS.
+Author-Name: Antoine FEREY
+Author-Email: antoine.ferey@polytechnique.edu
+Author-Workplace-Name: CREST; Ecole Polytechnique.
+Title: Inattention and the Taxation Bias
+Abstract: This paper studies how information frictions in agents’ tax perceptions affect the design of actual tax policy. Developing a positive theory of tax policy, we show that agents’ inattention interacts with policymaking and induces the government to implement inefficiently high tax rates: this is the taxation bias. We quantify the magnitude of this policy distortion for the US economy. Overall, our findings suggest that existing information frictions – and thereby tax complexity – lead to undesirable, large and regressive tax increases.
+Classification-JEL: H21; D90.
+Keywords: Optimal taxation; inattention. 
+Length: 56 pages
+Creation-Date: 2019-10-01
+Number: 2019-16
+File-URL: https://crest.science/RePEc/wpstorage/2019-16.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3759567 bytes
+Handle: RePEc:crs:wpaper:2019-16
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre PORA
+Author-Email: pierre.pora@insee.fr
+Author-Workplace-Name: Insee-Crest.
+Author-Name: Lionel WILNER
+Author-Email: lionel.wilner@insee.fr
+Author-Workplace-Name: Insee-Crest.
+Title: Child Penalties and Financial Incentives: Exploiting Variation along the Wage distribution
+Abstract: We relate women's labor earnings losses due to motherhood to their prechildbirth rank in the distribution of hourly wages. Using French administrative data, we show that these \child penalties" decrease steeply along the distribution; by contrast, the related hourly wage losses are fairly homogeneous. Low-wage mothers opt out of the labor market or reduce their working hours more frequently; the magnitude of such responses is consistently monotonic along the distribution. This empirical evidence highlights the relevance of financial incentives and suggests that child penalties arise from decisions based on specialization gains rather than on gender differences in preferences or on gender norms.
+Classification-JEL: J13, J16, J22, J31.
+Keywords: Gender pay gap, child penalties, labor supply, difference-in-difference, wage distribution.
+Length: 89 pages
+Creation-Date: 2019-09-27
+Number: 2019-17
+File-URL: https://crest.science/RePEc/wpstorage/2019-17.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1173921 bytes
+Handle: RePEc:crs:wpaper:2019-17
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Lionel WILNER
+Author-Email: lionel.wilner@insee.fr
+Author-Workplace-Name: Insee-Crest.
+Title: The Dynamics of Individual Happiness
+Abstract: This paper unveils the role played by state dependence in self-assessed happiness. It estimates a dynamic nonlinear model of subjective well-being on longitudinal data, primarily from France, as well as from Australia, Germany, and the UK. Life satisfaction is found to be highly persistent over time, which static models ignore. The impact of state dependence is large in comparison with usual determinants of happiness in static models. More-over, this persistence is heterogeneous across individuals and concerns those already happy with their lives.
+Classification-JEL: I31.
+Keywords: Happiness; subjective well-being; life satisfaction; dynamic model; state dependence; correlated random effects; initial condition.
+Length: 37 pages
+Creation-Date: 2019-08-25
+Number: 2019-18
+File-URL: https://crest.science/RePEc/wpstorage/2019-18.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 417013 bytes
+Handle: RePEc:crs:wpaper:2019-18
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: David BENATIA
+Author-Email: david.benatia@ensae.fr
+Author-Workplace-Name: CREST (UMR 9194), ENSAE, Institut Polytechnique de Paris.
+Author-Name: Etienne BILLETTE de VILLEMEUR
+Author-Email: etienne.de-villemeur@univ-lille.fr
+Author-Workplace-Name: LEM-CNRS (UMR 9221), Université de Lille.
+Title: Strategic Reneging in Sequential Imperfect Markets
+Abstract: This paper investigates the incentives to manipulate sequential markets by strategically reneging on forward commitments. We first study the behavior of a monopolist in a two-period model with demand uncertainty. Our results deliver guidance for identifying manipulations and evaluating its market impacts. We then test the model's predictions using occurrences of reneging on long-term commitments in Alberta's electricity market. We implement a machine learning approach to identify and evaluate manipulations. We find that a dominant supplier increased its revenues by $35 million during the winter of 2010-11, causing Alberta's electricity procurement costs to increase by above $330 million (20%).
+Classification-JEL: D43, L12, L51, L94
+Keywords: Imperfect Commitment, Market Manipulation, Market Power, Electricity Markets.
+Length: 70 pages
+Creation-Date: 2019-10-11
+Number: 2019-19
+File-URL: https://crest.science/RePEc/wpstorage/2019-19.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 659004 bytes
+Handle: RePEc:crs:wpaper:2019-19
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Philippe CHONÉ
+Author-Email: philippe.chone@ensae.fr
+Author-Workplace-Name: Centre for Research in Economics and Statistics (CREST).
+Author-Name: Elise COUDIN
+Author-Workplace-Name: Centre for Research in Economics and Statistics and Institut National de la Statistique et des Etudes Economiques (INSEE).
+Author-Name: Anne PLA
+Author-Workplace-Name: Ministry for Solidarity and Health, Direction de la Recherche, des Etudes, de l’Evaluation et des Statistiques.
+Title: Does the Provision of Physician Services Respond to Competition?
+Abstract: We assess the extent to which specialist physicians respond to local competition when deciding how much services to provide under a fee-for-service payment system. We use an exhaustive administrative panel data set of French physicians, and account for the dual nature of the regulatory environment, with part of the physicians being subject to price regulation. The activity of fee-regulated physicians depends only on their individual preferences, and is not affected by changes in their demand or competitive environment. By contrast, the prices charged by free-billing physicians decrease and their activity increases with physician density. Reaction functions are upward-slopping, with the quantities of services provided being strategic complements. Our findings are consistent with a static oligopoly model where the consumption-leisure preferences of doctors exhibit strong income effects.
+Classification-JEL: I11, L13.
+Keywords: Fee-for-service payment, physician labor supply, income effects, spatial competition.
+Length: 74 pages
+Creation-Date: 2019-10-17
+Number: 2019-20
+File-URL: https://crest.science/RePEc/wpstorage/2019-20.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 881430 bytes
+Handle: RePEc:crs:wpaper:2019-20
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Philippe CHONÉ
+Author-Email: philippe.chone@ensae.fr
+Author-Workplace-Name: Centre for Research in Economics and Statistics (CREST).
+Author-Name: Lionel WILNER
+Author-Email: lionel.wilner@ensae.fr
+Author-Workplace-Name: INSEE-CREST.
+Title: Competition on Unobserved Attributes: The Case of the Hospital Industry
+Abstract: To assess strategic interactions in industries where endogenous product characteristics are unobserved to the researcher, we propose an empirical method that brings a competition-in-utility-space framework to the data. We apply the method to the French hospital industry. The utilities offered to patients are inferred from local market shares under AKM exclusion restrictions. The hospitals' objective functions are identified thanks to the gradual introduction of stronger financial incentives over the period of study. Offering more utility to each patient entails incurring higher costs per patient, implying that utilities are mostly strategic complements. Counterfactual simulations show that stronger incentives affect market shares but have little impact on the total number of patient admissions. We quantify the resulting gains for patients and losses for hospitals.
+Classification-JEL: D22; I11; L13.
+Keywords: Competition in utility space; financial incentives; payment reform; hospital choice.
+Length: 77 pages
+Creation-Date: 2019-07-19
+Number: 2019-21
+File-URL: https://crest.science/RePEc/wpstorage/2019-21.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1592004 bytes
+Handle: RePEc:crs:wpaper:2019-21
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Sander WAGNER
+Author-Email: sander.wagner@ensae.fr
+Author-Workplace-Name: CREST, ENSAE, Institut Polytechnique de Paris
+Author-Name: Ivaylo D. PETEV
+Author-Email: ivaylo.petev@ensae.fr
+Author-Workplace-Name: CREST, CNRS, Institut Polytechnique de Paris
+Title: The Economic Penalty of Terrorism: Increase in Discrimination Against Arabs and Muslims after Paris Attacks
+Abstract: Economic transactions on online peer-to-peer platforms depend on buyers and sellers revealing personal information to facilitate exchanges with the unintended consequence that the information may become a source for discrimination. Using original panel data we show evidence of substantial discrimination against Arab/Muslim hosts in Airbnb’s online rental market in Paris, France. Analysis of 41-months of online transaction data shows a substantial increase in discrimination following large-scale, deadly terrorist attacks in November 2015. Discrimination results in a foregone monthly revenue of at least 106 US dollars for Arab/Muslim hosts in the year before the November 2015 attacks, after which losses increase to at least 178 US dollars. Our results demonstrate the association of mass terrorism with a contraction of a large-scale market of the sharing economy, the cost of which falls disproportionately upon members of an ethnic and religious minority.
+Length: 40 pages
+Creation-Date: 2019-11-06
+Number: 2019-22
+File-URL: https://crest.science/RePEc/wpstorage/2019-22.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 884667 bytes
+Handle: RePEc:crs:wpaper:2019-22
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marie-Laure BREUILLÉ
+Author-Email: breuille@dijon.inra.fr
+Author-Workplace-Name: CESAER, INRA.
+Author-Name: Emmanuelle TAUGOURDEAU
+Author-Email: emmanuelle.taugourdeau@ens-paris-saclay.fr
+Author-Workplace-Name: CREST, University of Paris-Saclay, ENS Paris-Saclay.
+Title: Multi-tier tax competition on Gasoline
+Abstract: This paper analyzes the fiscal interactions arising from gasoline taxation in a federation. We adopt a general theoretical model for studying simultaneous vertical and horizontal tax competition by i) introducing a specific monetary cost of refueling ii) assuming that the price of gasoline is affected by either excise taxes (regional and federal) and the VAT rate, ii) considering elastic demand for gasoline. We show that at the symmetric equilibrium, horizontal taxes are strategic complements but vertical taxes are strategic may be substitutes. Moreover, horizontal excise taxes are strategic substitutes with VAT whereas the result is unclear for the reaction between regional and federal excise taxes. Finally, we show that the tax reaction functions and thus the equilibria crucially differ according to the pattern of decision-making (social planner, Nash or defederalized leadership).
+Classification-JEL: E62, H7, Q48.
+Keywords: Fiscal Federalism, Gasoline Taxation, Horizontal and Vertical Tax Interactions.
+Length: 28 pages
+Creation-Date: 2019-11-19
+Number: 2019-23
+File-URL: https://crest.science/RePEc/wpstorage/2019-23.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 415724 bytes
+Handle: RePEc:crs:wpaper:2019-23
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Thierry MADIÈS
+Author-Email: thierry.madies@unifr.ch
+Author-Workplace-Name: Université de Fribourg
+Author-Name: Emmanuelle TAUGOURDEAU
+Author-Email: emmanuelle.taugourdeau@ens-paris-saclay.fr
+Author-Workplace-Name: CREST, University of Paris-Saclay, ENS Paris-Saclay.
+Title: Decentralized leadership in a federation with competition for mobile firms: Does economic integration matter?
+Abstract: Our paper presents a model of decentralized leadership with fiscal equalization and imperfect economic integration. The degree of trade integration (reflected by trade costs) turns out to have ane effect on both the state tax rates and the ex-post vertical equalization transfers. Our main results are the following: Ex post vertical transfers are welfare deteriorating for low levels of trade integration while they are welfare improving compared to tax competition when trade integration is high enough. However, when public goods are highly valued by the citizens of the federation, ex post transfers are always welfare enhancing.
+Classification-JEL: H7, H2, R3, R5.
+Keywords: Tax competition, Trade Integration, Decentralized Leadership.
+Length: 18 pages
+Creation-Date: 2019-11-19
+Number: 2019-24
+File-URL: https://crest.science/RePEc/wpstorage/2019-24.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3965868 bytes
+Handle: RePEc:crs:wpaper:2019-24
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pascal GASTINEAU
+Author-Email: pascal.gastineau@ifsttar.fr
+Author-Workplace-Name: IFSTTAR, AME, EASE, Bouguenais, France.
+Author-Name: Pascal MOSSAY
+Author-Email: p.mossay@reading.ac.uk
+Author-Workplace-Name: School of Economics and Trade, Kyungpook National University, Korea. CORE, Université catholique de Louvain, Belgium.
+Author-Name: Emmanuel TAUGOURDEAU
+Author-Email: emmanuelle.taugourdeau@ens-paris-saclay.fr
+Author-Workplace-Name: CNRS, CREST, ENSAE, Ecole Polytechnique, ENS Paris-Saclay, Institut Polytechnique de Paris,F-91128 Palaiseau ,France.
+Title: Ecological compensation: how much and where?
+Abstract: We propose a spatial framework to study ecological compensation. The policy-maker implements a No Net Loss policy that meets the No Worse-Off principle as well as a location constraint on the offset. This determines both the location and the level of compensation that minimize the total cost of restoration. We describe the additional ecological cost induced by the No Worse-Off principle and how the spatial distribution of individuals, the environment and land costs affect the compensation location. The location constraint is shown to introduce a trade-off between the compensation cost and inequality.
+Classification-JEL: I3; Q5; R1
+Keywords: Ecological compensation, no net loss policy, welfare, inequality
+Length: 36 pages
+Creation-Date: 2019-12-18
+Number: 2019-25
+File-URL: https://crest.science/RePEc/wpstorage/2019-25.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 613970 bytes
+Handle: RePEc:crs:wpaper:2019-25

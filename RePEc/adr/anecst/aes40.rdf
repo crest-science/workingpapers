@@ -1,0 +1,105 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Sanvi Avouyi-Dovi
+Author-Name: François Lecointe
+Title: Dynamique des marchés financiers et prévisions: Avant-propos / Financial Markets Dynamics and Forecasting: Foreword
+Handle: RePEc:adr:anecst:y:1995:i:40:p:3-9
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 3-9
+File-URL: http://www.jstor.org/stable/20076013
+File-Format: text/html
+Abstract: L'expansion rapide des activités financières au cours des années récentes s'est doublée d'une sophistication des instruments financiers et d'une technicité accrue des marchés. En parallèle, les théories économiques ont aussi connu des avancées appréciables : l'analyse théorique du fonctionnement microéconomique des marchés complète de façon adéquate les démarches macroéconomiques financières qui étaient les seules mises en exergue il y a quelques années. Par ailleurs, les méthodes statistiques ont atteint, actuellement, un tel niveau technique que les modèles qui étaient difficilement estimables hier, le sont plus ou moins correctement et facilement aujourd'hui. Entre, la richesse des données financières, disponibles des fréquences les plus hautes aux fréquences les plus basses, ouvre le champ à des analyses fines empruntant en cela une voie comparable à celle des travaux de la physique appliquée.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Antoine Frachot
+Author-Name: Jean-Philippe Lesne
+Title: Modèles factoriels de la structure par termes des taux d'intérêt : Théorie et application économétrique
+Handle: RePEc:adr:anecst:y:1995:i:40:p:11-36
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 11-36
+File-URL: http://www.jstor.org/stable/20076014
+File-Format: text/html
+Abstract: Most models of the term structure show a factor structure, where interest rates depend linearly on some factors. We derive in a Heath, Jarrow and Morton [1992] type framework what the main consequences of this assumption are, especially when volatilities are stochastic. We show that such a framework is able to encompass most of previous models. Secondly, we propose an econometric methodology to estimate the special case of the Linear Gaussian Model.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Emmanuelle Clément
+Author-Name: Christian Gourieroux
+Author-Name: Alain Monfort
+Title: Linear Factor Models and the Term Structure of Interest Rates
+Handle: RePEc:adr:anecst:y:1995:i:40:p:37-65
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 37-65
+File-URL: http://www.jstor.org/stable/20076015
+File-Format: text/html
+Abstract: The aim of this paper is the determination of the term structure of interest rates from observations of the prices of fixed-income bonds. We first introduce factor models to describe the evolution of prices of zero-coupon bonds, and we derive the constraints induced by the arbitrage free condition. The second part of the paper is concerned with the statistical problems: identification, parameter estimation, test of the arbitrage free hypothesis, valuation of various financial assets.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: C. W. J. Granger
+Author-Name: Zhuanxin Ding
+Title: Some Properties of Absolute Return: An Alternative Measure of Risk
+Handle: RePEc:adr:anecst:y:1995:i:40:p:67-91
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 67-91
+File-URL: http://www.jstor.org/stable/20076016
+File-Format: text/html
+Abstract: The expected absolute return belongs to a class of risk measure derived by Luce (1980) from axioms.  The paper considers the time series properties of and also the marginal distribution properties, for various properties of Theta. Using a long daily stock index series it is found that the autocorrelations decline slowly for all positive Theta but this "long-memory" property is strongest for Theta = 1, the absolute return. The moments of absolute returns, after removal of a few outliers, suggest that an exponential distribution is appropriate.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Peter Bossaerts
+Author-Name: Pierre Hillion
+Title: Testing the Mean-Variance Efficiency of Well-Diversified Portfolios in Very Large Cross-Sections
+Handle: RePEc:adr:anecst:y:1995:i:40:p:93-124
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 93-124
+File-URL: http://www.jstor.org/stable/20076017
+File-Format: text/html
+Abstract: We propose a new way of testing the mean-variance efficiency of well-diversified portfolios on large cross-sections of extremely short return histories. The methodology consists of a sequence of simple tests, the results of which are aggregated in a statistic. This statistic is shown to be asymptotically standard normally distributed, despite dependence, in cross-section and over time, of the idiosyncratic risk. We investigate theoretically the asymptotic power of our test against the alternative that the well-diversified portfolio is not mean-variance efficient. By construction, our procedure is more powerful than standard tests of mean-variance efficiency that combine the assets in the cross-section into a limited set of (arguably) arbitrary portfolios. Even in cases where the latter has zero power, it can have unit asymptotic power. The incremental power is evidenced in tests of the mean-variance efficiency of the value weighted portfolio of common stock listed on the NYSE and AMEX. Unlike previously thought, however, the selection bias caused by including only continuously traded securities in the test is found to be important. By running the test in a case where it is known to have zero power, we are able to empirically confirm the correctness of the theoretical asymptotic properties of our statistic.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jérôme Henry
+Author-Name: Jens Weidmann
+Title: Asymmetry in the EMS revisited: Evidence from the Causality Analysis of Daily Eurorates
+Handle: RePEc:adr:anecst:y:1995:i:40:p:125-160
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 125-160
+File-URL: http://www.jstor.org/stable/20076018
+File-Format: text/html
+Abstract: We use non-stationary econometrics to analyze asymmetry and dominance within the EMS through interest rate linkages from April 1983 to the end of 1992. Daily data (French, German and US one-month Eurorates) are used for their better suitability to the analysis of causality. We first show there is a break in the long-run structure of the system of interest rates: two sub-periods are therefore analyzed, before and after German unification. Three concepts of causality are then tested: causality in short-run dynamics and long-run exogeneity in the VAR representation as well as long-run impulse-response in the MA representation. On both sub-periods, tests confirm the French rate is submitted to the German dominance in the short-run. Posterior to the unification, the German interest rate dynamics does not even depend on that of the US rate. The MA analysis also shows the trends driving the system come from the US and the German rates prior to unification, but only from the latter afterwards.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bernard Bensaid
+Author-Name: André De Palma
+Title: Politique monétaire et concurrence bancaire
+Handle: RePEc:adr:anecst:y:1995:i:40:p:161-176
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 161-176
+File-URL: http://www.jstor.org/stable/20076019
+File-Format: text/html
+Abstract: This paper focuses on the monetary policy channels in an imperfect competition framework of the banking sector. It emphasizes the relationship between the commercial banks rate and the lending rate of the central bank. The framework of imperfect competition is provided by the Salop [1979] model of horizontal differentiation which is applied to the banking sector and which is extended, to take account of the loan demand function elasticity. We shown that when the loan demand function is sufficiently convex (log convex), the banking sector exacerbates surprises in the monetary policy. This result is relevant for the efficiency of the monetary policy and for the behavior of the central bank when facing shocks of the loan demand function. Then, we study what should be the optimal implementation of the monetary policy when the central bank is concerned with both the price stability and the financial stability of the banking sector. In the model, the price stability is looked through an quantitative objective for the loans provided by the banking sector. We show that the trade-off between financial stability and price stability induces violent surprises in the monetary policy with respect to the volatility of the loan demand function.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Catherine Bruneau
+Author-Name: Jean-Paul Nicolai
+Title: Causalité persistante entre séries non-stationnaire: application à l'étude comparée des politiques monétaires des pays du G5
+Handle: RePEc:adr:anecst:y:1995:i:40:p:177-206
+Journal: Annals Of Economics and Statistics
+Year: 1995
+Issue: 40
+Pages: 177-206
+File-URL: http://www.jstor.org/stable/20076020
+File-Format: text/html
+Abstract: This paper investigates the notion of persistent causality in multivariate first difference stationary autoregressive systems. The causality concept is based on impulse responses as suggested by Sims [1980]. Non-persistent causality is characterized as non-correlation between the canonical innovation of the causal variable and the trend part of the caused variable, as defined from a standard Beveridge-Nelson decomposition. Non-persistent causality simply corresponds to the nullity of a well identified long run multiplier. We show that persistent causality properties may lead to a causal interpretation of a cointegration relation, because non-causality excludes any prediction improvement at an infinite horizon. Testing non-persistent causality requires an auxiliary parametrization of the dynamics, which is provided by a suitable cointegrated VAR model, according to a two-steps procedure. This methodology is applied to analyse the efficiency of the monetary policies in the G5 countries.
+

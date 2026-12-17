@@ -1,0 +1,77 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bruno Jullien
+Title: Information, stabilité des prix et bien-être
+Handle: RePEc:adr:anecst:y:1993:i:32:p:1-15
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 32
+Pages: 1-15
+File-URL: http://www.jstor.org/stable/20075923
+File-Format: text/html
+Abstract: In the context of a stationary economy, where markets for long-lived real assets open periodically, we analyze the welfare effect of the information structure. At each period, agents receive a signal related to the future dividends of assets. Whenever the quality of the information increases, the price volatility increases. Assets dividends are more predictable but at the expense of a higher capital risk, since future prices are less predictable. The global risk on assets returns may then increase, resulting in a lower welfare level. The paper exhibits an example where, due to this effect, agents prefer a structure where nobody receives any information to any other stationary information structure.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: David De La Croix
+Title: Externalities in Wage Formation and Structural Unemployment
+Handle: RePEc:adr:anecst:y:1993:i:32:p:17-41
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 32
+Pages: 17-41
+File-URL: http://www.jstor.org/stable/20075924
+File-Format: text/html
+Abstract: A sectorial general equilibrium model in which externalities among sectors arise through wage envy is presented. Without externalities, equilibrium unemployment is only a function of the product market power of the firm and of demand uncertainty. With externalities, unemployment is higher. It is increasing with union power even though bargaining is efficient. Aggregate demand shock do not modify the magnitude of unemployment. However, when externalities are present, sectorial demand shocks modify the allocation of output across sectors; this reallocation may increase or decrease unemployment depending on the initial situation of the economy.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bénédicte Maillard
+Author-Name: Henri Sneessens
+Title: On the Modelling of Quantity Constraints: An Empirical Point of View
+Handle: RePEc:adr:anecst:y:1993:i:32:p:43-64
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 32
+Pages: 43-64
+File-URL: http://www.jstor.org/stable/20075925
+File-Format: text/html
+Abstract: Business surveys suggest that firms are more often than not quantity-constrained, either by the demand for their output or by the availability of the inputs. Until the late seventies, macro-modellers used to put most of the emphasis on sales constraints, dealing with supply-side quantity constraints in a fairly ad-hoc fashion, simply adding "tension variables" in various parts of an otherwise demand-driven (at least in the short run) model. Over the last ten years however, models have been developed that allow an explicit and rigorous representation of these phenomena. In their most sophisticated versions, these models allow time-varying proportions of sales-, capacity- and labor-supply-constrained firms. Although from a theoretical viewpoint this last approach is clearly superior to the initial one, one may wonder whether empirically the initial procedure does not provide a convenient and much more tractable approximation to the "true" model. This paper aims at answering this question by using Monte-Carlo experiments. The answer is that not introducing quantity constraints in a rigorous way may well alter significantly the parameter estimates and the dynamic properties of the model when the proportion of demand-constrained firms is low, as it was during most of the sixties and early seventies. When the proportion of demand-constrained firms is high (as observed after 1975), the simplified model provides quite a correct approximation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jacek Osiewalski
+Author-Name: Mark F. J. Steel
+Title: Regression Models under Competing Covariance Structures: A Bayesian Perspective
+Handle: RePEc:adr:anecst:y:1993:i:32:p:65-79
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 32
+Pages: 65-79
+File-URL: http://www.jstor.org/stable/20075926
+File-Format: text/html
+Abstract: This paper develops Bayesian approaches to deal with linear elliptical regression models that differ in the covariance structure. A pretest method based on posterior model probabilities is compared with a pooling approach, and the data density is defined as a mixture of elliptical densities with weights that are unknown discrete parameters. An example with AR (1), MA (1) or uncorrelated errors is presented as an illustration of the ideas.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Gouriéroux
+Author-Name: Alain Monfort
+Author-Name: Eric Renault
+Title: Tests sur le noyau, l'image et le rang de la matrice des coefficients d'un modéle linéaire multivarié
+Handle: RePEc:adr:anecst:y:1993:i:32:p:81-111
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 32
+Pages: 81-111
+File-URL: http://www.jstor.org/stable/20075927
+File-Format: text/html
+Abstract: In this paper we are interested in inference problems on the matrix of coefficients in a multivariate linear model; in particular we consider tests on the kernel, the range and the rank of this matrix. Various test procedures are explicited and compared: (pseudo) likelihood ratio, Wald (or generalized Wald), score. Each test procedure is put in a canonical analysis framework.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Emmanuelle Clément
+Author-Name: Jean-Marc Germain
+Title: VAR et prévisions conjoncturelles
+Handle: RePEc:adr:anecst:y:1993:i:32:p:113-135
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 32
+Pages: 113-135
+File-URL: http://www.jstor.org/stable/20075928
+File-Format: text/html
+Abstract: This paper presents a method based on vector autoregression (VAR) modelling technique to issue macroeconomic forecasts for the French economy. The accuracy of an eight variables VAR model forecasts are compared to the "Notes de conjoncture de l'INSEE" forecasts using a backward testing method on quaterly data. The VAR modelling technique appears to provide a usefull tool to forecast French macroeconomic variables as GDP or aggregate consumption.
+

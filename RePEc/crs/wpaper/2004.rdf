@@ -1,0 +1,1104 @@
+﻿Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Linnemer 
+Author-Name-First: Laurent 
+Author-Name-Last: Linnemer 
+Author-Workplace-Name: Crest 
+Author-Name: Anne Perrot 
+Author-Name-First: Anne 
+Author-Name-Last: Perrot 
+Author-Workplace-Name: Crest 
+Title: Certification de produits dans une relation verticale 
+Abstract: Nous examinons, dans le cadre d'une relation verticale entre un producteuret un distributeur, les incitations que reçoivent chacun des agents à certifierun produit de qualité inconnue des consommateurs. Nous montrons que cette décision est à l'origine de conflits additionnels entre l'amont et l'aval tant surle niveau de certification que sur l'identité de l'agent qui certifie. Ces conflits sont issus de la combinaison d'un problème de hold-up et d'un problème derévélation (potentiellement désavantageuse) d'information. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-49.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-49 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-49
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patrice Bertail 
+Author-Name-First: Patrice 
+Author-Name-Last: Bertail 
+Author-Workplace-Name: Crest 
+Author-Name: Jessica Tressou 
+Author-Name-First: Jessica 
+Author-Name-Last: Tressou 
+Author-Workplace-Name: Crest 
+Title: Incomplete Generalized U-Statistics for Food Risk Assessment 
+Abstract:  
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-48.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-48 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-48
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patrice Bertail 
+Author-Name-First: Patrice 
+Author-Name-Last: Bertail 
+Author-Workplace-Name: Crest 
+Author-Name: Stéphan Clémençon 
+Author-Name-First: Stéphan 
+Author-Name-Last: Clémençon 
+Author-Workplace-Name: Crest 
+Title: Regenerative Block-bootstrap for Markov Chains 
+Abstract: This paper introduces a specific Bootstrap method for positiverecurrent Markov chains, based on the regenerative method and the Nummelinsplitting technique. The main idea underlying this construction consists in generatinga sequence of approximate pseudo-renewal times for a Harris chain X fromdata X1; :::; Xn and the parameters of a minorization condition satisfied by itstransition probability kernel and then applying a variant of the methodology proposedby Datta &McCormick (1993) for bootstrapping additive functionals of typen¡1Pni=1 f(Xi)when the chain possesses an atom. We prove that, in the atomiccase, our method inherits the accuracy of the Bootstrap in the i.i.d. case up toOP(n¡1) under weak conditions. In the general (non necessarily) stationary case,asymptotic validity for this resampling procedure is established, provided that aconsistent estimator of the transition kernel may be computed. The second ordervalidity (up to a rate close to OP (n¡1)for regular stationary Markov Chains) isobtained in the stationary case. Applications to specific Markovian models arediscussed, together with some simulation results. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-47.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-47 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-47
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Philippe Barbe 
+Author-Name-First: Philippe 
+Author-Name-Last: Barbe 
+Author-Workplace-Name: Crest 
+Author-Name: Patrice Bertail 
+Author-Name-First: Patrice 
+Author-Name-Last: Bertail 
+Author-Workplace-Name: Crest 
+Title: Testing the Global Stability of a Linear Model 
+Abstract: We propose a test for assessing the stability of a temporaleconometric linear model. The test is based on subsampling ideas moreprecisely to the consistency of the least square estimator whose behavior isstudied on subintervals over time. Our test allows to detect breakpoints onthe boundaries under reasonable assumptions. Under the null hypothesis,we derive the asymptotic distribution of some simple criteria compatiblewith the linearity of the model and study them by simulations. Wealso present a diagnostic plot which helps in determining the nature ofthe nonlinearities (outliers, structural changes, polynomial links) of theunderlying model. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-46.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-46 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-46
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Randal Douc 
+Author-Name-First: Randal 
+Author-Name-Last: Douc 
+Author-Workplace-Name: Crest 
+Author-Name: Arnaud Guillin 
+Author-Name-First: Arnaud 
+Author-Name-Last: Guillin 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-Michel Marin 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Marin 
+Author-Workplace-Name: Crest 
+Author-Name: Christian P, Robert 
+Author-Name-First: Christian P, 
+Author-Name-Last: Robert 
+Author-Workplace-Name: Crest 
+Title: Convergence of Adaptive Sampling Schemes 
+Abstract: In the design of effcient simulation algorithms, one is often beset with a poorchoice of proposal distributions. Although the performances of a given kernel canclarify how adequate it is for the problem at hand, a permanent on-line modicationof kernels causes concerns about the validity of the resulting algorithm. While theissue is quite complex and most often intractable for MCMC algorithms, the equivalentversion for importance sampling algorithms can be validated quite precisely.We derive suffcient convergence conditions for a wide class of population MonteCarlo algorithms and show that Rao{Blackwellized versions asymptotically achievean optimum in terms of a Kullback divergence criterion, while more rudimentaryversions simply do not benet from repeated updating. Adaptivity, Bayesian Statistics, CLT, importance sampling, Kullbackdivergence, LLN, MCMC algorithm, population Monte Carlo, Rao-Blackwellization. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-45.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-45 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-45
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Muriel Roger 
+Author-Name-First: Muriel 
+Author-Name-Last: Roger 
+Author-Workplace-Name: Crest 
+Author-Name: Sébastien Roux 
+Author-Name-First: Sébastien 
+Author-Name-Last: Roux 
+Author-Workplace-Name: Crest 
+Title: What about Labor Demand ? A Reinterpretation of the Elasticity of Hours to Wages 
+Abstract: The estimation of the elasticity of hours to wages relies mostly on laborsupply models although workers choices of hours may be constrained. This article reexaminesthe theoretical meaning of this elasticity accounting for labor demand. To do so, we introducepart-time work characteristics within an on-the-job equilibrium search model framework.Workers receive two types of labor contracts : one corresponding to full-time jobs, and theother to part-time jobs. Utility as a function of wages and the number of weekly workedhours is the criterion workers consider when accepting or rejecting job offers. A firm postspart and full-time job offers as a result of the trade-off between its production level, its wagecosts and the costs of hiring part- and full-time employees. We propose a representation ofthe production function that generates a specific demand for part-time jobs. We prove theexistence of a Nash equilibrium, in which all firms hire both part- and full-time workers.Moreover, after calibrating the structural search model using French individuals and firmsdata, we show that the relationship between hours and wages depends dramatically on thefirm's demand function parameter in this model. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-44.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-44 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-44
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jacques Mairesse 
+Author-Name-First: Jacques 
+Author-Name-Last: Mairesse 
+Author-Workplace-Name: Crest 
+Author-Name: Benoît Mulkay 
+Author-Name-First: Benoît 
+Author-Name-Last: Mulkay 
+Author-Workplace-Name: Crest 
+Title: Une evaluation du credit d’impot recherche en France, 1980-1997 
+Abstract: The aim of this article is to evaluate the effect of the cost of R&D capital, and more particularly of the taxcredit on R&D expenditures, introduced in France since 1983, as a fiscal incentive to private R&D. A user cost of R&Dcapital is derived with imperfect capital markets, corporate and shareholders taxation. A special treatment is devoted tothe introduction of the incremental tax credit on R&D expenditures. We propose a decomposition of the user cost ofcapital into four components, which allow us in particular to distinguish two user cost measures with or without theR&D tax credit. We rely on this decomposition to assess the specific effect of the R&D tax credit in the framework ofan econometric mo del estimated on a panel of French Manufacturing firms over the period 1980-1997. The effect of theuser cost on R&D is thus identified by the changes in the tax policies during the estimation period, and more preciselythe changes in the statutory rate of R&D tax credit, and definitions of its floor and ceiling.Although future demand prospects remain the main determinant of firm investment in R&D, we find that the reductionin user cost of R&D capital, mainly induced by the R&D tax credit, has a large significant positive effect. We thusestimate that a permanent increase of the rate of this tax credit by 10 % would lead to a development of R&Dinvestment and capital of 3% to 5.5%, which will correspond to an increase of R&D of the order of 2 to 3.5 times theannual cost of this measure for the government budget. Such effect may seem very large, and our results will have to beconfirmed in future work, in particular on the more recent period, and if possible not only on the basis of the simulatedcost of the R&D tax credit, but also on the basis of data on the actual cost of (which is at the firm level a confidentialinformation). 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-43.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-43 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-43
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Eric Gautier 
+Author-Name-First: Eric 
+Author-Name-Last: Gautier 
+Author-Workplace-Name: Crest 
+Title: Uniform Large Deviations for the Nonlinear Schrödinger Equation with Multiplicative Noise 
+Abstract: Uniform large deviations for the laws of the paths of the solutionsof the stochastic nonlinear Schr¨odinger equation when the noise converges tozero are presented. The noise is a real multiplicative Gaussian noise. It iswhite in time and colored in space. The path space considered allows blow-upand is endowed with a topology analogue to a projective limit topology. Thusa large variety of large deviation principle may be deduced by contraction. Asa consequence, asymptotics of the tails of the law of the blow-up time whenthe noise converges to zero are obtained. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-42.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-42 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-42
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Mohamed Jellal 
+Author-Name-First: Mohamed 
+Author-Name-Last: Jellal 
+Author-Workplace-Name: Crest 
+Author-Name: Saïd Souam 
+Author-Name-First: Saïd 
+Author-Name-Last: Souam 
+Author-Workplace-Name: Crest 
+Title: Delegation, Incentives and Antitrust Enforcement 
+Abstract: We analyze a situation where an antitrust authority delegates to an audit inspectorthe mission of gathering the su¢cient information to condemn a cartel. The authorityhas two instruments at her disposal: rewarding the inspector with a proportion of thecollected fine or providing him with information which enhances the probability ofthe success of the prosecution. More precisely, we explore the e¢ciency consequencesof a contest between the audit inspector and the cartel. Both of them bid to winthe contest by expending e¤orts. We show that the race issue depends positively onthe financial incentives proposed to the inspector but the impact of an increase ofthe level of the fine, to be paid once an illegal agreement is detected, is ambiguous.Moreover, we show that the optimal combination of the two instruments consistsin two regimes. When the marginal cost of providing the relevant information isrelatively high, the antitrust authority equally shares the collected fine and does notprovide the inspector with any information. Conversely, when this marginal cost isrelatively small, the authority uses the two instruments. She has to provide him withthe maximum level of information consistent with winning the contest with certainty. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-41.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-41 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-41
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean J, Gabszewicz 
+Author-Name-First: Jean J, 
+Author-Name-Last: Gabszewicz 
+Author-Workplace-Name: Crest 
+Author-Name: Didier Laussel 
+Author-Name-First: Didier 
+Author-Name-Last: Laussel 
+Author-Workplace-Name: Crest 
+Author-Name: Nathalie Sonnac 
+Author-Name-First: Nathalie 
+Author-Name-Last: Sonnac 
+Author-Workplace-Name: Crest 
+Title: Does Advertising Lower the Price of Newspapers to Consumers ? A Theoretical Appraisal 
+Abstract: We study whether advertising subsidizes consumers newspapers, prices. Using a model representingthe two-sided network effects between the advertising and printed media industries, we show that theanswer should be nuanced according to the readership,s attitude toward advertising. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-40.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-40 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-40
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Cécile Aubert 
+Author-Name-First: Cécile 
+Author-Name-Last: Aubert 
+Author-Workplace-Name: Crest 
+Author-Name: Jerôme Pouyet 
+Author-Name-First: Jerôme 
+Author-Name-Last: Pouyet 
+Author-Workplace-Name: Crest 
+Title: Incomplete Regulation, Market Competition and Collusion 
+Abstract: Regulators often do not regulate all firms competing in a given sector. Due to productsubstitutability, unregulated competitors have incentives to bribe regulated firms to have themoverstate their costs and produce less. The best collusion-proof contract entails distortions bothfor inefficient and efficient regulated firms (distortion ‘at the top’). But a contract inducingactive collusion may do better by allowing the regulator to ‘team up’ with the regulated firmto indirectly tax its competitor. The best such contract is characterized. It is such that theunregulated firm pays the regulated one to have it truthfully reveals its inefficiency. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-39.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-39 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-39
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Per Agrell 
+Author-Name-First: Per 
+Author-Name-Last: Agrell 
+Author-Workplace-Name: Crest 
+Author-Name: Jerôme Pouyet 
+Author-Name-First: Jerôme 
+Author-Name-Last: Pouyet 
+Author-Workplace-Name: Crest 
+Title: The Regulation of Transborder Network Services 
+Abstract: Integration and reinforcement of network infrastructure for transport, energy and water is akey component in the European policy framework for market competitiveness. However, inspite of considerable analysis and community co-funding since 1995, actual implementationprogress for the 90 priority projects in the Transeuropean Energy Networks programme hasbeen meager. The estimated network investment need of 40,000 M euro (2003-2013) ischallenging the current heterogenous institutional mix of European network operators,regulators and the role of the commission. This paper presents an analytic framework for thenetwork investment problem under decentralized control in both regulation, infrastructureownership and management. Our results on the underinvestment problem from regulatorycompetition and non-coordination provide insights into the policy relevant topic of commoninfrastructure investment under varying budget balancing constraints and managementobjectives. From an economic policy viewpoint, the paper is tangential to the more generaldiscussion on regulatory centralization vs. subsidiarity in the European Union. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-38.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-38 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-38
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Philippe Choné 
+Author-Name-First: Philippe 
+Author-Name-Last: Choné 
+Author-Workplace-Name: Crest 
+Author-Name: Ching-to Albert Ma 
+Author-Name-First: Ching-to Albert 
+Author-Name-Last: Ma 
+Author-Workplace-Name: Crest 
+Title: Asymmetric Information from Physician Agency : Optimal Payment and Healthcare Quantity 
+Abstract: We model asymmetric information arising from physician agency, and its effect on the design ofpayment and healthcare quantity. The physician-patient coalition aims to maximize a combinationof physician profit and patient benefit. The degree of substitution between profit and patient benefitin the physician-patient coalition is the physician’s private information, as is the patient’s intrinsicvaluation of treatment quantity. The equilibrium mechanism depends only on the physician-patientcoalition parameter. Moreover, the equilibrium mechanism exhibits extensive pooling, with prescribedquantity and payment being insensitive to the agency characteristics or patient’s actualbenefit. The optimal mechanism is interpreted as managed care where strict approval protocols areplaced on treatments. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-37.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-37 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-37
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Valentin Patilea 
+Author-Name-First: Valentin 
+Author-Name-Last: Patilea 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-Marc Rolin 
+Author-Name-First: Jean-Marc 
+Author-Name-Last: Rolin 
+Author-Workplace-Name: Crest 
+Title: Product-limit Estimators of the Survival Function with Left or Right Censored Data 
+Abstract: The problem of estimating the distribution of a lifetime when data may be leftor right censored is considered. Two models are introduced and the correspondingproduct-limit estimators are derived. Strong uniform convergence and asymptoticnormality are proved for the product-limit estimators on the whole range of theobservations. A bootstrap procedure that can be applied to con¯dence intervalsconstruction is proposed. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-36.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-36 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-36
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patrick Gagliardini 
+Author-Name-First: Patrick 
+Author-Name-Last: Gagliardini 
+Author-Workplace-Name: Crest 
+Author-Name: Christian Gourieroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gourieroux 
+Author-Workplace-Name: Crest 
+Title: Stochastic Migration Models with Application to Corporate Risk 
+Abstract: In this paper we explain how to use the rating histories provided by theinternal scoring systems of banks and by rating agencies in order to predictthe future risk of a given borrower or of a set of borrowers. The method isdeveloped following the steps suggested by the Basle Committee. To intro-duce both migration correlation and non-Markovian serial dependence, weconsider rating histories with stochastic transition matrices. We develop thecomplete methodology to estimate both the number and dynamics of thefactors inßuencing the transitions. Further we explain how to use the sto-chastic migration model for prediction. As an illustration the ordered Probitmodel with unobservable dynamic factor is estimated from French data oncorporate risk. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-35.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-35 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-35
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Marc Gurgand 
+Author-Name-First: Marc 
+Author-Name-Last: Gurgand 
+Author-Workplace-Name: Crest 
+Author-Name: David Margolis 
+Author-Name-First: David 
+Author-Name-Last: Margolis 
+Author-Workplace-Name: Crest 
+Title: Does Work Pay in France ? Monetary Incentives and and the Guaranteed Minimum Income 
+Abstract: Most welfare programs generate high marginal tax rates on labor income.This paper uses a representative sample of individuals on France's mainwelfare program (the Revenu Minimum d'Insertion, or RMI) to estimatemonetary gains to employment for welfare recipients. This is based on thedistribution of potential monthly earnings faced by each individual, as in-ferred from the distribution of observed wages and working time. Takingaccount of the welfare earnings top-up program (int¶eressement), we ¯ndthat gains are almost always positive, but that their amount is very low,especially for single mothers. Int¶eressement is found to have a small impact,because of its provisional nature. Gains are positively related to the prob-ability that a welfare recipient in 1996 will be observed in employment in1998. Using a simple structural model, we interpret this as a labor supplye®ect. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-34.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-34 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-34
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian P, Robert 
+Author-Name-First: Christian 
+Author-Name-Last: Robert 
+Author-Workplace-Name: Crest 
+Title: Bayesian Computational Methods 
+Abstract: In this survey of computational Bayesian techniques, we first discuss thestandard computational difficulties with the Bayesian approach, then we coverthe usual resolutions of these difficulties, mostly based upon simulation. Theillustrations concentrate on missing variable models. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-33.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-33 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-33
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gourieroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gourieroux 
+Author-Workplace-Name: Crest 
+Author-Name: Joann Jasiak 
+Author-Name-First: Joann 
+Author-Name-Last: Jasiak 
+Author-Workplace-Name: Crest 
+Author-Name: Razvan Sufana 
+Author-Name-First: Razvan 
+Author-Name-Last: Sufana 
+Author-Workplace-Name: Crest 
+Title: The Wishart Autoregressive of Multivariate Stochastic Volatility 
+Abstract:  
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-32.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-32 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-32
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gourieroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gourieroux 
+Author-Workplace-Name: Crest 
+Author-Name: Razvan Sufana 
+Author-Name-First: Razvan 
+Author-Name-Last: Sufana 
+Author-Workplace-Name: Crest 
+Title: Derivative Pricing with Multivariate Stochastic Volatility : Application to Credit Risk 
+Abstract: This paper extends to the multiasset framework the closed-form solution for options withstochastic volatility derived in Heston (1993) and Ball and Roma (1994). This extensionintroduces a risk premium in the return equation and considers Wishart dynamics for theprocess of the stochastic volatility matrix, which is the multiasset analogue of the model ofCox, Ingersoll, and Ross (1985). This approach is used to extend Merton’s model (Merton(1974)) for corporate default to a framework with stochastic liability, stochastic volatilityand several firms. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-31.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-31 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-31
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patrick Gagliardini 
+Author-Name-First: Patrick 
+Author-Name-Last: Gagliardini 
+Author-Workplace-Name: Crest 
+Author-Name: Christian Gourieroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gourieroux 
+Author-Workplace-Name: Crest 
+Author-Name: Eric Renault 
+Author-Name-First: Eric 
+Author-Name-Last: Renault 
+Author-Workplace-Name: Crest 
+Title: Efficient Derivative Pricing by Extended Method of Moments 
+Abstract: In this paper we consider an incomplete market framework and explainhow to use jointlyobserv ed prices of the underlying asset and of some derivativeswritten on this asset for an efficient pricing of other derivatives. Thisquestion involves two types of moment restrictions, which can be writteneither for a given value of the conditioning variable or can be uniform withrespect to this conditioning variable. This distinction between local and uniformconditional moment restrictions leads to an extension of the GeneralizedMethod of Moments (GMM), a method in which all restrictions are assumeduniform. The Extended Method of Moments (XMM) provides estimators ofthe parameters with different rates of convergence: the rate is the standardparametric one for the parameters which are identifiable from the uniformrestrictions, whereas the rate can be nonparametric for the risk premiumparameters. We derive the (kernel) nonparametric efficiencyb ounds for estimatinga conditional moment of interest and prove the asymptotic efficiencyof XMM. To avoid misleading arbitrage opportunities in estimated derivativeprices, an XMM estimator based on an information criterion is introduced.The general results are applied in a stochastic volatilitymo del to get efficientderivatice prices, to measure the uncertaintyof estimated prices and toestimate the risk premium parameters. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-30.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-30 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-30
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patrice Bertail 
+Author-Name-First: Patrice 
+Author-Name-Last: Bertail 
+Author-Workplace-Name: Crest 
+Author-Name: Hugo Harari-Kermadec 
+Author-Name-First: Hugo 
+Author-Name-Last: Harari-Kermadec 
+Author-Workplace-Name: Crest 
+Author-Name: Denis Ravaille 
+Author-Name-First: Denis 
+Author-Name-Last: Ravaille 
+Author-Workplace-Name: Crest 
+Title: Divergence Empirique et Vraisemblance Empirique Généralisée 
+Abstract: In this paper, we generalize the results obtained with the Kullbackdistance (corresponding to empirical likelihood) and Cressie-Read metrics(generalized empirical likelihood) to general discrepancies, for someconvex functions satisfying a few regularity properties. In particular, weintroduce a new Bartlett correctable family of empirical discrepancies, theQuasi-Kullback, out of Cressie-Read family, which possess interesting nitesample properties. We conclude this work with some simulations in the multidimensionalcase for different discrepancies. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-29.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-29 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-29
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Pierre Biscourp 
+Author-Name-First: Pierre 
+Author-Name-Last: Biscourp 
+Author-Workplace-Name: Crest 
+Author-Name: Francis Kramarz 
+Author-Name-First: Francis 
+Author-Name-Last: Kramarz 
+Author-Workplace-Name: Crest 
+Title: Employment, Skill Structure and International Trade : Firm-level Evidence for France 
+Abstract: We use the French "Customs files", which provide an exhaustive account of the international tradetransactions carried out by firms across the period 1986-1992, to analyze the link between imports,exports, and the employment of manufacturing firms. Firms constantly involved in international tradethroughout the period experience higher job destruction rates, or lower job creation rates, than thosethat are not. The same firms also contribute massively to the observed decrease in the share ofproduction labor in overall employment, and to the decrease in the share of unskilled workers inproduction labor. However, the firms constantly involved in international trade through imports orexports turn out unsurprisingly to be the biggest firms. A simple analysis based on creation anddestruction rates therefore fails to disentangle the size and international trade effects.An analysis of variance of the link between changes in flows of international trade and changes in ourmeasures of firm employment, conditional on size as well as industry affiliation, shows that increasingimports are associated to decreasing employment. In particular, imports of so-called "finished goods",capturing the outsourcing abroad of part of the firm’s local production activities, have the strongestrelationship with the decrease in total employment, as well as (unskilled) production employment. Onthe other hand, exports tend to be associated with job creation, although this result depends on thenature of the exported product. Controlling for firm technological innovation throughout the perioddoes not alter the conclusions obtained on international trade. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-28.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-28 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-28
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Isabelle Mejean 
+Author-Name-First: Isabelle 
+Author-Name-Last: Mejean 
+Author-Workplace-Name: Crest 
+Title: Exchange Rate Movements and Export Prices an Empirical Analysis 
+Abstract: This paper studies the effect of changes in the exchange rates oninternational trade prices by estimating exchange rate pass-throughelasticities for the 500 largest exporting industries of six OECD countries.In around half of the industries, export prices appear sensitive toexchange rate movements, casting doubt on the assumption of a fullpass-through of exchange rate movements into import prices at theroot of the Purchasing Power Parity relation. The high heterogeneityof the results both between sectors and between national exporterssuggests a pre-eminent role for structural factors, rather than macroeconomicones in the explanation of the phenomenon. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-27.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-27 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-27
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Romuald Elie 
+Author-Name-First: Romuald 
+Author-Name-Last: Elie 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-David Fermanian 
+Author-Name-First: Jean-David 
+Author-Name-Last: Fermanian 
+Author-Workplace-Name: Crest 
+Author-Name: Nizar Touzi 
+Author-Name-First: Nizar 
+Author-Name-Last: Touzi 
+Author-Workplace-Name: Crest 
+Title: Optimal Greek Weight by Kernel Estimation 
+Abstract:  
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-26.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-26 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-26
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jacques Mairesse 
+Author-Name-First: Jacques 
+Author-Name-Last: Mairesse 
+Author-Workplace-Name: Crest 
+Author-Name: Pierre Mohnen 
+Author-Name-First: Pierre 
+Author-Name-Last: Mohnen 
+Author-Workplace-Name: Crest 
+Title: The Importance of R&D for Innovation : A Reassessment Using French Survey Data 
+Abstract: This paper compares the contribution of R&D to innovation in terms of the variousinnovation output measures provided by the third Community Innovation Survey (CIS 3) forFrench manufacturing firms and in terms of accounting for interindustry innovationdifferences. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-25.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-25 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-25
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: David Sraer 
+Author-Name-First: David 
+Author-Name-Last: Sraer 
+Author-Workplace-Name: Crest 
+Author-Name: David Thesmar 
+Author-Name-First: David 
+Author-Name-Last: Thesmar 
+Author-Workplace-Name: Crest 
+Title: Performance and Behavior of Family Firms : Evidence from the French Stock Market 
+Abstract: We look at the corporate performance of family firms listed on the Frenchstock exchange between 1994 and 2000. On the French stock market, approximatelyone third of the firms are widely held, another third are founder controlledand the remaining third are heir controlled family firms. We find that family firmslargely outperform widely held corporations. This result holds for founder controlledfirms, but more surprisingly also for heir managed firms. To explain this,we provide evidence consistent with the fact that, because of their different timehorizons, heir managed corporations have a comparative advantage at enforcingimplicit insurance contracts with their labor force. More specifically, we find that:(1) employment in heir managed firms is less sensitive to industry shocks and (2)heirs pay lower wages. Finally, we discuss issues related to the endogeneity of performance/family regressions looking both at delisting and transitions from familyto non-family status. We conclude that these issues may lead us to overestimatethe performance of heirs compared to professionally managed firms, but to underestimatethe performance of heirs when compared to widely held firms. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-24.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-24 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-24
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Guy Laroque 
+Author-Name-First: Guy 
+Author-Name-Last: Laroque 
+Author-Workplace-Name: Crest 
+Title: Indirect Taxation is Superfluous under Separability and Taste Homogeneity : A Simple Proof 
+Abstract: Indirect taxation is of no use when nonlinear income taxation is available in aneconomy where everyone has the same taste for goods: an elementary proof ofthis result, due to Atkinson and Stiglitz (1976), is provided. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-23.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-23 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-23
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Emmanuel Guerre 
+Author-Name-First: Emmanuel 
+Author-Name-Last: Guerre 
+Author-Workplace-Name: Crest 
+Title: Design-Adaptive Pointwise Nonparametric Regression Estimation for Recurrent Markov Time Series 
+Abstract: A general framework is proposed for (auto)regression nonparametric estimationof recurrent time series in a class of Hilbert Markov processes with a Lipschitzconditional mean. This includes various nonstationarities by relaxing usual dependenceassumptions as mixing or ergodicity, which are replaced with recurrence. The cornerstoneof design-adaptation is a data-driven bandwidth choice based on an empirical biasvariance tradeoff, giving rise to a random consistency rate for a uniform kernel estimator.The estimator converges with this random rate, which is the optimal minimaxrandom rate over the considered class of recurrent time series. Extensions to general kernelestimators are investigated. For weak dependent time-series, the order of the randomrate coincides with the deterministic minimax rate previously derived. New deterministicestimation rates are obtained for modified Box-Cox transformations of Random Walks. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-22.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-22 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-22
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Eric Gautier 
+Author-Name-First: Eric 
+Author-Name-Last: Gautier 
+Author-Workplace-Name: Crest 
+Title: Large Deviations and Support Results for Nonlinear Schrödinger Equations with Additive Noise and Applications 
+Abstract: Sample path large deviations for the laws of the solutions of sto-chastic nonlinear SchrÄodinger equations when the noise converges to zero arepresented. The noise is a complex additive gaussian noise. It is white in timeand colored space wise. The solutions may be global or blow-up in ¯nite time,the two cases are distinguished. The results are stated in trajectory spacesendowed with projective limit topologies. In this setting, the support of thelaw of the solution is also characterized. As a consequence, results on the lawof the blow-up time and asymptotics when the noise converges to zero areobtained. An application to the transmission of solitary waves in ¯ber opticsis also given. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-21.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-21 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-21
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Khaled Diaw 
+Author-Name-First: Khaled 
+Author-Name-Last: Diaw 
+Author-Workplace-Name: Crest 
+Author-Name: Jérôme Pouyet 
+Author-Name-First: Jérôme 
+Author-Name-Last: Pouyet 
+Author-Workplace-Name: Crest 
+Title: Competition, Incomplete Discrimination and Versioning 
+Abstract: Producers of software viewers commonly offer basic versions of their products for freewhile more sophisticated versions are highly priced, thereby providing less attractive orlower valuations consumers with larger utility levels. We give some foundations to thisoutcome called versioning. We consider a duopoly in which firms offer differentiated goodsto a representative consumer; the buyer has distinct marginal valuations for the quality ofthe products; each producer perfectly knows the consumer’s taste for its own product, butremains uninformed about its taste for the rival’s product.When each product cannot be purchased in isolation of the other one, a phenomenon ofendogenous preferences arises since a firm’s offer to the consumer depends on the informationunknown by the rival firm. Multiple equilibria emerge and the consumer’s rent increases withhis valuation for one product and decreases with the valuation for the other product. Bycontrast, when each product can be purchased in isolation of the other one, at the uniqueequilibrium consumers with larger valuations for a product earn higher rents.The analysis is undertaken under two alternative pricing policies: in the partially-discriminatorycase, producers make use of the known information only; in the fully-discriminatorycase, each producer second-degree price discriminates the consumer according to the unknowninformation. We show that, sometimes, firms prefer partial to full discrimination,i.e., strategic ignorance of consumers’ tastes for the rival brand softens competition. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-20.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-20 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-20
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Marie-Laure Allain 
+Author-Name-First: Marie-Laure 
+Author-Name-Last: Allain 
+Author-Workplace-Name: Crest 
+Author-Name: Claire Chambolle 
+Author-Name-First: Claire 
+Author-Name-Last: Chambolle 
+Author-Workplace-Name: Crest 
+Title: Loss-leaders Banning Laws as Vertical Restraints 
+Abstract: This paper explores the indirect in‡ationary mechanism allowed byloss leaders banning laws. In a model where a monopolist producer sells his productthrough vertically separated and di¤erentiated retailers, we show that the ban of resaleat a loss can be used strategically by the producer to increase his wholesale price andpay the retailers through negotiated listing fees, thus raising his profit. The ban turnswholesale prices into ‡oor prices, thus increasing resale price and lessening consumers’welfare. These results are robust if the listing fees are two-part tari¤. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-19.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-19 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-19
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Michel Grandmont 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Grandmont 
+Author-Workplace-Name: Crest 
+Title: Fiscally Stable Income Distributions under Majority Voting and Bargaining Sets 
+Abstract: We explore two variants of the Bargaining Set in a simple majority gameon income distributions in order to understand the apparent stability of taxschedules in democratic societies, despite the fact that the core of such gamesis empty (no majority Condorcet winner). Those variants are sharper thanin the literature (Mas-Colell (1989), Shitovitz (1989), Zhou (1994)), by requiringthat counterobjections try to garantee their initial income levels toall members of the minority who stand to lose in an objection. A first variantdefines as usual an income disbribution to be stable if there is no objectionagainst it that is "justified", i.e. for which there is no counterobjection satisfyingthe above requirement. A second variant alllows objecting majoritiesto look one more step ahead. An objection is "weakly justified" if, wheneverthere is a counterobjection, the objecting majority can beat it while guaranteeingtheir income levels to all of its members. An income distribution isstongly stable if there is no weakly justified objection against it.These two variants generate sharper solution sets than when applied tolarge market games as in Mas-Colell (1989), Shitovitz(1989). An incomedistribution is stable if and only if its Lorenz curve has no point in commonwith the graph C of f : [1=2; 1] ! [0; 1], with f (b) = 1¡1= (2b) ; for b > 1=2:It is strongly stable if and only if it is the egalitarian one. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-18.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-18 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-18
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Michel Delecroix 
+Author-Name-First: Michel 
+Author-Name-Last: Delecroix 
+Author-Workplace-Name: Crest 
+Author-Name: Marian Hristache 
+Author-Name-First: Marian 
+Author-Name-Last: Hristache 
+Author-Workplace-Name: Crest 
+Author-Name: Valentin Patilea 
+Author-Name-First: Valentin 
+Author-Name-Last: Patilea 
+Author-Workplace-Name: Crest 
+Title: On Semiparametric estimation in Single-Index Regression 
+Abstract: In this paper we analyze a large class of semiparametric M¡estimators for single-index models, including semiparametric quasi-likelihood and semiparametric maximumlikelihood estimators. Some possible applications to robustness are also mentioned. Thede¯nition of these estimators involves a kernel regression estimator for which a bandwidthrule is necessary. Given the semiparametric M¡estimation problem, we propose a naturalbandwidth choice by joint maximization of theM¡estimation criterion with respect to theparameter of interest and the bandwidth. In this way we extend a methodology ¯rst in-troduced by HÄardle, Hall and Ichimura (1993) for semiparametric least-squares. We proveasymptotic normality for our semiparametric estimator. We derive the asymptotic equiv-alence between our bandwidth and the optimal bandwidth obtained through weightedcross-validation. Empirical evidence obtained from simulations suggests that our band-width improves the higher order asymptotics of the semiparametric M¡estimator whenit replaces the usual bandwidth chosen by cross-validation. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-17.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-17 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-17
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Arthur Charpentier 
+Author-Name-First: Arthur 
+Author-Name-Last: Charpentier 
+Author-Workplace-Name: Crest 
+Author-Name: Alessandro Juri 
+Author-Name-First: Alessandro 
+Author-Name-Last: Juri 
+Author-Workplace-Name: Crest 
+Title: Limiting Dependence Structure for Credit Defaults 
+Abstract:  
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-16.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-16 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-16
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Lesnard 
+Author-Name-First: Laurent 
+Author-Name-Last: Lesnard 
+Author-Workplace-Name: Crest 
+Author-Name: Thibaut de Saint-Pol 
+Author-Name-First: Thibaut 
+Author-Name-Last: de Saint-Pol 
+Author-Workplace-Name: Crest 
+Title: Introduction aux Méthodes d’Appariement Optimal (Optimal Matching Analysis) 
+Abstract: This working paper aims at introducing a new statistical technique whichallows to describe sequences: Optimal Matching Analysis (OMA). Borrowed tobiology, this technique is based on rather simple principles that can be adaptedto suit the theoretical requirements of many analyses. Since OMA is not basedon any causal assumption, this method is particularly of interest to sociologiststo analyze action as a process. Two applications of this method to time-use dataare proposed in order to demonstrate its flexibility but also its sociologicalinterest. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-15.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-15 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-15
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Thibault Gadjos 
+Author-Name-First: Thibault 
+Author-Name-Last: Gadjos 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-Marc Tallon 
+Author-Name-First: Jean-Marc 
+Author-Name-Last: Tallon 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-Christophe Vergnaud 
+Author-Name-First: Jean-Christophe 
+Author-Name-Last: Vergnaud 
+Author-Workplace-Name: Crest 
+Title: Coping with Imprecise Information : A Decision Theoretic Approach 
+Abstract: We provide a model of decision making under uncertainty in which the decision maker reacts toimprecision of the available data. Data is represented by a set of probability distributions. Weaxiomatize a decision criterion of the maxmin expected utility type, in which the revealed setof priors explicitly depends on the available data. We then characterize notions of comparativeaversion to imprecision of the data as well as traditional notions of risk aversion. Interestingly,the study of comparative aversion to imprecision can be done independently of the utilityfunction, which embeds risk attitudes. We also give a more specific result, in which the functionalrepresenting the decision maker’s preferences is the convex combination of the minimumexpected utility with respect to the available data and expected utility with respect to a subjectiveprobability distribution, interpreted as a reference prior. This particular form is shown tobe equivalent to some form of constant aversion to imprecision. We finally provide examples ofapplications first to unanimity rankings of imprecision and risk and then to optimal risk sharingarrangements. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-14.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-14 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-14
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Harris Selod 
+Author-Name-First: Harris 
+Author-Name-Last: Selod 
+Author-Workplace-Name: Crest 
+Author-Name: Yves Zenou 
+Author-Name-First: Yves 
+Author-Name-Last: Zenou 
+Author-Workplace-Name: Crest 
+Title: City Structure, Job Search and Labor Discrimination. Theory and Policy Implications 
+Abstract: We consider a search-matching model in which black workers are discriminated againstand the job arrival rates of all workers depend on social networks as well as distance to jobs.Location choices are driven by the racial preferences of households (both blacks and whites)consciously choosing to trade off proximity to neighbors of similar racial backgrounds forproximity to jobs. Because of coordination failures in the location choices, multiple urbanequilibria emerge. There is a Spatial-Mismatch Equilibrium in which blacks reside far awayfrom jobs and experience high unemployment rates and a Spatial-Match Equilibrium in whichblacks are closer to jobs and experience lower unemployment rates. Under some reasonablecondition, we demonstrate that all workers are better off in the Spatial-Match Equilibrium.We then consider two policies: affirmative action, and employment subsidies to the firmswhich hire black workers. We show that the optimal policy requires imposing higher quotasin cities in which black workers reside far away from jobs than in cities in which they livecloser to jobs. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-13.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-13 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-13
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Calvet 
+Author-Name-First: Laurent 
+Author-Name-Last: Calvet 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-Michel Grandmont 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Grandmont 
+Author-Workplace-Name: Crest 
+Author-Name: Isabelle Lemaire 
+Author-Name-First: Isabelle 
+Author-Name-Last: Lemaire 
+Author-Workplace-Name: Crest 
+Title: Aggregation oh Heterogeneous Beliefs, Asset Pricing and Risk Sharing in Complete Financial Markets 
+Abstract: We propose a method to aggregate heterogeneous individual beliefs, givena competitive equilibrium in complete asset markets, into a single "marketprobability" such that it generates, if commonly shared by all investors, thesame marginal valuation of assets by the market (the same equilibrium prices)as well as by each individual investor. As a result of the aggregation process,the market portfolio may have to be scalarly adjusted, upward or downward,a re‡ection of an "aggregation bias" due to the diversity of beliefs.From a "dual" viewpoint, the standard construction of an "expected utilitymaximizing aggregate investor" designed to "represent" the economy inequilibrium, is shown to be also valid in the case of heterogeneous beliefs,modulo the above scalar adjustment of the market portfolio, thereby generatingan "Adjusted" version of the "Consumption based Capital Asset PricingModel" (ACCAPM). The allocation of aggregate and individual risks (mutualization)is then analyzed in relation to deviations of individual beliefsfrom the aggregate "market probability". Finally, we identify the channelsthrough which the distributions, among investors, of individual beliefs and ofother microeconomic characteristics (incomes, attitudes toward risk), do affectpricing of risky assets and thus may, or may not, contribute to explainingsuch challenges as the so-called "equity premium puzzle". 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-12.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-12 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-12
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Thierry Magnac 
+Author-Name-First: Thierry 
+Author-Name-Last: Magnac 
+Author-Workplace-Name: Crest 
+Author-Name: Eric Maurin 
+Author-Name-First: Eric 
+Author-Name-Last: Maurin 
+Author-Workplace-Name: Crest 
+Title: Partial Identification in Monotone Binary Models : Discrete Regressors and Interval Data 
+Abstract: We investigate inference in semi-parametric binary regression models, y = 1(x¯ +v+² > 0) when ² is assumed uncorrelated with a set of instruments z, ² is independentof v conditionally on x and z, and the conditional support of ² is su¢ciently smallrelative to the support of v. We characterize the set of observationally equivalentparameters ¯ when interval data only are available on v or when v is discrete. Whenthere exist as many instruments z as variables x, the sets within which lie the scalarcomponents ¯k of parameter ¯ can be estimated by simple linear regressions. Also, inthe case of interval data, it is shown that additional information on the distribution ofv within intervals shrinks the identification set. Namely, the closer to uniformity thedistribution of v is, the smaller the identification set is. Point identification is achievedif and only if v is uniform within intervals. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-11.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-11 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-11
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Anne-Sophie Cousteaux 
+Author-Name-First: Anne-Sophie 
+Author-Name-Last: Cousteaux 
+Author-Workplace-Name: Crest 
+Author-Name: Yannick Lemel 
+Author-Name-First: Yannick 
+Author-Name-Last: Lemel 
+Author-Workplace-Name: Crest 
+Title: Etude de l’Homophilie Sociopro-fessionnelle à travers l’enquête contacts 
+Abstract: We know that there is in our companies(societies) a tendency to the homogamie. What ishe(it) in the friendly relations? Does the choice of the friends answer the same logic of socialnearness as that of the spouse? In statistical terms, to answer this question means wondering ifwe observe a quasi-diagonal structure of the picture(board) of contingency crossing the socialcategory of a person with that of his friend. This note will lean on the inquiry " Contactsbetween the persons ", realized in 1982-83, to study the structure of such paintings(boards).Three methods will be used and their compared results: the analysis of the binarycorrespondences (for whom(which) we used the SPAD software), the models RC of Goodman(used software: Lem) and the multidimensional scaling (used software: HIS(ITS,HER)). Weshall examine, in particular, in which measure this possible quasi-diagonal structure can beused to build scales(ladders) of social nearness. The comparison of scales(ladders) calculatedat the first two levels of the wordlist of the social and occupational groups will allow to judgeof the reliability of the order of obtained status. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-10.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-10 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-10
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jorge A, Ferrando 
+Author-Name-First: Jorge A, 
+Author-Name-Last: Ferrando 
+Author-Workplace-Name: Crest 
+Author-Name: Jean J, Gabszewicz 
+Author-Name-First: Jean J, 
+Author-Name-Last: Gabszewicz 
+Author-Workplace-Name: Crest 
+Author-Name: Didier Laussel 
+Author-Name-First: Didier 
+Author-Name-Last: Laussel 
+Author-Workplace-Name: Crest 
+Author-Name: Nathalie Sonnac 
+Author-Name-First: Nathalie 
+Author-Name-Last: Sonnac 
+Author-Workplace-Name: Crest 
+Title: Two-Sided Network Effects and Competition : An Application to Media Industries 
+Abstract: Intermarket network externalities take place when the utility of a good produced in a givenindustry varies with the size of the demand for a good produced in another. A particularlysignificant example of this phenomenon is provided by the interaction between the media andadvertising industries. Media consumers vary according to their willingness to pay for themedia good, which depends on the advertising volume. Advertisers vary according to theirwillingness to pay for an ad, which also depends on the audience reached. We model asituation of competition between two content providers who are rivals in both the media andadvertising industries, choosing simultaneously the newspapers prices and the advertisingrates. We characterise the equilibria of the game and explore how they depend on audienceattitudes towards advertising. Our main finding is that two-sided interactions may induce exitby one of the media companies from either only the advertising market or both markets. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-09.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-09 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-09
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Anna Bassanini 
+Author-Name-First: Anna 
+Author-Name-Last: Bassanini 
+Author-Workplace-Name: Crest 
+Author-Name: Jérôme Pouyet 
+Author-Name-First: Jérôme 
+Author-Name-Last: Pouyet 
+Author-Workplace-Name: Crest 
+Title: Strategic Choice of Financing Systems in Regulated and Interconnected Industries 
+Abstract: The growing importance of inter-network exchanges in infrastructure-based utilities influencesregulatory choices and access pricing for downstream services using the networks. Weanalyze this problem in a setting where the infrastructure managers of two bordering countriesare in charge of pricing the access to their networks for downstream transport firms thatprovide international services. Network costs can be financed either through public fundsand user charges. Access prices are affected by the incomplete internalization of consumers’surplus and infrastructure costs; we analyze how this distortion at the access pricing levelgenerates a distortion in the levels of public funds dedicated to infrastructure financing.Because of these distortions, it turns out that in a non-cooperative setting the secondbestoutcome might consist in the simultaneous adoption of the no-subsidy system. However,multiple equilibria typically exist and the second-best outcome is never a stable equilibrium.Other properties of the different possible equilibria are studied, as well as the impact ofsupra-national policies aimed at encouraging the development of international services.The coordination problems deriving from the existence of multiple equilibria can, sometimes,be solved by separating the choice of a regulatory mode from the access pricing stage,thereby allowing the infrastructure managers to commit to use a specific financing systembefore setting the access price. However, our analysis unveils that, since the choice a regulatorymode in a country strategically affects the pricing of access in the other country,non-cooperative infrastructure managers might have free-riding incentives when decidingthe financing system for their own network. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-08.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-08 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-08
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patricia Charletty 
+Author-Name-First: Patricia 
+Author-Name-Last: Charletty 
+Author-Workplace-Name: Crest 
+Author-Name: Marie-Cécile Fagart 
+Author-Name-First: Marie-Cécile 
+Author-Name-Last: Fagart 
+Author-Workplace-Name: Crest 
+Author-Name: Saïd Souam 
+Author-Name-First: Saïd 
+Author-Name-Last: Souam 
+Author-Workplace-Name: Crest 
+Title: Real Market Concentration through Partial Acquisitions 
+Abstract: We study horizontal partial acquisitions in an oligopolistic industry in the absence of synergies.Contrary to existing results, we find that a dominant shareholder may choose to acquire sharesin a competitor although the aggregate profit of the group of firms under his control, and eventhe greater group of firms in which he has a stake, is reduced. This is due to a "favorite" e¤ect:after the acquisition, the dominant shareholder will favor the firm in which he eventually holdsthe relatively higher share to the detriment of shareholders of the other firms. For this reason, ablock of shares can be bought at a discount when the value of the firm of the initiator decreasespost acquisition. Moreover, we show that the existence of initial silent toeholds in rivals enhancesthe incentive for a dominant shareholder to buy shares in other firms in the industry, whereascontrolling ones may discourage them. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-07.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-07 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-07
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Dimitri Karlis 
+Author-Name-First: Dimitri 
+Author-Name-Last: Karlis 
+Author-Workplace-Name: Crest 
+Author-Name: Valentin Patilea 
+Author-Name-First: Valentin 
+Author-Name-Last: Patilea 
+Author-Workplace-Name: Crest 
+Title: Bootstrap Confidence Intervals in Mixtures of Discrete Distributions 
+Abstract: The problem of building bootstrap con¯dence intervals for small probabilitieswith count data is considered. The true probability distribution generating the in-dependent observations is supposed to be a mixture of a given family of power seriesdistributions. The mixing distribution is estimated by nonparametric maximum like-lihood and the corresponding mixture is used for resampling. We build percentile¡tand Efron percentile bootstrap con¯dence intervals for the probabilities and we provetheir consistency in probability. The theoretical results are supported by simulationexperiments for Poisson and Geometric mixtures. We compare percentile¡t andEfron percentile bootstrap intervals with other eight bootstrap or asymptotic theorybased intervals. It appears that Efron percentile bootstrap interval outperforms thecompetitors in terms of coverage probability and length. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-06.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-06 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-06
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Valentin Patilea 
+Author-Name-First: Valentin 
+Author-Name-Last: Patilea 
+Author-Workplace-Name: Crest 
+Author-Name: Jean-Marie Rolin 
+Author-Name-First: Jean-Marie 
+Author-Name-Last: Rolin 
+Author-Workplace-Name: Crest 
+Title: Product-Limit Estimators of the Survival Function with Twice Censored Data 
+Abstract: A model for competing (resp. complementary) risks survival data where the failure time can beleft (resp. right) censored is proposed. Product-limit estimators for the survival functions of theindividual risks are derived. We deduce the strong convergence of our estimators on the wholereal half-line without any additional assumption and their asymptotic normality underconditions concerning only the observed distribution. When the observations are generatedaccording to the double censoring model introduced by Turnbull (1974), the product-limitestimators represent upper and lower bounds for Turnbull's estimator. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-05.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-05 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-05
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jérôme Foncel 
+Author-Name-First: Jérôme 
+Author-Name-Last: Foncel 
+Author-Workplace-Name: Crest 
+Author-Name: Marian Hristache 
+Author-Name-First: Marian 
+Author-Name-Last: Hristache 
+Author-Workplace-Name: Crest 
+Author-Name: Valentin Patilea 
+Author-Name-First: Valentin 
+Author-Name-Last: Patilea 
+Author-Workplace-Name: Crest 
+Title: Semiparametric Single-index Poisson Regression Model with Unobserved Heterogeneity 
+Abstract: We propose a two-step semiparametric pseudo-maximum likelihood procedure forsingle-index regression models where the conditional variance is a known function of theregression and an additional parameter. The Poisson single-index regression model withmultiplicative unobserved heterogeneity is an example of such a semiparametric model.Our procedure is based on linear exponential densities with nuisance parameter. Thenuisance parameter is estimated in a preliminary step and its estimate is used to buildthe pseudo-likelihood criterion for the second step. This pseudo-likelihood criterioncontains a nonparametric estimate of the index regression and therefore a rule forchoosing the smoothing parameter is needed. We propose an automatic and naturalrule based on the joint maximization of the pseudo-likelihood with respect to the indexparameter and the smoothing parameter. We derive the asymptotic properties of thesemiparametric estimator of the index parameter and the asymptotic behavior of our`optimal' smoothing parameter. The ¯nite sample performances of our methodologyare analyzed in a simulation experiment. An application to real data is also provided. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-04.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-04 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-04
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Loisel 
+Author-Name-First: Olivier 
+Author-Name-Last: Loisel 
+Author-Workplace-Name: Crest 
+Title: Interest Rate Rules Ensuring Strong Local Equilibrium Determinacy 
+Abstract: In this paper we look for interest rate rules ensuring strong local equilibrium determinacy,i.e. making sure that there is a unique equilibrium starting out in the neighbourhood of thesteady state and that this equilibrium remains constantly in that neighbourhood. We showin a general framework that such interest rate rules exist and in the more specific frameworkof the canonical New Keynesian model that they are necessarily forward-looking, that is tosay that they make the nominal interest rate conditional on the private agents’ expectations.We also characterize the set of such interest rate rules implementing the optimal equilibriumunder discretion or under commitment (for a closed economy or a small open economy witha flexible exchange rate) or the fixed exchange rate equilibrium (for a small open economy)in this model. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-03.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-03 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-03
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Yves Dauxois 
+Author-Name-First: Jean-Yves 
+Author-Name-Last: Dauxois 
+Author-Workplace-Name: Crest 
+Author-Name: Agathe Guilloux 
+Author-Name-First: Agathe 
+Author-Name-Last: Guilloux 
+Author-Workplace-Name: Crest 
+Author-Name: Syed N. U. A. Kirmani 
+Author-Name-First: Syed N. U. A.
+Author-Name-Last: Kirmani 
+Author-Workplace-Name: Crest 
+Title: Estimation in a Competing Risks Proportional Hazards Model Under Length-biased Sampling with Censoring 
+Abstract: Consider a population of individuals who experience two causes of death.We observe the ones alive at time t0 and follow them until death or possiblecensoring time. Given this length biased sample, we introduce an estimator ofthe survival function of "initial survival times" (i.e. for the entire population)under the assumption of proportional hazards for the two causes of death. Thelarge sample behavior of our estimator is also studied. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-02.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-02 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-02
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Yves Dauxois 
+Author-Name-First: Jean-Yves 
+Author-Name-Last: Dauxois 
+Author-Workplace-Name: Crest 
+Author-Name: Agathe Guilloux 
+Author-Name-First: Agathe 
+Author-Name-Last: Guilloux 
+Author-Workplace-Name: Crest 
+Title: Estimating the Cumulative incidence Functions under Length-biased Sampling 
+Abstract: Consider a population of individuals who experience K different causes of death.We observe the ones alive at time t0 and follow them until death or possiblecensoring time. Given this length biased sample, we introduce estimators ofthe cumulative incidence functions of "initial survival times" (i.e. for the entirepopulation) in a competing risks setup. The large sample behavior of our estimatorsis studied and tests for equality of cumulative incidence functions aredeveloped. 
+Length:  
+Creation-Date: 2004 
+File-URL: https://crest.science/RePEc/wpstorage/2004-01.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2004-01 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2004-01

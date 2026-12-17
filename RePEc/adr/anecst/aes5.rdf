@@ -1,0 +1,101 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Edmond Malinvaud
+Title: Capital productif, incertitudes et profitabilité
+Handle: RePEc:adr:anecst:y:1987:i:5:p:1-36
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 1-36
+File-URL: http://www.jstor.org/stable/20075634
+File-Format: text/html
+Abstract: The productive capacity that a firm would choose must mainly depend on its expectations concerning future demand and the profitability of production. The desired capital intensity must mainly depend on the relative cost of capital with respect to labor. In order to study conditions under which these two propositions apply, one discusses a model in which uncertainty of future prospects and irreversibility of investment play the major roles.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: James Chan-Lee
+Author-Name: Raymond Torres
+Title: q de Tobin et taux d'accumulation en France
+Handle: RePEc:adr:anecst:y:1987:i:5:p:37-48
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 37-48
+File-URL: http://www.jstor.org/stable/20075635
+File-Format: text/html
+Abstract: This article presents an estimate of Tobin's average q based on financial market expectations. When marginal q exceeds unity it is profitable to invest, however, only average q is observable. Due to uncertainty linked to demand constraints, average q can differ from marginal q; thus an investment equation based on average q requires a proxy for uncertainty. This type of specification explains the rate of investment in France quite well.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pierre Villa
+Title: Régles de gestion du taux d'intérêt
+Handle: RePEc:adr:anecst:y:1987:i:5:p:49-76
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 49-76
+File-URL: http://www.jstor.org/stable/20075636
+File-Format: text/html
+Abstract: Considering that the interest rate is the only monetary instrument, we characterize the rules for stabilizing prices and output in a rational expectations model with wages' indexation. The optimal rules depend on the relative information of government and private agents. For instance, the interest rate must be positively related to the price level if the government can identify supply and demand shocks. Indexing the interest rate on the inflation rate or on the rate of growth of the money stock leads to hyperinflation or has destabilizing effects on prices. At least, the knowledge of the money stock, whether it gives an information advantage to the government or not, does not lead to simple monotonic rules. Indeed, the sign of the link between the interest rate and the money stock depends on the parameters of the money demand, on the nature of the shocks, on their stochastic characteristics and on the government final targets, prices or output. This proves the danger of money targetting. The rational expectations hypothesis does not globally alter the results of a standard keynesian model.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Paul A. Grout
+Author-Name: François Laisney
+Title: The Effects of the Dispersion of Shareholdings on Performance of Owner Controlled Firms
+Handle: RePEc:adr:anecst:y:1987:i:5:p:77-87
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 77-87
+File-URL: http://www.jstor.org/stable/20075637
+File-Format: text/html
+Abstract: The paper considers a model of the firm in which management acts to maximize share-holder welfare (i. e. owner controlled) and bargains over wages and employment with existing workers. The main result of the paper is that the performance of owner controlled firms will be independent of the dispersion of shareholdings for all values of shareholders non-firm wealth if and only if shareholders are risk neutral.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Joseph A. Machak
+Author-Name: W. Allen Spivey
+Author-Name: William J. Wrobleski
+Title: A Multiple Time Series Approach to Analyzing and Forecasting the Major French Monetary Aggregates
+Handle: RePEc:adr:anecst:y:1987:i:5:p:89-107
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 89-107
+File-URL: http://www.jstor.org/stable/20075638
+File-Format: text/html
+Abstract: The seasonally adjusted French monetary aggregates M1, M2, and M3 are analyzed and forecasted by a multiple time series model. Two principal features of the analysis are the modelling of the variance-covariance structure of the joint distribution of the aggregates and the allocation of the aggregates to permanent and transient sources by means of an allocation parameter which is estimated from the data. The forecasting performance of the multiple model  is compared to that of univariate random walk and ARIMA models.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Esmeralda Gonçalves
+Title: Une généralisation des processus ARMA
+Handle: RePEc:adr:anecst:y:1987:i:5:p:109-145
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 109-145
+File-URL: http://www.jstor.org/stable/20075639
+File-Format: text/html
+Abstract: The aim of this paper is the introduction of a class of models generalizing the usual ARMA models and giving possible solutions for two difficulties encountered in ARMA modelling, the identification step, i.e. the estimation of the autoregressive and moving average orders, and the phenomenas of under and over differencing. The studied processes, called MADE processes (Moving Average satisfying a Difference Equation) are regular stationnary processes, whose infinite moving average expansion: has coefficients satisfying a difference equation with coefficients which are polynomials of degree 1. We discuss the existence and the uniqueness of such processes, we verify that this class contains as particular cases the ARMA processes and the long memory models studied by Granger. Then we give a number of results concerning the autocovariance function, the spectral density function...
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Dominique Ladiray
+Author-Name: Nicole Roth
+Title: Lissage robuste de séries chronologiques. Une étude expérimentale.
+Handle: RePEc:adr:anecst:y:1987:i:5:p:147-181
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 147-181
+File-URL: http://www.jstor.org/stable/20075640
+File-Format: text/html
+Abstract: The visual information on a series may be greatly enhanced by computing and plotting smoothed points. Among the methods employed, non-linear smoothers based upon running medians provide a practical method of extracting a smooth curve from data involving long-tailed or contaminated noise. This article summarises some of the smoothers introduced by Tukey and Velleman and attempts to define logical rules for combining elementary operators. The smoothers thus defined are then analysed by means of Monte-Carlo studies in order to test their robustness and lowpass transter characteristics. Finally, some practical rules are derived.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Claude Deville
+Title: Sur la durée d'observation dans les enquêtes à carnets de compte
+Handle: RePEc:adr:anecst:y:1987:i:5:p:183-195
+Journal: Annals Of Economics and Statistics
+Year: 1987
+Issue: 5
+Pages: 183-195
+File-URL: http://www.jstor.org/stable/20075641
+File-Format: text/html
+Abstract: Surveys of consumption often rest on household records of expenditures over a given period. With the aid of a model relating to dates and amounts of purchases, one can drive conditions for the repartition in time of the observations thats yield unbiased estimates of annual spending. An exact formula for the variance of the estimator follows. It is possible also to derive some rules that permit improving the accuracy of the surveys, especially those concerning periodic purchases.
+

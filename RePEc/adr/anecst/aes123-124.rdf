@@ -1,0 +1,232 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Serge Darolles
+Author-Name: Christian Gouriéroux
+Author-Name: Sébastien Laurent
+Title: Introduction
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:7-8
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 7-8
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0007
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0007
+Abstract: 
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Francq
+Author-Name: Jean-Michel Zakoïan
+Title: Looking for Efficient QML Estimation of Conditional VaRs at Multiple Risk Levels
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:9-28
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 9-28
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0009
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0009
+Classification-JEL: C13, C22, C58
+Keywords: Asymmetric Power GARCH, Distortion Risk Measures, Estimation Risk, Non-Gaussian Quasi-Maximum Likelihood, Value-at-Risk
+Abstract: We consider joint estimation of conditional Value-at-Risk (VaR) at several levels - within the framework of general GARCH-type models. The conditional VaR at level a is expressed as the product of the volatility and the opposite of the ? -quantile of the innovation. A standard method is to estimate the volatility parameters by Gaussian Quasi-Maximum Likelihood (QML) in a first step, and to use the residuals for estimating the innovation's quantiles in a second step. We argue that the Gaussian QML may be inefficient with respect to more general QML and can even be in failure for heavy tailed conditional distributions. We therefore study - for a vector of risk levels - a two-step procedure based on a generalized QML. For a portfolio of VaRs at different levels, confidence intervals accounting for both market and estimation risks are deduced. An empirical study based on stock indices illustrates the theoretical results.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alexis Bienvenüe
+Author-Name: Christian Y. Robert
+Title: Systemic Tail Risk Distribution
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:29-52
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 29-52
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0029
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0029
+Classification-JEL: C58, E44, G17, G21
+Keywords: Systemic Risk, Financial Crises, Heavy Tails, Multivariate Extreme Value Theory
+Abstract: We introduce the systemic tail risk distribution of a financial market to characterize the asset return linkages during financial crisis. This distribution provides the probabilities that several assets of a market lose a large part of their nominal value given that the price of at least one of them collapses. It introduces a new way of assessing the stability of a financial market during potential systemic risk events. We propose a new type of multivariate extreme value distribution for high-dimensional vectors to model the extremal dependence between asset prices, and we use efficient likelihood inference methods to estimate the parameters of the systemic tail risk distribution. Our real data show that the empirical static systemic tail risk distribution is U-shaped, while the empirical conditional distribution is L-shaped.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jérôme Lahaye
+Title: Currency Risk: Comovements and Intraday Cojumps
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:53-76
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 53-76
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0053
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0053
+Classification-JEL: C12, C14, C15, C32, C33, C58, F31, G12, G14, G15
+Keywords: Cojump, Jump, Bootstrap, Diffusion, Brownian, Semimartingale, High-Frequency, Risk, Diversification, Foreign Exchange, Correlation, Crisis, Tail
+Abstract: This paper identifies sources of risk in currency returns. We investigate intraday jump intensity in 6 foreign exchange markets (EUR/USD, USD/JPY, USD/CHF, GBP/USD, AUD/USD and USD/CAD) as well as bivariate cojumps in the related 15 market pairs. We use the Lee-Mykland test for jumps and a simple bootstrap approach to identify bivariate cojumps with intraday returns and realized measures. Cojump patterns such as cojump sign, or occurrence timing, are to some extent consistent with U.S. news causing cojumps. Whereas jump intensity is rather similar throughout markets, we find substantial heterogeneity in the way market pairs are connected through cojumps.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Anne Péguin-Feissolle
+Author-Name: Bilel Sanhaji
+Title: Tests of the Constancy of Conditional Correlations of Unknown Functional Form in Multivariate GARCH Models
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:77-101
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 77-101
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0077
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0077
+Classification-JEL: C22, C45, C58
+Keywords: Multivariate GARCH, Neural Network, Taylor Expansion
+Abstract: We introduce two tests for the constancy of conditional correlations of unknown functional form in multivariate GARCH models. The first test is based on artificial neural networks and the second on a Taylor expansion of each unknown conditional correlation. They can be seen as general misspecification tests for a large set of multivariate GARCH-type models. We investigate their size and their power through Monte Carlo experiments. Moreover, we study the robustness of these tests to nonnormality by simulating some models, such as the GARCH - t and Beta - t - EGARCH. We give some illustrative empirical examples based on financial data.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Luc Bauwens
+Author-Name: Manuela Braione
+Author-Name: Giuseppe Storti
+Title: Forecasting Comparison of Long Term Component Dynamic Models for Realized Covariance Matrices
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:103-134
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 103-134
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0103
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0103
+Classification-JEL: C13, C32, C58
+Keywords: Realized Covariance, Component Dynamic Models, MIDAS, Minimum Variance Portfolio, Model Confidence Set, Value-at-Risk
+Abstract: Novel model specifications that include a time-varying long-run component in the dynamics of realized covariance matrices are proposed. The modelling framework allows the secular component to enter the model either additively or as a multiplicative factor, and to be specified parametrically, using a MIDAS filter, or non-parametrically. Estimation is performed by maximizing a Wishart quasi-likelihood function. The one-step ahead forecasting performance is assessed by means of three approaches: model confidence sets, minimum variance portfolios and Value-at-Risk. The results show that the proposed models outperform benchmarks incorporating a constant long-run component both in and out-of-sample.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Denisa Banulescu-Radu
+Author-Name: Christophe Hurlin
+Author-Name: Bertrand Candelon
+Author-Name: Sébastien Laurent
+Title: Do We Need High Frequency Data to Forecast Variances?
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:135-174
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 135-174
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0135
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0135
+Classification-JEL: C22, C53, G12
+Keywords: Variance Forecasting, MIDAS, High-Frequency Data
+Abstract: In this paper we study various MIDAS models for which the future daily variance is directly related to past observations of intraday predictors. Our goal is to determine if there exists an optimal sampling frequency in terms of variance prediction. Via Monte Carlo simulations we show that in a world without microstructure noise, the best model is the one using the highest available frequency for the predictors. However, in the presence of microstructure noise, the use of very high-frequency predictors may be problematic, leading to poor variance forecasts. The empirical application focuses on two highly liquid assets (i.e., Microsoft and S&P 500). We show that, when using raw intraday squared log-returns for the explanatory variable, there is a ?high-frequency wall? ? or frequency limit ? above which MIDAS-RV forecasts deteriorate or stop improving. An improvement can be obtained when using intraday squared log-returns sampled at a higher frequency, provided they are pre-filtered to account for the presence of jumps, intraday diurnal pattern and/or microstructure noise. Finally, we compare the MIDAS model to other competing variance models including GARCH, GAS, HAR-RV and HAR-RV-J models. We find that the MIDAS model ? when it is applied on filtered data ?provides equivalent or even better variance forecasts than these models.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrick Gagliardini
+Author-Name: Christian Gouriéroux
+Title: Spread Term Structure and Default Correlation
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:175-223
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 175-223
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0175
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0175
+Classification-JEL: C41, G12, G21
+Keywords: Corporate Bonds, Credit Risk, Default Correlation, Jumps in Intensities, Copula, Credit Derivatives, Stochastic Intensity
+Abstract: The aim of this paper is to analyse default correlation and its implications for the term structures of corporate bonds and credit derivatives, reconsidering the results of Jarrow, R., and F. Yu [2001] and the related literature. We first provide different characterisations of spread term structures, when the available information corresponds to the default histories of the firms. The approach is then extended to factor models, in both static and a dynamic framework. We discuss in details the links between default correlation and jumps in short term spreads, and how these phenomena depend on the available information.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Serge Darolles
+Author-Name: Gaëlle Le Fol
+Author-Name: Christian Francq
+Author-Name: Jean-Michel Zakoïan
+Title: Intrinsic Liquidity in Conditional Volatility Models
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:225-245
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 225-245
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0225
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0225
+Classification-JEL: C01, C22, C58, G11
+Keywords: GARCH, Liquidity, Quasi-Maximum Likelihood, Risk measures, Value-at-Risk
+Abstract: Until recently the liquidity of financial assets has typically been viewed as a second-order consideration. Liquidity was frequently associated with simple transaction costs that impose ? temporary if any ? effect on asset prices, and whose shocks could be easily diversified away. Yet the evidence ? especially the recent liquidity crisis ? suggests that liquidity is now a primary concern. This paper aims at disentangling market risk and liquidity risk in the context of conditional volatility models. Our approach allows the isolation of the intrisic liquidity of any asset, and thus makes it possible to deduce a liquidity risk even when volumes are not observed.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Serge Darolles
+Author-Name: Jérémy Dudek
+Author-Name: Gaëlle Le Fol
+Title: Gauging Liquidity Risk in Emerging Market Bond Index Funds
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:247-269
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 247-269
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0247
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0247
+Classification-JEL: C01, C32, G01, G12, G15
+Keywords: Emerging Markets, Sovereign Debt Market, Liquidity Risk Management, Dynamic Correlation, Regime Switching Models
+Abstract: ETFs and index funds have grown at very rapid rates in recent years. Originally launched to track some large liquid indices in developed markets, they now also concern less liquid asset classes such as emerging market bonds. Illiquidity certainly affects the quality of the replication, and in particular, liquidity might increase the tracking error of any index fund, i.e., the difference between the fund and the benchmark returns. The tracking error is then the first characteristic that investors consider when they select index funds. In this paper, we begin from the CDS-bond basis to simulate the tracking error (TE) of a hypothetical well-diversified fund investing in the emerging market bond universe. We compute the CDS-bond basis and the tracking error for 9 emerging market sovereign entities: Brazil, Chile, Hungary, Mexico, Poland, Russia, South Africa, Thailand and Turkey. All of these countries are included in the MSCI Emerging Market Debt in Local Currency index. Our sample period ranges from January 1, 2007 to March 26, 2012. Using a Regime Switching for Dynamic Correlations (RSDC) model, we show that the country-by-country tracking error is reduced by the diversification at the fund level. Moreover, we show that this diversification effect is less effective during crisis periods. This loss of diversification benefits is the main risk of index funds when they are designed to create a liquid exposure to illiquid asset classes.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alexandru Badescu
+Author-Name: Joan del Castillo
+Author-Name: Juan-Pablo Ortega
+Title: Hedging of Time Discrete Auto-Regressive Stochastic Volatility Options
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:271-306
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 271-306
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0271
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0271
+Classification-JEL: C58, G13
+Keywords: Stochastic Volatility Models, ARSV Models, Hedging Techniques, Incomplete Markets, Local Risk Minimization, Kalman Filter, Hierarchical-Likelihood
+Abstract: Numerous empirical proofs indicate the adequacy of the time discrete auto-regressive stochastic volatility models introduced by Taylor (Taylor S. J. [1982]; Taylor S. J. [1986]; Taylor S. J. [2005]) in the dynamical description of the log-returns of financial assets. The pricing and hedging of contingent products that use these models for their underlying assets is a complicated task due to the incomplete nature of the corresponding market and the non-observability of the associated volatility process. In this paper we introduce new pricing kernels for this setup and apply two existing volatility filtering techniques available in the literature for these models, namely Kalman filtering and the hierarchical-likelihood approach, in order to implement various pricing and dynamical hedging strategies. An extensive empirical analysis using both historical returns and options data illustrates the advantages of this model when compared with more standard approaches, namely Black-Scholes and GARCH.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alain Hecq
+Author-Name: Lenard Lieb
+Author-Name: Sean Telg
+Title: Identification of Mixed Causal-Noncausal Models in Finite Samples
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:307-331
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 307-331
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0307
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0307
+Classification-JEL: C22, E37, E44
+Keywords: Noncausal Models, Non-Gaussian Distributions, Realized Volatilities, Bubbles
+Abstract: Gouriéroux, C., and J.-M. Zakoían [2013] propose to use noncausal models to parsimoniously capture nonlinear features often observed in financial time series and in particular bubble phenomena. In order to distinguish causal autoregressive processes from purely noncausal or mixed causal-noncausal ones, one has to depart from the Gaussianity assumption on the error distribution. Financial (and to a large extent macroeconomic) data are characterized by large and sudden changes that cannot be captured by the Normal distribution, which explains why leptokurtic error distributions are often considered in empirical finance. By means of Monte Carlo simulations, this paper investigates the identification of mixed causal-noncausal models in finite samples for different values of the excess kurtosis of the error process. We compare the performance of the MLE, assuming a t-distribution, with that of the LAD estimator that we propose in this paper. Similar to Davis, R., K. Knight, and J. Liu [1992] we find that for infinite variance autoregressive processes both the MLE and LAD estimator converge faster. We further specify the general asymptotic normality results obtained in Andrews, B., F. Breidt, and R. Davis [2006] for the case of t-distributed and Laplacian distributed error terms. We first illustrate our analysis by estimating mixed causal-noncausal autoregressions to model the demand for solar panels in Belgium over the last decade. Then we look at the presence of potential noncausal components in daily realized volatility measures for 21 equity indexes. The presence of a noncausal component is confirmed in both empirical illustrations.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Daniel Felix Ahelegbey
+Author-Name: Monica Billio
+Author-Name: Roberto Casarin
+Title: Sparse Graphical Vector Autoregression: A Bayesian Approach
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:333-361
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 333-361
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0333
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0333
+Classification-JEL: C11, C15, C52, C55, E17, G01, G17
+Keywords: Large VAR, Model Selection, Prior Distribution, Sparse Graphical Models
+Abstract: This paper considers a sparsity approach for inference in large vector autoregressive (VAR) models. The approach is based on a Bayesian procedure and a graphical representation of VAR models. We discuss a Markov chain Monte Carlo algorithm for sparse graph selection, parameter estimation, and equation-specific lag selection. We show the efficiency of our algorithm on simulated data and illustrate the effectiveness of our approach in forecasting macroeconomic time series and in measuring contagion risk among financial institutions.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hippolyte d'Albis
+Author-Name: Ekrame Boubtane
+Author-Name: Dramane Coulibaly
+Title: Immigration Policy and Macroeconomic Performance in France: Corrigendum
+Handle: RePEc:adr:anecst:y:2016:i:123-124:p:363-364
+Journal: Annals Of Economics and Statistics
+Year: 2016
+Issue: 123-124
+Pages: 363-364
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.123-124.0363
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.123-124.0363
+Classification-JEL: E20, F22, J61
+Keywords: Immigration, Female and Family Migration, Growth, Unemployment, VAR Models
+Abstract: 
+

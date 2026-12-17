@@ -1,0 +1,130 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Pierre FLORENS
+Author-Name: Anna SIMONI
+Title: Introduction to the Special Issue on Inverse Problems in Econometrics
+Handle: RePEc:adr:anecst:y:2017:i:128:p:1-3
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 1-3
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0001
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0001
+Classification-JEL: Y20
+Keywords: Introduction
+Abstract: An inverse problem refers to the reconstruction of an object j ? typically a function ? from indirect noisy observations of it. Usually, one observes a noisy transformation of j through an operator. Solving an inverse problem consists in inverting such an operator, which may be challenging if the inverse problem is ill-posed. Ill-posed inverse problems arise in many applications in many fields. In structural econometrics, the importance of the theory of inverse problems has considerably increased over the last fifteen years. While some reference to such a theory was already previously present in econometrics, its intensive use starts much later, when econometricians recognized that the estimation of certain functional parameters in structural econometric models is an inverse problem. Since then, important contributions have been made which see the development and application of inverse problem techniques to econometric frameworks. As we explain below, the latter are different in many respects from classical frameworks of application of inverse problem techniques, as in medical image processing or quantum physics. References to the main contributions to inverse problems in econometrics can be found in the papers presented in this special issue.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Nicolas ASIN
+Author-Name: Jan JOHANNES
+Title: Adaptive Non-Parametric Instrumental Regression in the Presence of Dependence
+Handle: RePEc:adr:anecst:y:2017:i:128:p:5-66
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 5-66
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0005
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0005
+Classification-JEL: C13, C14, C30, C36
+Keywords: Non-Parametric Regression, Instrumental Variable, Dependence, Mixing, Minimax Theory, Adaptive.
+Abstract: We consider the estimation of a structural function which models a non-parametric relationship between a response and an endogenous regressor given an instrument in presence of dependence in the data generating process. Assuming an independent and identically distributed (iid.) sample it has been shown in Johannes, J. and M. Schwarz [2011] that a least squares estimator based on dimension reduction and thresholding can attain minimax-optimal rates of convergence up to a constant. As this estimation procedure requires an optimal choice of a dimension parameter with regard amongst others to certain characteristics of the unknown structural function we investigate its fully data-driven choice based on a combination of model selection and Lepski's method inspired by Goldenshluger, A. and O. Lepski [2011]. For the resulting fully data-driven thresholded least squares estimator a non-asymptotic oracle risk bound is derived by considering either an iid. sample or by dismissing the independence assumption. In both cases the derived risk bounds coincide up to a constant assuming sufficiently weak dependence characterised by a fast decay of the mixing coefficients. Employing the risk bounds the minimax optimality up to constant of the estimator is established over a variety of classes of structural functions.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Senay SOKULLU
+Author-Name: Sami STOULI
+Title: Cross-Validation Selection of Regularisation Parameter(s) for Semiparametric Transformation Models
+Handle: RePEc:adr:anecst:y:2017:i:128:p:67-108
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 67-108
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0067
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0067
+Classification-JEL: C14, C26, L14
+Keywords: Nonparametric IV Regression, Transformation Models, Cross-Validation, Tikhonov Regularisation, Ill-Posed Inverse Problems.
+Abstract: We propose cross-validation criteria for the selection of regularisation parameter(s) in the semiparametric instrumental variable transformation model proposed in Florens, J.-P., and S. Sokullu [2016]. In the presence of an endogenous regressor, this model is characterized by the need to choose two regularisation parameters, one for the structural function and one for the transformation of the outcome. We consider two-step and simultaneous criteria, and analyze the finite-sample performance of the estimator using the corresponding regularisation parameters by means of several Monte-Carlo simulations. Our numerical experiments show that simultaneous selection of regularisation parameters provides significant improvements in the performance of the estimator. We also apply our methods to the choice of regularisation parameters in the estimation of two-sided network effects in the German magazine industry.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marine CARRASCO
+Author-Name: Mohamed DOUKALI
+Title: Efficient Estimation Using Regularized Jackknife IV Estimator
+Handle: RePEc:adr:anecst:y:2017:i:128:p:109-149
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 109-149
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0109
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0109
+Classification-JEL: C13, C26, C52
+Keywords: Many Instruments, Mean Square Error, Jackknife, Regularization Methods.
+Abstract: We consider instrumental variables (IV) regression in a setting with many (possibly weak) instruments. In finite samples, the inclusion of an excessive number of moments may increase the bias of IV estimators. We propose a Jackknife instrumental variables estimator (RJIVE) combined with regularization techniques based on Tikhonov (T), Principal Components (PC) and Landweber Fridman (LF) methods to stabilize the projection matrix. We prove that the RJIVE is consistent and asymptotically normally distributed. Moreover, it reaches the semi parametric efficiency bound under certain conditions. We derive the rate of the approximate mean square error and propose a data-driven method for selecting the tuning parameter. Simulation results show that our proposed estimators provide more reliable confidence intervals than other regularized estimators.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrick GAGLIARDINI
+Author-Name: Olivier SCAILLET
+Title: A Specification Test for Nonparametric Instrumental Variable Regression
+Handle: RePEc:adr:anecst:y:2017:i:128:p:151-202
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 151-202
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0151
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0151
+Classification-JEL: C13, C14, C15, D12
+Keywords: Specification Test, Nonparametric Regression, Instrumental Variables, Minimum Distance, Tikhonov Regularization, Ill-posed Inverse Problems, Generalized Method of Moments, Bootstrap, Engel Curve.
+Abstract: We consider testing for correct specification of a nonparametric instrumental variable regression. First we study the notion of correct specification, misspecification and overidentification in this ill-posed inverse problem setting. Second we study a test statistic based on the empirical minimum distance criterion corresponding to the conditional moment restriction evaluated with a Tikhonov Regularized estimator of the functional parameter. The test statistic admits an asymptotic normal distribution under the null hypothesis, and the test is consistent under global alternatives. A bootstrap procedure is available to get simulation based critical values. Finally, we explore the finite sample behavior with Monte Carlo experiments, and provide an empirical illustration for an estimated Engel curve.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Pierre FLORENS
+Author-Name: Joel L. HOROWITZ
+Author-Name: Ingrid VAN KEILEGOM
+Title: Bias-Corrected Confidence Intervals in a Class of Linear Inverse Problems
+Handle: RePEc:adr:anecst:y:2017:i:128:p:203-228
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 203-228
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0203
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0203
+Classification-JEL: C12, C14, C26
+Keywords: Bias-Correction, Functional Linear Regression, Nonparametric Instrumental Variables, Inverse Problem, Regularization, Spectral Cutoff.
+Abstract: We propose a new method for constructing confidence intervals in a class of linear inverse problems. Point estimators are obtained via a spectral cutoff method that depends on a regularization parameter a that determines the bias of the estimator. The proposed confidence interval corrects for this bias by explicitly estimating it based on a second regularization parameter ? that is asymptotically smaller than a. The coverage error of the resulting confidence interval is shown to converge to zero. The proposed method is illustrated by two simulation studies, one in the context of functional linear regression and the other in the context of nonparametric instrumental variables estimation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Eustasio DEL BARRIO
+Author-Name: Jean-Michel LOUBES
+Author-Name: Bruno PELLETIER
+Title: An Inverse Problem: Recovery of a Distribution Using Wasserstein Barycenter
+Handle: RePEc:adr:anecst:y:2017:i:128:p:229-259
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 229-259
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0229
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0229
+Classification-JEL: C18, C44
+Keywords: Wasserstein Distance, Inverse Problem, Registration.
+Abstract: We propose to study the inverse problem of estimating a distribution observed through an image by a parametric operator. We construct first estimators for the individual parameters of the operators and study their behaviour, then we invert the approximated operator to obtain and estimator of the distribution. The estimation procedure is given by the minimization of a criterion that compares the alignment of the operator to the Wasserstein barycenter of these warped distributions.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Samuele CENTORRINO
+Author-Name: Jeffrey S. RACINE
+Title: Semiparametric Varying Coefficient Models with Endogenous Covariates
+Handle: RePEc:adr:anecst:y:2017:i:128:p:261-295
+Journal: Annals Of Economics and Statistics
+Year: 2017
+Issue: 128
+Pages: 261-295
+File-URL: http://www.jstor.org/stable/10.15609/annaeconstat2009.128.0261
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.128.0261
+Classification-JEL: C01, C14, C18, C26, I26
+Keywords: Semiparametric, Varying Coefficients, Endogeneity, Instrumental Variables, Regularization, Petrov-Garlekin, Sieves, Returns to Education.
+Abstract: The semiparametric varying coefficient model is used in a wide range of applications. However, the traditional specification does not account for endogenous covariates, which restricts its application. In this paper we consider the estimation of semiparametric varying coefficient models when the functional coefficients may contain (continuous) endogenous covariates thereby extending the reach of this flexible and powerful model. We provide theoretical underpinnings, assess finite-sample performance via simulations, and showcase its practical appeal via an empirical application that examines the degree to which returns to education factor into the documented growing disparity between more and less educated workers.
+

@@ -1,0 +1,90 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Laurent Linnemer
+Title: News!
+Handle: RePEc:adr:anecst:y:2020:i:137:p:1-2
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 137
+Pages: 1-2
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.137.0001
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.137.0001
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Françoise Forges
+Title: Games with Incomplete Information: From Repetition to Cheap Talk and Persuasion
+Handle: RePEc:adr:anecst:y:2020:i:137:p:3-30
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 137
+Pages: 3-30
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.137.0003
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.137.0003
+Abstract: This essay aims at showing that repeated games with incomplete information, which were conceived by Aumann and Maschler in the years 1960s, provide basic tools to study information transmission in static interactive decision problems, both when the agents monitoring information can lie (“cheap talk”) and when they cannot (“persuasion”).
+Classification-JEL: C72, C73, D83, B21.
+Keywords: Incomplete Information, Repeated Game, Sender-Receiver Game, BayesianPersuasion.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Nicolas Destrée
+Title: The Golden Rule of Capital Accumulation with Workers  Remittances
+Handle: RePEc:adr:anecst:y:2020:i:137:p:31-64
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 137
+Pages: 31-64
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.137.0031
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.137.0031
+Abstract: This paper studies the impact of workers  remittances on capital accumulation. We consider an overlapping-generations economy in which labor is endogenous and education is paid by parents. Children can migrate to another country and altruistically send remittances to family. In the recipient country, remittances reduce labor supply, domestic savings and capital accumulation with a country-specific impact on the gap between the competitive long-run equilibrium and the optimum. Appropriate taxes and subsidies allow a government to decentralize the optimum. We calibrate the model for 30 recipient countries to quantify the impact of remittances and the policy recommendation.
+Classification-JEL: O11, F24, C62, H21.
+Keywords: Remittances, Overlapping Generations, Endogenous Labor Supply, Capital Accumulation, Golden Rule, Taxation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Rym Aloui
+Author-Name: Michel Guillard
+Title: The Fiscal Theory of the Price Level in a Non-Ricardian Economy
+Handle: RePEc:adr:anecst:y:2020:i:137:p:65-82
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 137
+Pages: 65-82
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.137.0065
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.137.0065
+Abstract: The Fiscal Theory of the Price Level (FTPL) establishes that the general level of prices is determined at equilibrium in order to satisfy the intertemporal government budget constraint. Importantly, in a representative agent framework, this theory requires that the present value of future primary surpluses has to be strictly positive. In a richer framework where the economy is non-Ricardian—an overlapping generations of infinitely-lived agents model—and where the monetary policy is constrained by the Zero Lower Bound (ZLB) on nominal interest rates, we show that the FTPL case arises endogenously, even when exogenous primary surpluses are null. In such a framework, a bubble-like component of government debt induces the price level determinacy by the fiscal policy and affects its equilibrium level.
+Classification-JEL: E63, E52.
+Keywords: Wealth Effects, Liquidity Trap, Deflation, Zero Lower Bound, Fiscal Theory of the Price Level, Monetary and Fiscal Rules, Public Debt.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jan Johannes
+Author-Name: Anna Simoni
+Author-Name: Rudolf Schenk
+Title: Adaptive Bayesian Estimation in Indirect Gaussian Sequence Space Models
+Handle: RePEc:adr:anecst:y:2020:i:137:p:83-116
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 137
+Pages: 83-116
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.137.0083
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.137.0083
+Abstract: In an indirect Gaussian sequence space model we derive lower and upper bounds for the concentration rate of the posterior distribution of the parameter of interest shrinking to the parameter value THETA° that generates the data. While this establishes posterior consistency, the concentration rate depends on both THETA° and a tuning parameter which enters the prior distribution. We first provide an oracle optimal choice of the tuning parameter, i.e., optimized for each THETA° separately. The optimal choice of the prior distribution allows us to derive an oracle optimal concentration rate of the associated posterior distribution. Moreover, for a given class of parameters and a suitable choice of the tuning parameter, we show that the resulting uniform concentration rate over the given class is optimal in a minimax sense. Finally, we construct a hierarchical prior that is adaptive for mildly ill-posed inverse problems. This means that, given a parameter THETA° or a class of parameters, the posterior distribution contracts at the oracle rate or at the minimax rate over the class, respectively. Notably, the hierarchical prior does not depend neither on THETA° nor on the given class. Moreover, convergence of the fully data-driven Bayes estimator at the oracle or at the minimax rate is established.
+Classification-JEL: C11, C14.
+Keywords: Bayesian Nonparametrics, Sieve Prior, Hierarchical Bayes, Exact Concentration Rates, Oracle Optimality, Minimax Theory, Adaptation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marine de Talancé
+Title: Private and Public Education: Do Parents Care About School Quality?
+Handle: RePEc:adr:anecst:y:2020:i:137:p:117-144
+Journal: Annals of Economics and Statistics
+Year: 2020
+Issue: 137
+Pages: 117-144
+File-URL: https://www.jstor.org/stable/10.15609/annaeconstat2009.137.0117
+File-Format: text/html
+DOI: 10.15609/annaeconstat2009.137.0117
+Abstract: In recent decades, private schooling has flourished in many developing countries. This article investigates the reasons behind this schooling choice and assesses whether the rise in enrollment in private schools is due to differences in quality between them and public schools. To this end, we consider two measures of school quality: an objective one (value-added by the schools) and a subjective one (parents  perceptions). We focus on children enrolled in primary schools in Pakistan and rely on probit models. We found evidence that both perceived and observed school quality matter. Parents are more likely to send their children to a private institution not only when public schools are of lower quality but also when they think they are. In addition, we find that there are gender and socio-economic barriers to access to private schools.
+Classification-JEL: I21, I25, I28.
+Keywords: Demand for Schooling, Pakistan, Private Education, Quality of Education, School Choice.
+

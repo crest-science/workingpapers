@@ -1,0 +1,75 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Imed Cherif
+Author-Name: Monique Florenzano
+Title: Existence de l'équilibre dans le modèle à génération
+Handle: RePEc:adr:anecst:y:1993:i:30:p:1-23
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 30
+Pages: 1-23
+File-URL: http://www.jstor.org/stable/20075905
+File-Format: text/html
+Abstract: In this paper, we investigate the existence of a competitive equilibrium in an intertemporal pure exchange model with a countable number of periods and a countable number of agents. This model covers both the overlapping generations case and the case where there is an infinite number of infinite-lived agents or perhaps a mixture of both infinite-lived and finite-lived agents. At each period, the commodity space can be finite or infinite dimensional. A first equilibrium existence theorem is established for this general model under the classical assumption that there exists a finite set of non-negligible agents. Applied to the overlapping generations exchange model, this result implies for the agents the possibility of having endowments outside their life-time. The existence of an equilibrium for the overlapping generations model when the agents have no endowment outside their life-time is then proved. The last section extends this result to the case of commodity spaces without order-unit element.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Françoise Charpin
+Title: Détermination du taux d'épargne des ménages dans un modèle à générations imbriquées
+Handle: RePEc:adr:anecst:y:1993:i:30:p:25-56
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 30
+Pages: 25-56
+File-URL: http://www.jstor.org/stable/20075906
+File-Format: text/html
+Abstract: In this paper, the overlapping generations model is used to study the macroeconomic implications of the Life Cycle theory. We adopt a continuous time version of the model with possibly several categories of agents per generation. We consider an economy with two interest rates (lending and borrowing), with an unfunded pension system, with intergenerational transfers. We establish algebraically the personal saving rate of such an economy for balanced growth paths and we identify its determinants. We demonstrate that the assumption of imperfect capital market is essential, one hand to obtain realistic levels of the personal saving rate, and on the other hand to ensure that the major implication of the Life Cycle theory stated by Modigliani (namely, the saving rate is an increasing function of the economic growth rate) is verified. With the imperfect capital market assumption, the personal saving rate is shown to be an increasing function of the difference between the borrowing and the lending rates, a decreasing function of the replacement rate of the unfunded pension system, an increasing function of intergenerational transfers, an increasing function of the economic growth rate irrespective of the factors of growth. A numerical simulation permits to appreciate the respective role of these determinants.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Guillaume Rabault
+Title: Une application du modèle de Hamilton à l'estimation des cycles économiques
+Handle: RePEc:adr:anecst:y:1993:i:30:p:57-83
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 30
+Pages: 57-83
+File-URL: http://www.jstor.org/stable/20075907
+File-Format: text/html
+Abstract: Hamilton (Hamilton [1989]) proposes an elegant univariate switching-regression model based on a Markov chain to describe business cycles. It has been successfully estimated on US GNP In this paper, we examine its ability to reproduce the business cycles of six industrialized countries as well as OCDE as a whole. Only three countries show a satisfying coincidence between the Markovian transitions and the cycle chronology: United-States, Germany and Japan. The model also allows to test the asymetry of the business cycle. It is almost always rejected. Finally, this work underlines the fragility of maximum likelihood estimation, for multiple local maxima are often found. A smoothing algorithm due to Kitagawa is implemented, which should encourage the use of EM estimation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Frédérique Bec
+Author-Name: Jean-Olivier Hairaut
+Title: Une étude empirique des sources des fluctuations économiques dans le cadre d'un modéle à tendances communes
+Handle: RePEc:adr:anecst:y:1993:i:30:p:85-120
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 30
+Pages: 85-120
+File-URL: http://www.jstor.org/stable/20075908
+File-Format: text/html
+Abstract: The estimation of common trends models allows us to shed light on the debate about the source of economic fluctuations in four OECD countries. As one cointegrating relation is found between the real GNP, the government expenditures, the monetary aggregate M1 and the real GNP deflator, three common trends are identified. The supply permanent shock accounts for a large part of business cycle variations of the four variables. However, the innovations in the demand stochastic trends appear highly significant in explaining the short run fluctuations of the real GNP and have persistent effects on its level.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: John G. Cragg
+Title: A Bilinear Model for Heteroskedastic Panel Data
+Handle: RePEc:adr:anecst:y:1993:i:30:p:121-141
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 30
+Pages: 121-141
+File-URL: http://www.jstor.org/stable/20075909
+File-Format: text/html
+Abstract: A model is developed in which an unobserved variable, the same for all individuals but varying over time, interacts with observed variables and unknown coefficients for each individual. Different individual residual variances are allowed. Statistical inference, including estimation of the unobserved variable, presents some difficulties. Procedures to overcome these problems are suggested and analyzed for estimation of the parameters and testing some hypotheses. The procedures are applied to an illustrative example for the connection between the earnings and assets of corporations with results suggesting that the model may be appropriate and that rates of return are related to the size of assets of companies.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Quang Vuong
+Author-Name: Weiren Wang
+Title: Selecting Estimated Models Using Chi-Square Statistics
+Handle: RePEc:adr:anecst:y:1993:i:30:p:143-164
+Journal: Annals Of Economics and Statistics
+Year: 1993
+Issue: 30
+Pages: 143-164
+File-URL: http://www.jstor.org/stable/20075910
+File-Format: text/html
+Abstract: This paper proposes some tests for choosing between two estimated models using some Pearson type statistics. We allow for arbitrary Vn-asymptotically normal estimators to be used in forming these statistics. This provides some flexibility in practice. Then Large Sample theory and bootstrap methods are used to construct our tests.
+

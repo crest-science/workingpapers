@@ -1,0 +1,939 @@
+﻿Template-Type: ReDIF-Paper 1.0 
+Author-Name: Serge Darolles 
+Author-Name-First: Serge 
+Author-Name-Last: Darolles 
+Author-Email: gourieroux@ensae.fr 
+Author-Workplace-Name: Paris-Dauphine University and CREST 
+Author-Name: Patrick Gagliardini 
+Author-Name-First: Patrick 
+Author-Name-Last: Gagliardini 
+Author-Email: serge.darolles@ensae.fr 
+Author-Workplace-Name: University of Lugano 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email:  
+Author-Workplace-Name: CREST and University of Toronto 
+Title: Survival of Hedge Funds : Frailty vs Contagion 
+Abstract: In this paper we examine the dependence between the liquidation risks of individual hedge funds. This dependence can result either from common exogenous shocks (shared frailty), or from contagion phenomena, which occur when an endogenous behaviour of a fund manager impacts the Net Asset Values of other funds. We introduce dynamic models able to distinguish between frailty and contagion phenomena, and test for the presence of such dependence effects, according to the age and management style of the fund. We demonstrate the empirical relevance of our approach by measuring the magnitudes of contagion and exogenous frailty in liquidation risk dependence in the TASS database. The empirical analysis is completed by stress-tests on portfolios of hedge funds. 
+Length: 81 
+Creation-Date: 2012-11 
+File-URL: https://crest.science/RePEc/wpstorage/2012-36.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-36 
+Classification-JEL: G12, C23 
+Keywords: Hedge Fund, Liquidation Correlation, Frailty, Contagion, Dynamic Count Model, Autoregressive Gamma Process, Systemic Risk, Stress-tests, Liquidation Swap, Funding Liquidity, Market Liquidity.
+Handle: RePEc:crs:wpaper:2012-36
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Serge Darolles 
+Author-Name-First: Serge 
+Author-Name-Last: Darolles 
+Author-Email: serge.darolles@ensae.fr 
+Author-Workplace-Name: Paris-Dauphine University and CREST 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST and University of Toronto 
+Author-Name: Emmanuelle Jay 
+Author-Name-First: Emmanuelle 
+Author-Name-Last: Jay 
+Author-Email:  
+Author-Workplace-Name: Quantitative Asset Management Laboratory 
+Title: Robust Portfolio Allocation with Systematic Risk Contribution Restrictions 
+Abstract: The standard mean-variance approach can imply extreme weights in some assets in the optimal allocation and a lack of stability of this allocation over time. To improve the robustness of the portfolio allocation, but also to better control for the portfolio turnover and the sensitivity of the portfolio to systematic risk, it is proposed in this paper to introduce additional constraints on both the total systematic risk contribution of the portfolio and its turnover. Our paper extends the existing literature on risk parity in three directions: i) we consider other risk criteria than the variance, such as the Value-at-Risk (VaR), or the Expected Shortfall; ii) we manage separately the systematic and idiosyncratic components of the portfolio risk; iii) we introduce a set of portfolio management approaches which control for the degree of market neutrality of the portfolio, for the strength of the constraint on systematic risk contribution and for the turnover 
+Length: 48 
+Creation-Date: 2012-12 
+File-URL: https://crest.science/RePEc/wpstorage/2012-35.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-35 
+Classification-JEL: G12, C23 
+Keywords: Asset Allocation, Portfolio Turnover, Risk Diversification, Minimum Variance Portfolio, Risk Parity Portfolio, Systematic Risk, Euler Allocation, Hedge Fund
+Handle: RePEc:crs:wpaper:2012-35
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Fabrice Collard 
+Author-Name-First: Fabrice 
+Author-Name-Last: Collard 
+Author-Email: fabrice.collard@gmail.com 
+Author-Workplace-Name: University of Bern 
+Author-Name: Harris Dellas 
+Author-Name-First: Harris 
+Author-Name-Last: Dellas 
+Author-Email: harris.dellas@vwi.unibe.ch 
+Author-Workplace-Name: University of Bern 
+Author-Name: Behzad Diba 
+Author-Name-First: Behzad 
+Author-Name-Last: Diba 
+Author-Email: diba@georgetown.edu 
+Author-Workplace-Name: Georgetown University 
+Author-Name: Olivier Loisel 
+Author-Name-First: Olivier 
+Author-Name-Last: Loisel 
+Author-Email: olivier.loisel@ensae.fr 
+Author-Workplace-Name: CREST(ENSAE) 
+Title: Optimal Monetary and Prudential Policies 
+Abstract: The recent financial crisis has highlighted the interconnectedness between macroeconomic and financial stability and has raised the question of whether and how to combine the corresponding main policy instruments (interest rate and bank-capital requirements). This paper offers a characterization of the jointly optimal setting of monetary and prudential policies and discusses its implications for the business cycle. The source of financial fragility is the socially excessive risk-taking by banks due to limited liability and deposit insurance. We characterize the conditions under which locally optimal (Ramsey) policy dedicates the prudential instrument to preventing inefficient risk-taking by banks; and the monetary instrument to dealing with the business cycle, with the two instruments co-varying negatively. Our analysis thus identifies circumstances that can validate the prevailing view among central bankers that standard interest-rate policy cannot serve as the first line of defense against financial instability. In addition, we also provide conditions under which the two instruments might optimally co-move positively and countercyclically. 
+Length: 35 
+Creation-Date: 2012-12 
+File-URL: https://crest.science/RePEc/wpstorage/2012-34.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-34 
+Classification-JEL: E32,E44,E52 
+Keywords: Prudential policy, Capital requirements, Monetary policy, Ramsey-optimal policies
+Handle: RePEc:crs:wpaper:2012-34
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: ENSAI 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: Université de Lyon 
+Title: Welfare Reversal in Monetary Union 
+Abstract: We show that the welfare costs of business cycles in a monetary union can be higher under incomplete financial markets than under complete markets. A monetary union with home bias, sticky prices and country-specific shocks is a second-best environment in which the structure of financial markets shapes the extent of risk-sharing but also the welfare costs of nominal rigidities. If the Marshall-Lerner condition is met, complete financial markets increase the volatility of terms of trade, and that of inflation rates. The corresponding increase in welfare losses from nominal rigidities can overturn the welfare gains from a better sharing of risks. 
+Length: 44 
+Creation-Date: 2012-09 
+File-URL: https://crest.science/RePEc/wpstorage/2012-33.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-33 
+Classification-JEL: E32, E63, F32, F41, F42 
+Keywords: Monetary Union, Financial Markets Incompleteteness,  Sticky Prices, Fiscal and Monetary Policy
+Handle: RePEc:crs:wpaper:2012-33
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: ENSAI 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: Université de Lyon 
+Author-Name: Paul Gomme 
+Author-Name-First: Paul 
+Author-Name-Last: Gomme 
+Author-Email: paul.gomme@concordia.ca 
+Author-Workplace-Name: Concordia University 
+Title: A Tale of Tax Policies in Open Economies 
+Abstract: Tax-based deficit reduction experiments for the U.S. and EMU-12 are conducted using an open economy model. In welfare terms, raising the consumption tax is the least costly, followed by the labor income tax, then the capital income tax. Use of an open economy model means that the incidence of the consumption tax is borne in part by foreign producers. Among revenue-neutral tax experiments, partially replacing the capital income tax is welfare-enhancing, although there are short term losses. Replacing labor income tax revenue with a consumption tax improves international competitiveness and is welfare-improving 
+Length: 41 
+Creation-Date: 2012-04 
+File-URL: https://crest.science/RePEc/wpstorage/2012-32.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-32 
+Classification-JEL: E31, E62, F41 
+Keywords: Fiscal policies, open economies, public deficits, tax reforms
+Handle: RePEc:crs:wpaper:2012-32
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: ENSAI 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: Université de Lyon 
+Author-Name: Frédéric Jouneau-Sion 
+Author-Name-First: Frédéric 
+Author-Name-Last: Jouneau-Sion 
+Author-Email: frederic.jouneau@univ-lille3.fr 
+Author-Workplace-Name: Université de Lille 
+Title: Climatic Conditions and Productivity : An Impact Evaluation in Pre-industrial England 
+Abstract: In this paper, we bridge economic data and climatic time series to assess the vulnerability of a pre-industrial economy to changes in climatic conditions. We propose an economic model to extract a measure of total productivity from English data (real wages and land rents) in the pre-industrial period. This measure of total productivity is then related to temperatures and precipitations. We find that lower (respectively higher) than average precipitations (respectively temperatures) enhance productivity. Further, temperatures have non-linear effects on productivity: large temperature variations lower productivity. Quantitatively, a permanent two degree rise in temperatures lowers the level of productivity by more than 22%, and production by more than 26%. This historical impact evaluation may serve as an informative benchmark for currently under-developed economies in front of the upcoming climatic change 
+Length: 21 
+Creation-Date: 2012-10 
+File-URL: https://crest.science/RePEc/wpstorage/2012-31.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-31 
+Classification-JEL: C22, N13, O41, O47, Q54 
+Keywords: Climatic conditions TFP shocks, land rent
+Handle: RePEc:crs:wpaper:2012-31
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: ENSAI 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: Université de Lyon 
+Author-Name: Fréderic Jouneau-Sion 
+Author-Name-First: Frédéric 
+Author-Name-Last: Jouneau-Sion 
+Author-Email: frederic.jouneau@univ-lille3.fr 
+Author-Workplace-Name: Université de Lille 
+Title: Wars as Large Depreciation Shocks 
+Abstract: In this paper, we propose a theoretical framework to investigate the impact of conflicts and wars on key macroeconomic aggregates and welfare. Using a panel data with 12 countries from 1875 onwards we first show that consumption drops more than output during conflicts, while the opposite is true during \peaceful" recessions. To handle both cases, we build a variation of a Real Business Cycle model first proposed by Hercowitz and Sampson [1991]. We extend the initial model to account for specific shocks that destroy capital stocks -as conflicts do- by assuming an (exogenously) time{varying depreciation rate of the stock of capital. In addition to these shocks, the model also imbeds generalized TFP shocks capturing standard technological factors as well as the potential effects of human losses on production. The model is able to reproduce the different responses of macroeconomic aggregate to productivity shocks during peaceful periods as well as their responses during conflicts. We describe how these two sources of randomness in the model may be extracted from the available data, and analyze how they interact. We conclude that conflicts have significant and persistent influence on generalized TFP shocks, while the \reverse" effect is not statistically significant. Finally, we show that the welfare costs of conflicts such as World War II are substantially larger than the welfare costs of business cycles usually reported in the literature 
+Length: 24 
+Creation-Date: 2012-12 
+File-URL: https://crest.science/RePEc/wpstorage/2012-30.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-30 
+Classification-JEL: E13, E32, H56 
+Keywords: War, Military conflicts, Depreciation shocks, Real business  cycle model, Random coefficient autroregressive model
+Handle: RePEc:crs:wpaper:2012-30
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Stéphane Auray 
+Author-Name-First: Stéphane 
+Author-Name-Last: Auray 
+Author-Email: stephane.auray@ensai.fr 
+Author-Workplace-Name: ENSAI 
+Author-Name: Aurélien Eyquem 
+Author-Name-First: Aurélien 
+Author-Name-Last: Eyquem 
+Author-Email: aurelien.eyquem@ens-lyon.fr 
+Author-Workplace-Name: Université de Lyon 
+Author-Name: Fréderic Jouneau-Sion 
+Author-Name-First: Frédéric 
+Author-Name-Last: Jouneau-Sion 
+Author-Email: frederic.jouneau@univ-lille3.fr 
+Author-Workplace-Name: Université de Lille 
+Title: Modelling Tails of Aggregated Economic Processes in a Stochastic Growth Model 
+Abstract: We present an annual sequence of wages in England starting in 1245. We show that a standard AK-type growth model with capital externality and stochastic productivity shocks is unable to explain important features of the data. We then consider random returns to scale. Moderate episodes of increasing returns to scale and growth are shown to be compatible with stationarity. Further, random returns to scale generate heteroskedasticity, a feature common to macroeconomic time series. Third, stationary distributions display fat tails if returns to scale are episodically increasing. We provide several inference results to support randomness of returns to scale. 
+Length: 30 
+Creation-Date: 2012-10 
+File-URL: https://crest.science/RePEc/wpstorage/2012-29.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-29 
+Classification-JEL: C22, C46, N13, O41, O47 
+Keywords: Economic growth, Unified growth theory, Heteroskedasticity, Fat tails
+Handle: RePEc:crs:wpaper:2012-29
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Bruno Crépon 
+Author-Name-First: Bruno 
+Author-Name-Last: Crépon 
+Author-Email: bruno.crepon@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Esther Duflo 
+Author-Name-First: Esthe r 
+Author-Name-Last: Duflo 
+Author-Email: eduflo@mit.edu 
+Author-Workplace-Name: MIT 
+Author-Name: Marc Gurgand 
+Author-Name-First: Marc 
+Author-Name-Last: Gurgand 
+Author-Email: gurgand@pse.ens.fr 
+Author-Workplace-Name: PSE & CREST 
+Author-Name: Roland Rathelot 
+Author-Name-First: Roland 
+Author-Name-Last: Rathelot 
+Author-Email: roland.rathelot@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Philippe Zamora 
+Author-Name-First: Philippe 
+Author-Name-Last: Zamora 
+Author-Email: philippe.zamora@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Do Labor Market Policies have Displacement Effects? Evidence from a Clustered Randomized Experiment 
+Abstract: This paper reports the results from a randomized experiment designed to evaluate the direct and indirect (displacement) impacts of job placement assistance on the labor market outcomes of young, educated job seekers in France. We use a two-step design. In the first step, the proportions of job seekers to be assigned to treatment (0%, 25%, 50%, 75% or 100%) were randomly drawn for each of the 235 labor markets (e.g. cities) participating in the experiment. Then, in each labor market, eligible job seekers were randomly assigned to the treatment, following this proportion. After eight months, eligible, unemployed youths who were assigned to the program were significantly more likely to have found a stable job than those who were not. But these gains are transitory, and they appear to have come partly at the expense of eligible workers who did not benefit from the program, particularly in labor markets where they compete mainly with other educated workers, and in weak labor markets. Overall, the program seems to have had very little net benefits. 
+Length: 56 
+Creation-Date: 2012-11 
+File-URL: https://crest.science/RePEc/wpstorage/2012-28.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-28 
+Classification-JEL: J68, J64, C93 
+Keywords: job placement, counseling, displacement effects, randomized experiment
+Handle: RePEc:crs:wpaper:2012-28
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Sylvie Blasco 
+Author-Name-First: Sylvie 
+Author-Name-Last: Blasco 
+Author-Email: sylvie.blasco@univ-lemans.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Barbara Pertold-Gebicka 
+Author-Name-First: Barbara 
+Author-Name-Last: Pertold-Gebicka 
+Author-Email: bpertold@econ.au.dk 
+Author-Workplace-Name: Aarhus Université 
+Title: Employment Policies, Hiring Practices and Firm Performance 
+Abstract: In this paper we investigate how active labour market policy programmes affect firms' hiring strategies and, eventually, firms' performance. We focus on counseling and monitoring which may reduce search costs for employers, but which may have ambiguous effect on the employer- employee matching quality and thus on firms' performance. Using a large scale experiment which was conducted in Denmark in 2005-2006 and induced a greater provision of activation, we find that small firms hiring in the districts where the social experiment was conducted changed their hiring practices in favor of unemployed workers and experienced greater turnover than the other firms. Treated firms also experienced no change or a marginal reduction in value added and total factor productivity during the first years after the experiment. These results are consistent with the idea that monitoring creates compulsion effects which counteract the possible improvement in the matching process expected from job search assistance. 
+Length: 26 
+Creation-Date: 2012-11 
+File-URL: https://crest.science/RePEc/wpstorage/2012-27.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-27 
+Classification-JEL: C21, J63, J68 
+Keywords: active labour market programmes, counseling and monitoring,hiring decisions,firms performance
+Handle: RePEc:crs:wpaper:2012-27
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Vincent Delbecque 
+Author-Name-First: Vincent 
+Author-Name-Last: Delbecque 
+Author-Email:  
+Author-Workplace-Name: CREST 
+Author-Name: Sylvie Le Laidier 
+Author-Name-First: Sylvie 
+Author-Name-Last: Le Laidier 
+Author-Email:  
+Author-Workplace-Name: INSEE 
+Author-Name: Jacques Mairesse 
+Author-Name-First: Jacques 
+Author-Name-Last: Mairesse 
+Author-Email: mairesse@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Laurence Nayman 
+Author-Name-First: Laurence 
+Author-Name-Last: Nayman 
+Author-Email: laurence.nayman@cepii.fr 
+Author-Workplace-Name: CEPII 
+Title: L'évaluation des investissements incorporels en France : Méthodes et premiers résultats 
+Abstract: This study identifies and estimates various categories of intangible investments that are currently processed as intermediate consumption items or are not classified separately in national accounting. Our valuation thus paves the way for their gradual integration into the national accounts 
+Length: 35 
+Creation-Date: 2012-11 
+File-URL: https://crest.science/RePEc/wpstorage/2012-26.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-26 
+Classification-JEL:  
+Keywords: 
+Handle: RePEc:crs:wpaper:2012-26
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olivier Loisel 
+Author-Name-First: Olivier 
+Author-Name-Last: Loisel 
+Author-Email: olivier.loisel@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Aude Pommeret 
+Author-Name-First: Aude 
+Author-Name-Last: Pommeret 
+Author-Email:  
+Author-Workplace-Name: Université de Savoie 
+Author-Name: Franck Portier 
+Author-Name-First: Franck 
+Author-Name-Last: Portier 
+Author-Email:  
+Author-Workplace-Name: Toulouse School of Economics 
+Title: Monetary Policy and Herd Behavior : Leaning Against Bubbles 
+Abstract: We study the role of monetary policy when asset-price bubbles may form due to herd behavior in investment in an asset whose return is uncertain. To that aim, we build a simple general equilibrium model whose agents are households, entrepreneurs, and a central bank. Entrepreneurs receive private signals about the productivity of the new technology and borrow from households to publicly invest in the old or the new technology. The three main results of the paper are that bubbles (informational cascades) can occur in this general equilibrium setting; that the central bank can detect them even though it has directly access to less information than the investors; and that the central bank can eliminate bubbles by manipulating the interest rate. Indeed, monetary policy, by affecting the investors' cost of resources, can make them invest in the new technology if and only if they receive an encouraging private signal about its productivity. In doing so, it makes their investment decision reveal their private signal, and therefore prevents herd behavior and the asset-price bubble. We also show that such a \leaning against the wind" monetary policy, contingent on the central bank's information set, may be preferable to laisser-faire, in terms of ex ante welfare 
+Length: 53 
+Creation-Date: 2012-07 
+File-URL: https://crest.science/RePEc/wpstorage/2012-25.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-25 
+Classification-JEL: E52,E32 
+Keywords: Monetary Policy , Asset Prices , Informational Cascades , Bubbles
+Handle: RePEc:crs:wpaper:2012-25
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Etienne Lehmann 
+Author-Name-First: Etienne 
+Author-Name-Last: Lehmann 
+Author-Email: etienne.lehmann@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: François Marical 
+Author-Name-First: François 
+Author-Name-Last: Marical 
+Author-Email: francois.marical@insee.fr 
+Author-Workplace-Name: INSEE 
+Author-Name: Laurence Rioux 
+Author-Name-First: Laurence 
+Author-Name-Last: Rioux 
+Author-Email: laurence.rioux@insee.fr 
+Author-Workplace-Name: CREST(INSEE) 
+Title: Labor Income Responds Differently to Income-Tax and Payroll-Tax Reforms 
+Abstract: We estimate the responses of gross labor income with respect to marginal and average net-of-tax rates in France over the period 2003-2006. We exploit a series of reforms to the income-tax and payroll-tax schedules affecting individuals who earn less than twice the minimum wage. Our estimate for the elasticity of gross labor income with respect to the marginal net-of-income-tax rate is around 0.2, while we find no response to the marginal net-of-payroll-tax rate. The elasticity with respect to the average net-of-tax rate is not significant for the income-tax schedule, while it is close to -1 for the payroll-tax schedule. A plausible explanation is the existence of significant labor supply responses to the income-tax schedule, combined with sticky posted wages (i.e., the gross labor income minus payroll taxes divided by hours worked). Finally, the effect of the net-of-income-tax rate seems to be driven by participation decisions, in particular those of married women.
+
+ 
+Length: 42 
+Creation-Date: 2012-10 
+File-URL: https://crest.science/RePEc/wpstorage/2012-24.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-24 
+Classification-JEL: H24, H31, J22, J38 
+Keywords: Labor income, Payroll tax, Income tax
+Handle: RePEc:crs:wpaper:2012-24
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Philippe Choné 
+Author-Name-First: Philippe 
+Author-Name-Last: Choné 
+Author-Email: philippe.chone@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Romain De Nijs 
+Author-Name-First: Romain 
+Author-Name-Last: De Nijs 
+Author-Email: romain.de-nijs@ensae.fr 
+Author-Workplace-Name: CREST & UC Berkeley 
+Author-Name: Lionel Wilner 
+Author-Name-First: Lionel 
+Author-Name-Last: Wilner 
+Author-Email: lionel.wilner@ensae.fr 
+Author-Workplace-Name: CREST-INSEE
+104 rue de la Convention
+75015 Paris
+Tél : 06 22 82 56 26
+
+ 
+Title: Intertemporal Pricing with Unobserved Consumer Arrival Times 
+Abstract: We examine optimal selling mechanisms with ex-ante commitment for a nondurable good when the seller does not observe the times at which strategic consumers arrive on the market and how much they are willing to pay for the good. Assuming consumer risk neutrality, we demonstrate in this two-dimensional screening problem that stochastic mechanisms are suboptimal. In practice, this means that quantity rationing and behavior-based price discrimination do not improve the profit compared to a simple time-dependent price schedule. We explain how the optimal profit may be achieved with a first-come first-served policy 
+Length: 22 
+Creation-Date: 2012-10 
+File-URL: https://crest.science/RePEc/wpstorage/2012-23.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-23 
+Classification-JEL: D11, D42,D82 
+Keywords: Intertemporal pricing, Strategic consumers, Arrival dates, Heterogeneous cohorts, two-dimensional screening
+Handle: RePEc:crs:wpaper:2012-23
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jean-Olivier Hairault 
+Author-Name-First: Jean-Olivier 
+Author-Name-Last: Hairault 
+Author-Email: joh@univ-paris1.fr 
+Author-Workplace-Name: PSE 
+Author-Name: Thomas Le Barbanchon 
+Author-Name-First: Thomas 
+Author-Name-Last: Le Barbanchon 
+Author-Email: thomas.le-barbanchon@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Thepthida Sopraseuth 
+Author-Name-First: Thepthida 
+Author-Name-Last: Sopraseuth 
+Author-Email: thepthida.sopraseuth@u-cergy.fr 
+Author-Workplace-Name: Université de Cergy 
+Title: The Cyclicality of the Separation and Job Finding Rates in France 
+Abstract: In this paper, we aim to shed light on the relative contribution of the separation and job finding rates to French unemployment at business cycle frequencies by using administrative data on registered unemployment and labor force surveys. We first investigate the fluctuations in steady state unemployment, and then in current unemployment in order to take into account the unemployment deviations from equilibrium. Our results show the dominant role of the job finding rate in accounting for French unemployment fluctuations. The contribution of the job finding rate amounts to about two-thirds of the unemployment dynamics. With the two data sets, we find that both rates contributed to unemployment fluctuations during the nineties, while the job finding rate has been more significant in the last decade. In particular, the last business cycle episodes, including the last recession, exacerbate the role of the job finding rate 
+Length: 28 
+Creation-Date: 2012-06 
+File-URL: https://crest.science/RePEc/wpstorage/2012-22.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-22 
+Classification-JEL: E24, J6 
+Keywords: Unemployment variability, Job Separation, Job Finding, Worket Flows
+Handle: RePEc:crs:wpaper:2012-22
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Thomas Le Barbanchon 
+Author-Name-First: Thomas 
+Author-Name-Last: Le Barbanchon 
+Author-Email: thomas.le-barbanchon@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: The Effect of the Potential Duration of Unemployment Benefits on Unemployment Exits to Work and Match Quality in France 
+Abstract:  
+Length: 43 
+Creation-Date: 2012-09 
+File-URL: https://crest.science/RePEc/wpstorage/2012-21.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-21 
+Classification-JEL: J64, J65, C41 
+Keywords: Unemployment benefit, Job match quality, Regression discontinuity
+Handle: RePEc:crs:wpaper:2012-21
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Arnak Dalalyan 
+Author-Name-First: Arnak 
+Author-Name-Last: Dalalyan 
+Author-Email: arnak.dalalyan@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Yuri Ingster 
+Author-Name-First: Yuri 
+Author-Name-Last: Ingster 
+Author-Email: yuri.ingster@mail.ru 
+Author-Workplace-Name: St-Petersburg State Electotechnical University 
+Author-Name: Alexandre B. Tsybakov 
+Author-Name-First: Alexandre 
+Author-Name-Last: Tsybakov 
+Author-Email: alexandre.tsybakov@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Statistical Inference in Compound Functional Models 
+Abstract: We consider a general nonparametric regression model called the compound model. It includes, as special cases, sparse additive regression and nonparametric (or linear) regression with many covariates but possibly a small number of relevant covariates. The compound model is characterized by three main parameters : the structure parameter describing the macroscopic form of the compound function, the microscopic sparsity parameter indicating the maximal number of relevant covariates in each component and the usual smoothness parameter corresponding to the complexity of the members of the compound. We find non-asymptotic minimax rate of convergence of estimators in such a model as a function of these three parameters. We also show that this rate can be attained in an adaptive way 
+Length: 15 
+Creation-Date: 2012-09 
+File-URL: https://crest.science/RePEc/wpstorage/2012-20.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-20 
+Classification-JEL:  
+Keywords: Compound functional model, Minimax estimation, Sparse additive stucture, Dimension reduction, Structure adaptation
+Handle: RePEc:crs:wpaper:2012-20
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laetitia Comminges 
+Author-Name-First: Laeticia 
+Author-Name-Last: Comminges 
+Author-Email: Laeticia.comminges@enpc.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Arnak Dalalyan 
+Author-Name-First: Arnak 
+Author-Name-Last: Dalalyan 
+Author-Email: arnak.dalalyan@ensae.fr 
+Author-Workplace-Name: LIGM/IMAGINE 
+Title: Minimax Testing of a Composite null Hypothesis Defined via a Quadratic Functional in the Model of regression 
+Abstract: We consider the problem of testing a particular type of composite null hypothesis under a nonparametric multivariate regression model. For a given quadratic functional Q, the null hypothesis states that the regression function f satisfies the constraint Q[f] = 0, while the alternative corresponds to the functions for which Q[f] is bounded away from zero. On the one hand, we provide minimax rates of testing and the exact separation constants, along with a sharp-optimal testing procedure, for diagonal and nonnegative quadratic functionals. We consider smoothness classes of ellipsoidal form and check that our conditions are fulfilled in the particular case of ellipsoids corresponding to anisotropic Sobolev classes. In this case, we present a closed form of the minimax rate and the separation constant. On the other hand, minimax rates for quadratic functionals which are neither positive nor negative makes appear two different regimes: "regular" and "irregular". In the "regular" case, the minimax rate is equal to n-1/4 while in the "irregular" case, the rate depends on the smoothness class and is slower than in the "regular" case. We apply this to the issue of testing the equality of norms of two functions observed in noisy environments 
+Length: 37 
+Creation-Date: 2012-08 
+File-URL: https://crest.science/RePEc/wpstorage/2012-18.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-19 
+#Classification-JEL: 62G08,62G10,62G20 
+Keywords: Nonparametric hypotheses testing, Sharp asymptotics, separation rates, Minimax approach, High-dimensional regression
+Handle: RePEc:crs:wpaper:2012-19
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Simon Beck 
+Author-Name-First: Simon 
+Author-Name-Last: Beck 
+Author-Email: simon.beck@ensae.fr 
+Author-Workplace-Name: Crest 
+Author-Name: Thierry Kamionka 
+Author-Name-First: Thierry 
+Author-Name-Last: Kamionka 
+Author-Email: kamionka@ensae.fr 
+Author-Workplace-Name: Crest 
+Title: Who Benefits from Growth ? 
+Abstract: In this paper we highlight the link existing between economic growth and inequality. Using the FH-DADS panel data set, resulting from the matching of Pôle Emploi (French National Employment Agency) historical database and the "Déclarations Annuelles de Données Sociales" data set (DADS), we show that inequality increases with mobility, and that mobility evolves with GDP variations. Data show indeed that inequality tends to increase during economic growth periods and to decrease during slow down, through unequal mobility between individuals. In order to explain this phenomenon, we use two structural models. One based on Jolivet, Postel-Vinay and Robin (2006) allows us to link inequality and mobility through equilibrium changes on the job market. Another one, due to Robin (2011), confirms on US data the link existing between inequality and economic growth 
+Length: 29 
+Creation-Date: 2012-09 
+File-URL: https://crest.science/RePEc/wpstorage/2012-18.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-18 
+Classification-JEL: C23 ; J60 ; D31 
+Keywords: Inequality, Growth, Labor market, Mobility, Panel data, Equilibrium search model
+Handle: RePEc:crs:wpaper:2012-18
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christan Francq 
+Author-Name-First: Christian 
+Author-Name-Last: Francq 
+Author-Email: zakoian@ensae.fr 
+Author-Workplace-Name: Crest and University Lille 3 
+Author-Name: Jean-Michel Zakoian 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Zakoian 
+Author-Email: francq@ensae.fr 
+Author-Workplace-Name: Crest and University Lille 3 
+Title: Optimal Predictions of Powers of Conditionally Heteroskedastic Processes 
+Abstract: In conditionally heteroskedastic models, the optimal prediction of powers, or logarithms, of the absolute value has a simple expression in terms of the volatility and an expectation involving the independent process. A natural procedure for estimating this prediction is to estimate the volatility in a first step, for instance by Gaussian quasi-maximum likelihood (QML) or by least-absolute deviations, and to use empirical means based on rescaled innovations to estimate the expectation in a second step. This paper proposes an alternative one-step procedure, based on an appropriate non-Gaussian QML estimator, and establishes the asymptotic properties of the two approaches. Asymptotic comparisons and numerical experiments show that the differences in accuracy can be important, depending on the prediction problem and the innovations distribution. An application to indexes of major stock exchanges is given 
+Length: 49 
+Creation-Date: 2012-08 
+File-URL: https://crest.science/RePEc/wpstorage/2012-17.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-17 
+Classification-JEL:  
+Keywords: Efficiency of estimators, GARCH, Least-absolute deviations estimation, Prediction, Quasi maximum likelihood estimation
+Handle: RePEc:crs:wpaper:2012-17
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: gourieroux@ensae.fr 
+Author-Workplace-Name: Crest et Université de Toronto 
+Author-Name: Jean-Michel Zakoian 
+Author-Name-First: Jean-Michel 
+Author-Name-Last: Zakoian 
+Author-Email: zakoian@ensae.fr 
+Author-Workplace-Name: Canada et University Lille 3 
+Title: Estimation Adjusted VaR 
+Abstract: Standard risk measures, such as the Value-at-Risk (VaR), or the Expected Shortfall, have to be estimated and their estimated counterparts are subject to estimation uncertainty. Replacing, in the theoretical formulas, the true parameter value by an estimator based on n observations of the Profit and Loss variable, induces an asymptotic bias of order 1/n in the coverage probabilities. This paper shows how to correct for this bias by introducing a new estimator of the VaR, called Estimation adjusted VaR (EVaR). This adjustment allows for a joint treatment of theoretical and estimation risks, taking into account for their possible dependence. The estimator is derived for a general parametric dynamic model and is particularized to stochastic drift and volatility models. The finite sample properties of the EVaR estimator are studied by simulation and an empirical study of the S&P Index is proposed 
+Length: 41 
+Creation-Date: 2012-09 
+File-URL: https://crest.science/RePEc/wpstorage/2012-16.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-16 
+Classification-JEL:  
+Keywords: Value-at-Risk,Estimation Risk,Bias Correction, ARCH Model
+Handle: RePEc:crs:wpaper:2012-16
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Luc Behaghel 
+Author-Name-First: Luc 
+Author-Name-Last: Behaghel 
+Author-Email: luc.behaghel@ens.fr 
+Author-Workplace-Name: Paris School of Economics 
+Author-Name: Bruno Crépon 
+Author-Name-First: Bruno 
+Author-Name-Last: Crépon 
+Author-Email: crepon@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Marc Gurgand 
+Author-Name-First: Marc 
+Author-Name-Last: Gurgand 
+Author-Email: marc.gurgand@pse.ens.fr 
+Author-Workplace-Name: J-PAL 
+Author-Name: Thomas Le barbanchon 
+Author-Name-First: Thomas 
+Author-Name-Last: le Barbanchon 
+Author-Email: le-barbanchon@ensae.fr 
+#Author-Workplace-Name:  
+Title: Please Call Again, Correcting Non-response Bias in Treatment Effect Models 
+Abstract: We propose a novel selectivity correction procedure to deal with survey attrition, at the crossroads of the "Heckit" and of the bounding approach of Lee (2009). As a substitute for the instrument needed in sample selectivity correction models, we use information on the number of attempts that were made to obtain response to the survey from each individual who responded. We obtain set identification, but if the number of attempts to reach each individuals is high enough, we can come closer to point identification. We apply our sample selection correction in the context of a job-search experiment with low and unbalanced response rates 
+Length: 37 
+Creation-Date: 2012-08 
+File-URL: https://crest.science/RePEc/wpstorage/2012-15.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-15 
+Classification-JEL: C31, C93, J6 
+Keywords: Survey non response ,sample selectivity , treatment effect models, randomized controlled trial
+Handle: RePEc:crs:wpaper:2012-15
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jacques Mélitz 
+Author-Name-First: Jacques 
+Author-Name-Last: Mélitz 
+Author-Email: j.melitz@hw.ac.uk 
+Author-Workplace-Name: Heriot-Watt University,CEPR,CREST,CEPII 
+Title: A Framework for Analyzing Language and Welfare 
+Abstract: The paper proposes a general model that will encompass trade and social benefits of a common language, a preference for a variety of languages, the fundamental role of translators, an emotional attachment to maternal language, and the threat that globalization poses to the vast majority of languages. With respect to people's emotional attachment, the model considers minorities to suffer losses from the subordinate status of their language. In addition, the model treats the threat to minority language as coming from the failure of the parents in the minority to transmit their maternal language (durably) to their children. Some familiar results occur. In particular, we encounter the usual social inefficiencies of decentralized solutions to language learning when the sole benefits of the learning are communicative benefits (though translation intervenes). However, these social inefficiencies assume a totally different air when the consumer gains of variety are brought in. One fundamental aim of the paper is to bring together contributions to the economics of language from labor economics, network externalities and international trade that are typically treated separately 
+Length: 36 
+Creation-Date: 2012-08 
+File-URL: https://crest.science/RePEc/wpstorage/2012-14.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-14 
+Classification-JEL: D60,F10,Z10 
+Keywords: Language, Welfare, Trade
+Handle: RePEc:crs:wpaper:2012-14
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Xavier d'Haultfoeuille 
+Author-Name-First: Xavier 
+Author-Name-Last: d'Haultfoeuille 
+Author-Email: xavier.dhaultfoeuille@ensae.fr 
+Author-Workplace-Name: Crest 
+Author-Name: Pauline Givord 
+Author-Name-First: Pauline 
+Author-Name-Last: Givord 
+Author-Email: pauline.givord@insee.fr 
+Author-Workplace-Name: INSEE 
+Author-Name: Xavier Boutin 
+Author-Name-First: Xavier 
+Author-Name-Last: Boutin 
+Author-Email:  
+Author-Workplace-Name: European Commission-Team 
+Title: The environmental Effect of Green Taxation : The case of the french "Bonus/Malus" 
+Abstract: At the beginning of 2008 was introduced in France a feebate on the purchase of new cars called the "Bonus/Malus". Since January 2008, the less polluting cars benefited from a price reduction of up to 1,000 euros, while the most polluting ones were subject to a taxation of 2,600 euros. We estimate the impact of this policy on carbon dioxide emissions in the short and long run. These emissions depend on the market shares and the average emissions per kilometer of each car, but also on their manufacturing and the number of kilometers traveled by their owners. We first develop a simple tractable model that relates car choice and mileage. We then estimate this model, using both the exhaustive dataset of car registrations and a recent transportation survey which provides information on individual journeys. We show that if the shift towards the classes benefiting from rebates is spectacular, the environmental impact of the policy is negative. The reform has notably increased sales, leading to an important increase in manufacturing and traveling emissions. We thus stress that such policies may be efficient tools for reducing CO2 emissions (French consumers do react to the feebate in their car choice), but should be designed with care to achieve their primary goal 
+Length: 42 
+Creation-Date: 2012-07 
+File-URL: https://crest.science/RePEc/wpstorage/2012-13.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-13 
+Classification-JEL: C25,D12,H23,L62;Q53 
+Keywords: Environmental taxation, automobiles, carbon dioxide emissions, policy evaluation
+Handle: RePEc:crs:wpaper:2012-13
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Clément de Chaisemartin 
+Author-Name-First: Clément 
+Author-Name-Last: De Chaisemartin 
+Author-Email: chaisemartin@pse.ens.fr 
+#Author-Workplace-Name:  
+Title: Late again, whithout Monotonicity 
+Abstract: Monotonicity is not necessary for the Wald ratio to identify a Local Average Treatment Effect. Under random assignment and exclusion restriction, if for every value of potential outcomes there are more compliers than defiers, the Wald ratio identifies the average treatment effect within a subpopulation of compliers. I use a simple Roy selection model to show that this "less defiers than compliers" condition is substantially weaker than monotonicity. It has two implications which are testable from the data, and it is closely related to those testable implications. Similarly, the local monotonicity condition in Huber & Mellace (2012) is not necessary for their identification results to hold and can also be replaced by a substantially weaker condition 
+Length: 19 
+Creation-Date: 2012-06 
+File-URL: https://crest.science/RePEc/wpstorage/2012-12.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-12 
+Classification-JEL: C21, C26 
+Keywords: local average treatment effect, instrumental variable, monotonicity, local monotonicity, defiers
+Handle: RePEc:crs:wpaper:2012-12
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Philippe Choné 
+Author-Name-First: Philippe 
+Author-Name-Last: Choné 
+Author-Email: chone@ensae.fr 
+Author-Workplace-Name: Crest-LEI 
+Author-Name: Laurent Linnemer 
+Author-Name-First: Laurent 
+Author-Name-Last: Linnemer 
+Author-Email:  
+#Author-Workplace-Name:  
+Title: Nonlinear Pricing as Exclusionary Conduct 
+Abstract: We study the exclusionary properties of nonlinear pricing by dominant firms in a static environment. Optimal price schedules are nonlinear when the rivals' sensitivity to competitive pressure varies with the "contestable share" of the market. When buyers can dispose of unconsumed units at no cost, and thus might purchase units they do not need, dominant firms are prevented from placing too much pressure on rivals, which limits the extent of inefficient exclusion. When disposal costs are large and sensitivity to competitive pressure is not monotonic in the contestable share, optimal price schedules may be locally decreasing and highly nonlinear 
+Length: 56 
+Creation-Date: 2012-06 
+File-URL: https://crest.science/RePEc/wpstorage/2012-11.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-11 
+Classification-JEL: L12, L42, D82, D86 
+Keywords: Inefficient exclusion, buyer opportunism, disposal costs, quantity rebates, incomplete information
+Handle: RePEc:crs:wpaper:2012-11
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Jacques Mélitz 
+Author-Name-First: Jacques 
+Author-Name-Last: Mélitz 
+Author-Email: j.melitz@hw.ac.uk 
+Author-Workplace-Name: Heriot-Watt University,CEPR,CREST 
+Author-Name: Farid Toubal 
+Author-Name-First: Farid 
+Author-Name-Last: Toubal 
+Author-Email:  
+Author-Workplace-Name: CEPII 
+Title: Native Language, Spoken Language, Translation and Trade 
+Abstract: We construct new series for common native language and common spoken language for 195 countries, which we use together with series for common official language and linguistic proximity in order to draw inferences about (1) the aggregate impact of all linguistic factors on bilateral trade, (2) whether the linguistic influences come from ethnicity and trust or ease of communication, and (3) in so far they come from ease of communication, to what extent translation and interpreters play a role. The results show that the impact of linguistic factors, all together, is at least twice as great as the usual dummy variable for common language, resting on official language, would say. In addition, ease of communication is far more important than ethnicity and trust. Further, so far as ease of communication is at work, translation and interpreters are extremely important. Finally, ethnicity and trust come into play largely because of immigrants and their influence is otherwise difficult to detect 
+Length: 64 
+Creation-Date: 2012-05 
+File-URL: https://crest.science/RePEc/wpstorage/2012-10.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-10 
+Classification-JEL: F10; F40 
+Keywords: Language, Bilateral Trade, Gravity Models
+Handle: RePEc:crs:wpaper:2012-10
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Frédérique Bec 
+Author-Name-First: Frédérique 
+Author-Name-Last: Bec 
+Author-Email: frederique.bec@ensae.fr 
+Author-Workplace-Name: CREST, THEMA 
+Author-Name: Mélika Ben Salem 
+Author-Name-First: Mélika 
+Author-Name-Last: Ben Salem 
+Author-Email:  
+Author-Workplace-Name: CEE, PSE, Université Paris Est 
+Title: Inventory Investment and the Business Cycle : The usual Suspect 
+Abstract:  
+Length: 20 
+Creation-Date: 2012-04 
+File-URL: https://crest.science/RePEc/wpstorage/2012-09.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-09 
+Classification-JEL: E32, C22 
+Keywords: inventory investment, threshold models, bounce-back effects, asymmetric business cycles 
+Handle: RePEc:crs:wpaper:2012-09
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Modibo Sidibe 
+Author-Name-First: Modibo 
+Author-Name-Last: Sidibe 
+Author-Email: modibo.sidibe@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: The Contribution of Housing to the Dynamics of Inequalities 
+Abstract:  
+Length: 38 
+Creation-Date: 2012-03 
+File-URL: https://crest.science/RePEc/wpstorage/2012-08.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-08 
+Classification-JEL: E24, I30, R23 
+Keywords: heterogenous agents, inequalities, wealth distribution, housing 
+Handle: RePEc:crs:wpaper:2012-08
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Patrick Gagliardini 
+Author-Name-First: Patrick 
+Author-Name-Last: Gagliardini 
+Author-Email: patrick.gagliardini@usi.ch 
+Author-Workplace-Name: University of Lugano 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Title: Correlated Risks vs Contagion in Stochastic Transition Models 
+Abstract: There is a growing literature on the possibility to identify correlation and contagion in qualitative risk analysis. Our paper considers this question by means of a model describing the joint dynamics of a set of individual binary processes. The two admissible values correspond to bad and good risk states of an individual. The risk correlation and its time dependence are captured by introducing a dynamic frailty, whereas the contagion passes through the effect of the lagged number of individuals in the bad risk state. We study carefully the dynamic properties of the joint process. Then, we focus on the limiting case of large populations (portfolios) and reconcile the microscopic and macroscopic dynamic views of the risk. The difficulty to identify in finite sample risk correlation and contagion is illustrated by means of Monte-Carlo simulations 
+Length: 62 
+Creation-Date: 2012-03 
+File-URL: https://crest.science/RePEc/wpstorage/2012-07.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-07 
+Classification-JEL: G12, C23 
+Keywords: Risk Dependence, Frailty, Systematic Risk, Contagion, Count Process, INAR Model, Compound Autoregressive Process, Affine Model, Credit Risk, Granularity Adjustment, Stochastic Intensity. 
+Handle: RePEc:crs:wpaper:2012-07
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olga Klopp 
+Author-Name-First: Olga 
+Author-Name-Last: Klopp 
+Author-Email: olga.klopp@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Noisy Low-rank Matrix Completion with General Sampling Distribution 
+Abstract: In the present paper we consider the problem of matrix completion with noise for general sampling schemes. Unlike previous works, in our construction we do not need to know or to evaluate the sampling distribution or the variance of the noise. We propose new nuclear-norm penalized estimators, one of them of the "square-root" type. We prove that, up to a logarithmic factor, our estimators achieve optimal rates with respect to the estimation error 
+Length: 21 
+Creation-Date: 2012-03 
+File-URL: https://crest.science/RePEc/wpstorage/2012-06.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-06 
+Classification-JEL:  
+Keywords:  
+Handle: RePEc:crs:wpaper:2012-06
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Olga Klopp 
+Author-Name-First: Olga 
+Author-Name-Last: Klopp 
+Author-Email: olga.klopp@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: High Dimensional Matrix Estimation With Unknown Variance Of The Noise 
+Abstract: We propose a new pivotal method for estimating high-dimensional matrices. Assume that we observe a small set of entries or linear combinations of entries of an unknown matrix A0 corrupted by noise. We propose a new method for estimating A0 which does not rely on the knowledge or an estimation of the standard deviation of the noise . Our estimator achieves, up to a logarithmic factor, optimal rates of convergence under the Frobenius risk and, thus, has the same prediction performance as previously proposed estimators which rely on the knowledge of . Our method is based on the solution of a convex optimization problem which makes it computationally attractive 
+Length: 27 
+Creation-Date: 2012-02 
+File-URL: https://crest.science/RePEc/wpstorage/2012-05.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-05 
+#Classification-JEL: 62J99, 62H12, 60B20, 60G05 
+Keywords: Matrix completion, matrix regression, low rank matrix estimation, recovery of the rank 
+Handle: RePEc:crs:wpaper:2012-05
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Laurent Lequien 
+Author-Name-First: Laurent 
+Author-Name-Last: Lequien 
+Author-Email: laurent.lequien@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: Parental Leave Duration and Wages: A Structural Approach 
+Abstract: We investigate the existence of causal mechanisms from parental leave duration to subsequent wages. Our instrumental variable is a French reform giving financial incentives to take a parental leave. Two longitudinal datasets provide us with information on wages and familial background from 1976 to 2005. In our context, panel data estimations potentially suffer from unobserved heterogeneity, endogeneity and selection. We implement an innovative procedure proposed by Semykina and Wooldridge (2010) to take into account these three problems simultaneously. We find that parental leave duration has a significant and negative causal impact on later wages 
+Length: 32 
+Creation-Date: 2012-02 
+File-URL: https://crest.science/RePEc/wpstorage/2012-04.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-04 
+Classification-JEL: J31, C33, J68 
+Keywords: Parental leave duration, wages, selection, endogeneity, panel data 
+Handle: RePEc:crs:wpaper:2012-04
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Simon Dubecq 
+Author-Name-First: Simon 
+Author-Name-Last: Dubecq 
+Author-Email: simon.dubecq@banque-France.fr 
+Author-Workplace-Name: Banque de France 
+Author-Name: Christian Gouriéroux 
+Author-Name-First: Christian 
+Author-Name-Last: Gouriéroux 
+Author-Email: christian.gourieroux@ensae.fr 
+Author-Workplace-Name: CREST, University of Toronto 
+Title: Shock on Variable or Shock on Distribution with Application to Stress-Tests 
+Abstract: The shocks on a stochastic system can be defined by means of either distribution, or variable. We relate these approaches and provide the link between the global and local effects of both types of shocks. These methodologies are used to perform stress-tests on the portfolio of financial institutions by means of shocks on systematic factors, for which we distinguish the cases of crystallized and optimally updated portfolios. The approach is illustrated by an analysis of the risk of sovereign bonds of the Eurozone. 
+Length: 48 
+Creation-Date: 2012-02 
+File-URL: https://crest.science/RePEc/wpstorage/2012-03.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-03 
+Classification-JEL:  
+Keywords: Shock, Copula, Extreme Risk, Stress-Test, Factor Model, Systemic Risk, Portfolio Management, Sovereign Bonds 
+Handle: RePEc:crs:wpaper:2012-03
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Julie Poirier 
+Author-Name-First: Julie 
+Author-Name-Last: Poirier 
+Author-Email: julie.poirier@ensae.fr 
+Author-Workplace-Name: CREST 
+Title: How to Deal with Protest Bids and Preference for the Status Quo in Choice Experiments ? 
+Abstract: This paper deals with the protest bids issue in choice experiments. In the context of the Water Framework Directive, we examined local residents' preferences for water quality improvements at a specific river basin in France. We used the choice experiment method with site-specific attributes referring to the four sites that compose our basin. We first estimated a random parameters logit model in order to take into account heterogeneity of preferences. We found positive willingness-to-pay for improvements in water quality. Moreover we observed that a significant proportion of respondents always chose the status quo scenario (which referred to the current management regime and was associated with a zero price) irrespective of the choice set she was presented. Status quo responses are considered as being zero bids and may be categorized into two types: true zero bids, where the respondent really places a zero value on the good, and protest bids, where the respondent states a zero willingness-topay even though her true value for the good is positive. We excluded protest bids from the analysis and re-estimated our random parameters logit model. Results showed that protest bids do affect the outcome. In order to take into account the existence of the two types of zero bids when estimating willingness-to-pay, we then proposed a cross-nested logit model. Implicit prices obtained from this model estimation are larger than those obtained from the random parameters logit model estimation. As a result, the cross-nested logit model allows taking into consideration the peculiarity of protest behaviors 
+Length: 29 
+Creation-Date: 2012-01 
+File-URL: https://crest.science/RePEc/wpstorage/2012-02.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-02 
+Classification-JEL:  
+Keywords: Choice experiments; Cross-nested logit model; Protest bids; Water Framework Directive;Water quality 
+Handle: RePEc:crs:wpaper:2012-02
+
+
+Template-Type: ReDIF-Paper 1.0 
+Author-Name: Christian Belzil 
+Author-Name-First: Christian 
+Author-Name-Last: Belzil 
+Author-Email: christian.belzil@ensae.fr 
+Author-Workplace-Name: CREST 
+Author-Name: Jörgen Hansen 
+Author-Name-First: Jörgen 
+Author-Name-Last: Hansen 
+Author-Email:  
+Author-Workplace-Name: Concordia University, CIRANO, CIREQ and IZA 
+Author-Name: Xingfei Liu 
+Author-Name-First: Xingfei 
+Author-Name-Last: Liu 
+Author-Email:  
+Author-Workplace-Name: Concordia University 
+Title: Dynamic Skill Accumulation,Comparative Advantages,Compulsory Schooling and Earnings 
+Abstract: We show that a calibrated dynamic skill accumulation model allowing for comparative advantages, can explain the weak (or negative) effects of schooling on productivity that have been recently reported (i) in the micro literature on compulsory schooling, ii) in the micro literature on estimating the distribution of ex-post returns to schooling, and (iii) in the macro literature on education and growth. The fraction of the population more efficient at producing skills in the market than in school is a pivotal quantity that determines the sign (and magnitude) of different parameters of interest. Our model reveals an interesting paradox; as low-skill jobs become more skill-enhancing (ceteris paribus), IV estimates of compulsory schooling become increasingly negative, and ex-post returns to schooling (inferred from a Roy model specification of the earnings equation) become negative for an increasing fraction of the population. This arises even if each possible input to skill production has a strictly positive effect. Finally, our model provides a foundation for the weak (or negative) effect education on growth measured in the empirical literature 
+Length: 38 
+Creation-Date: 2012-01 
+File-URL: https://crest.science/RePEc/wpstorage/2012-01.pdf 
+File-Format: Application/pdf 
+File-Function:  Crest working paper version 
+Number: 2012-01 
+Classification-JEL: I2, J1, J3 
+Keywords: Compulsory Schooling Reforms, Dynamic Skill Accumulation, Comparative Advantages, Returns to schooling, Education and Growth,Dynamic Discrete Choice, Dynamic Programming 
+Handle: RePEc:crs:wpaper:2012-01

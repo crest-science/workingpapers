@@ -1,0 +1,387 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Clément de Chaisemartin
+Author-Email: clement.dechaisemartin@sciencespo.fr
+Author-Workplace-Name: Sciences Po Paris
+Author-Name: Diego Ciccia
+Author-Email: diego.ciccia@kellogg.northwestern.edu
+Author-Workplace-Name: Northwestern University, Kellogg School of Management
+Author-Name: Xavier D’Haultfoeuille
+Author-Email: xavier.dhaultfoeuille@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Felix Knau
+Author-Email: felix.knau@students.uni-mannheim.de
+Author-Workplace-Name: University of Munich
+Title: Two-way Fixed Effects and Differences-in-Differences in Heterogeneous Adoption Designs without Stayers
+Abstract: We consider treatment-effect estimation under a parallel trends assumption, in designs where no unit is treated at period one, all units receive a strictly positive dose at period two, and the dose varies across units. There are therefore no true control groups in such cases. First, we develop a test of the assumption that the treatment effect is mean independent of the treatment, under which the commonly-used two-way-fixed-effects estimator is consistent. When this test is rejected or lacks power, we propose alternative estimators, robust to heterogeneous effects. If there are units with a period-two treatment arbitrarily close to zero, the robust estimator is a difference-in-difference using units with a period-two treatment below a bandwidth as controls. Without such units, we propose non-parametric bounds, and an estimator relying on a parametric specification of treatment-effect heterogeneity. We use our results to revisit Pierce and Schott (2016) and Enikolopov et al. (2011).
+Classification-JEL: 
+Keywords: 
+Length: 44 pages
+Creation-Date: 2024-07-26
+Number: 2025-01
+File-URL: https://crest.science/RePEc/wpstorage/2025-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 5450965 bytes
+Handle: RePEc:crs:wpaper:2025-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurent Davezies
+Author-Email: laurent.davezies@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Xavier D’Haultfoeuille
+Author-Email: xavier.dhaultfoeuille@ensae.fr
+Author-Workplace-Name: CREST-ENSAE, PSE
+Author-Name: Louise Laage
+Author-Email: louise.laage@georgetown.edu
+Author-Workplace-Name: Georgetown University
+Title: Identification and Estimation of Average Causal Effects in Fixed Effects Logit Models
+Abstract: This paper studies identification and estimation of average causal effects, such as average marginal or treatment effects, in fixed effects logit models with short panels. Relating the identified set of these effects to an extremal moment problem, we first show how to obtain sharp bounds on such effects simply, without any optimization. We also consider even simpler outer bounds, which, contrary to the sharp bounds, do not require any first-step nonparametric estimators. We build confidence intervals based on these two approaches and show their asymptotic validity. Monte Carlo simulations suggest that both approaches work well in practice, the second being typically competitive in terms of interval length. Finally, we show that our method is also useful to measure treatment effect heterogeneity.
+Classification-JEL: C14, C23, C25.
+Keywords: Fixed effects logit models, panel data, partial identification.
+Length: 94 pages
+Creation-Date: 2025-01-24
+Number: 2025-02
+File-URL: https://crest.science/RePEc/wpstorage/2025-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1432737 bytes
+Handle: RePEc:crs:wpaper:2025-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Clément de Chaisemartin
+Author-Email: clement.dechaisemartin@sciencespo.fr
+Author-Workplace-Name: Sciences Po Paris
+Author-Name: Xavier D’Haultfoeuille
+Author-Email: xavier.dhaultfoeuille@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Title: Under the null of valid specification, pre-tests cannot make post-test inference liberal
+Abstract: Consider a parameter of interest, which can be consistently estimated under some conditions. Suppose also that we can at least partly test these conditions with specification tests. We consider the common practice of conducting inference on the parameter of interest conditional on not rejecting these tests. We show that if the tested conditions hold, conditional inference is valid, though possibly conservative. This holds generally, without imposing any assumption on the asymptotic dependence between the estimator of the parameter of interest and the specification test.
+Classification-JEL: 
+Keywords: 
+Length: 23 pages
+Creation-Date: 2025-01-24
+Number: 2025-03
+File-URL: https://crest.science/RePEc/wpstorage/2025-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 949478 bytes
+Handle: RePEc:crs:wpaper:2025-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Xavier D’Haultfoeuille
+Author-Email: xavier.dhaultfoeuille@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Christophe Gaillac
+Author-Email: christophe.gaillac@unige.ch
+Author-Workplace-Name: University of Geneva, GSEM-IEE
+Author-Name: Arnaud Maurel
+Author-Email: arnaud.maurel@duke.edu
+Author-Workplace-Name: Duke University and TSE, NBER and IZA
+Title: Linear Regressions with Combined Data
+Abstract: We study best linear predictions in a context where the outcome of interest and some of the covariates are observed in two different datasets that cannot be matched. Traditional approaches obtain point identification by relying, often implicitly, on exclusion restrictions. We show that without such restrictions, coefficients of interest can still be partially identified and we derive a constructive characterization of the sharp identified set. We then build on this characterization to develop computationally simple and asymptotically normal estimators of the corresponding bounds. We show that these estimators exhibit good finite sample performances.
+Classification-JEL: 
+Keywords: Best linear prediction; data combination; partial identification; inference.
+Length: 40 pages
+Creation-Date: 2025-01-24
+Number: 2025-04
+File-URL: https://crest.science/RePEc/wpstorage/2025-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1545222 bytes
+Handle: RePEc:crs:wpaper:2025-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marion Leroutier
+Author-Email: marion.leroutier@ensae.fr
+Author-Workplace-Name: CREST-ENSAE Paris
+Author-Name: Hélène Ollivier
+Author-Email: helene.ollivier@psemail.eu
+Author-Workplace-Name: Paris School of Economics, CNRS
+Title: The Cost of Air Pollution for Workers and Firms
+Abstract: This paper shows that even moderate air pollution levels can reduce economic activity. Using monthly firm-level data from France and exploiting variation in PM2.5 exposure driven by changes in local wind direction, we find that a 10% increase in pollution decreases firm sales by 0.4% over the following two months. Effects vary by sector and operate through reduced labor supply —with a 1% increase in sick leave— lower productivity, and demand-side responses. Our results suggest that aligning air quality with WHO guidelines could generate economic benefits comparable to the costs of regulation or the health benefits from reduced mortality.
+Classification-JEL: Q53, H23, I10
+Keywords: Air pollution, Firms, Absenteeism
+Length: 71 pages
+Creation-Date: 2025-06-15
+Number: 2025-05
+File-URL: https://crest.science/RePEc/wpstorage/2025-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 8979581 octets bytes
+Handle: RePEc:crs:wpaper:2025-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-Institut Polytechnique Paris, and CEPR
+Author-Name: Cecilia Garcia-Pe˜nalosa
+Author-Email: cecilia.garcia-penalosa@univ-amu.fr
+Author-Workplace-Name: Aix-Marseille University, CNRS, EHESS, Banque de France, CEPR and CESifo
+Author-Name: Vladimir Pecheu
+Author-Email: vpecheu@protonmail.ch
+Author-Workplace-Name: Paris School of Economics, Institut des politiques publiques
+Author-Name: Frédérique Savignac
+Author-Email: frederique.savignac@banque-france.fr
+Author-Workplace-Name: Banque de France
+Title: Explaining the Dynamics of the Gender Gap in Lifetime Earnings
+Abstract: Using a long administrative panel dataset for France, we analyse the dynamics and drivers of the narrowing gender gap in lifetime earnings (LTE) for cohorts born after WWII. We find that the level, trends, and distribution of gender differences in LTE contrast sharply with those observed in the US, and that these differences are more marked than when we compare cross-sectional gender gaps. We show that this reflects a specific pattern in which both men and women experienced earnings gains over the whole distribution (with the exception of the very top), in contrast with the US, where the same cohorts of men experienced earnings losses in the three bottom quartiles of the distribution. We then decompose the changing role of various factors (e.g., working (part) time, education, occupation, geographical location) in shaping the evolution of the gender LTE gap in France. The contribution of unobserved factors decreases across cohorts and increases along the distribution, remaining larger at the top, consistent with a glass ceiling effect. Meanwhile, the impact of observed factors rises, mostly due to the decline in the years worked full time by women, which has slowed gender convergence. Differences in educational attainment contribute to a lesser extent, as the gender gap in returns to education has narrowed.
+Classification-JEL: J16, J31, J62
+Keywords: Lifetime earnings, inequality, gender earnings gaps.
+Length: 62 pages
+Creation-Date: 2025-04-15
+Number: 2025-06
+File-URL: https://crest.science/RePEc/wpstorage/2025-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1532778 octets bytes
+Handle: RePEc:crs:wpaper:2025-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Lionel Wilner
+Author-Email: lionel.wilner@ensae.fr
+Author-Workplace-Name: CREST-ENSAE Paris
+Author-Name: Philippe Choné
+Author-Email: philippe.chone@ensae.fr
+Author-Workplace-Name: CREST-ENSAE Paris
+Title: Physician labor supply, financial incentives, and access to healthcare
+Abstract: To empirically assess how physicians respond to financial incentives, we leverage a quasi-natural experiment in France where most GPs’ fees are regulated. In 2017, a wide-scale regulatory change caused the price of a visit to increase from e23 to e25. Relying on granular claims data covering the universe of patients, doctors, and visits, we show that physician activity grew by nearly 9% after the price increase, yielding a unitary price elasticity of healthcare provision. The number of distinct patients examined increased substantially, while the provision of medical services per patient hardly changed, resulting in a slight increase in physicians’ number of days worked. Drug prescription per patient is also shown to decrease, suggesting that the policy was cost-effective and enhanced access to healthcare, with limited adverse effects. Earlycareer physicians responded strongly to these financial incentives, while later-career physicians hardly changed their labor supply behavior.
+Classification-JEL: I11, I18, J44.
+Keywords: Physician labor supply; Financial incentives; Claims data; Access to healthcare; Medical spending.
+Length: 69 pages
+Creation-Date: 2025-06-22
+Number: 2025-07
+File-URL: https://crest.science/RePEc/wpstorage/2025-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1156125 octets bytes
+Handle: RePEc:crs:wpaper:2025-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Carole Bonnet
+Author-Email: 
+Author-Workplace-Name: 
+Author-Name: Léa Dubreuil
+Author-Email: lea.dubreuil@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-Institut Polytechnique Paris, and CEPR
+Author-Name: Pierre Pora
+Author-Email: 
+Author-Workplace-Name: 
+Title: Child Penalty & The Rise in Within-Couple Income Inequality
+Abstract: Using a rich administrative dataset representative of the French population, we study the causal impact of the first childbirth on the within-couple inequality in France. We find that women’s contribution to total household income 5 years after the birth of their first child is 16% lower than what it would have been absent children. Both partners experience an income loss after childbirth, driven by a decline in working hours. However, the drop is much larger for women: 23% for women and 4% for men five years after childbirth. The drop in woman’s contribution to total household income after childbirth is more pronounced for women with a higher contribution to couple’s income before childbirth. This is both because the child penalty is higher for these women compared to others, and because their partners experience the largest increase in income following childbirth compared to other partners. Moreover, heterogeneous responses across couples reshape the entire distribution of withincouple inequality, notably through a sharp decline in the share of egalitarian couples, while the share of female-breadwinner couples slightly decreases but remains closed to its already low level.
+Classification-JEL: J12, J13, J16, J22, J71
+Keywords: child penalty, gender inequality, within-couple inequality, gender norms, marital specialization.
+Length: 35 pages
+Creation-Date: 2025-06-15
+Number: 2025-08
+File-URL: https://crest.science/RePEc/wpstorage/2025-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1103028 octets bytes
+Handle: RePEc:crs:wpaper:2025-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-ENSAI and Rennes School of Business, Bruz, France
+Author-Name: Aurélien Eyquem
+Author-Email: aurelien.eyquem@unil.ch
+Author-Workplace-Name: Department of Economics, University of Lausanne, Switzerland
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-Institut Polytechnique Paris, Palaiseau, France
+Author-Name: Jonathan Goupille-Lebret
+Author-Email: jonathan.goupille-lebret@ens-lyon.fr
+Author-Workplace-Name: CNRS and ENS de Lyon (CERGIC), France
+Title: Unpacking Rising Inequality: The Roles of Markups, Taxes, and Asset Prices
+Abstract: We study the dynamics of income and wealth inequality using a heterogeneous-agent model that combines endogenous portfolio choice, a granular representation of the tax-andtransfer system, and a reduced-form mechanism linking markups to top incomes through entrepreneurial risk. Driven by changes in taxation, markups, and asset prices, the model accounts for the observed trends in income and wealth inequality in France since 1984, up to the top 1% income and wealth shares. We combine counterfactual simulations with a simple accounting decomposition of wealth accumulation to assess the contributions of these driving forces to inequality dynamics and to identify the channels through which they operate. We identify rising markups as the primary driver of income inequality, while all three forces– taxation, markups, and asset prices– contribute significantly to wealth inequality. Our findings highlight both the mechanical impact of differential asset price movements and the central role of endogenous saving responses in shaping wealth inequality over time.
+Classification-JEL: D4, E2, H2, O4, O52.
+Keywords: Heterogeneous Agents, Taxes, Market Power, Income Inequality, Wealth Inequality.
+Length: 68 pages
+Creation-Date: 2025-05-22
+Number: 2025-09
+File-URL: https://crest.science/RePEc/wpstorage/2025-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2891916 octets bytes
+Handle: RePEc:crs:wpaper:2025-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marco Caliendo
+Author-Email: caliendo@uni-potsdam.de
+Author-Workplace-Name: University of Potsdam, CEPA, BSoE, IZA, DIW, IAB, Potsdam, Germany
+Author-Name: Deborah A. Cobb-Clark
+Author-Email: 
+Author-Workplace-Name: University of Sydney, IZA, ARC, Sydney, Australia
+Author-Name: Katrin Huber
+Author-Email: 
+Author-Workplace-Name: University of Potsdam, CEPA, BSoE, IZA, Potsdam, Germany
+Author-Name: Harald Pfeifer
+Author-Email: 
+Author-Workplace-Name: Federal Institute for Vocational Education and Training (BIBB) Bonn, Germany
+Author-Name: Arne Uhlendorff
+Author-Email: 
+Author-Workplace-Name: CREST, CNRS, IP Paris, IAB, Palaiseau, France
+Author-Name: Sophie Wagner
+Author-Email: 
+Author-Workplace-Name: University of Potsdam, CEPA, Potsdam, Germany
+Title: When Managers Choose: Gender Disparities in Employer Training Provision
+Abstract: We examine how gender shapes managers’ decisions regarding on-the-job training using a discrete choice experiment embedded in a representative survey of German firms. While previous research on training has focused on employees’ demand for it, we make a contribution by studying firms’ supply of training. In our vignette study, 1,144 managers evaluate hypothetical candidate profiles that differ by gender, age, competence, job mobility, and training characteristics. We find that women are somewhat more likely than men to receive training offers. The exceptions are that female managers are more reluctant to choose young women for training, while male managers favor male candidates for fully employer-funded training. These patterns persist across various model specifications and remain robust when controlling for observable manager characteristics. Heterogeneity analyses reveal that female managers are more reluctant to offer training to women when they operate in competitive product markets, male-dominated industries, and firms without collective bargaining agreements. More broadly, our results highlight that managers influence not only how much training is undertaken, but also how training opportunities are distributed among employees. This has the potential to create gender disparities in early career development that may have implications for organizational equity.
+Classification-JEL: J24, J16, M53.
+Keywords: Gender Differences, Manager Decisions, Human Capital Investment, Training.
+Length: 83 pages
+Creation-Date: 2025-07-16
+Number: 2025-10
+File-URL: https://crest.science/RePEc/wpstorage/2025-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 4729781 octets bytes
+Handle: RePEc:crs:wpaper:2025-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurent Bach
+Author-Email: 
+Author-Workplace-Name: ESSEC Business School
+Author-Name: Antoine Bozio
+Author-Email: 
+Author-Workplace-Name: Paris School of Economics (PSE), EHESS, IPP
+Author-Name: Arthur Guillouzouic
+Author-Email: 
+Author-Workplace-Name: AMSE–CNRS and IPP–PSE
+Author-Name: Clément Malgouyres
+Author-Email: 
+Author-Workplace-Name: CREST–CNRS and IPP–PSE
+Title: Do Billionaires Pay Taxes?
+Abstract: We link French households’ tax records to the corporations they control, and build a payout-policy–neutral income measure, with corresponding tax burdens including those of "billionaires": the top 0.0002%. Def ined as such, income is more concentrated than taxable income, it better predicts rich-list membership, and persists more among billionaires. Personal taxes remain progressive until the top 0.1%, but eventually decline to 2% of income. Corporate taxes are an imperfect progressive backstop, as total tax rates fall from 45% at the 0.1% threshold to 25% for billionaires. Among these, the tax burden is global and tax-efficient pyramidal control over businesses ubiquitous.
+Classification-JEL: E62, H25
+Keywords: Income distribution, Tax progressivity, Business Income, Corporate tax
+Length: 54 pages
+Creation-Date: 2025-09-15
+Number: 2025-11
+File-URL: https://crest.science/RePEc/wpstorage/2025-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 971711 octets bytes
+Handle: RePEc:crs:wpaper:2025-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Matteo Mogliani
+Author-Email: matteo.mogliani@banque-france.fr
+Author-Workplace-Name: Banque de France - International Macroeconomics Division
+Author-Name: Anna Simoni
+Author-Email: anna.simoni@polytechnique.edu
+Author-Workplace-Name: CREST, CNRS, Ecole Polytechnique, ENSAE
+Title: Bayesian Bi-level Sparse Group Regressions for Macroeconomic Density Forecasting
+Abstract: We construct optimal macroeconomic density forecasts in a high-dimensional setting where the underlying model exhibits a known group structure. Our approach is designed for a general model which encompasses forecasting models featuring either many covariates, or unknown nonlinearities, or series sampled at different frequencies. By relying on the novel concept of bi-level sparsity in time-series econometrics, our density forecasts are based on a prior that induces sparsity both at the group level and within groups. We demonstrate the consistency of both the predictive density and the posterior distribution of the model parameter. For the posterior distribution, we show that it contracts at the minimax-optimal rate and, asymptotically, puts mass on a set that includes the support of the model. While predictors in the same group are usually characterized by strong covariation and common characteristics and patterns, our theory allows for correlation even between groups. Finite sample performance is illustrated through Monte Carlo experiments and a real-data nowcasting exercise of the US GDP growth rate.
+Classification-JEL: 
+Keywords: Density forecasts, Data-rich environment, nonlinearities, posterior predictive distribution, Posterior contraction, Spike-and-slab prior
+Length: 37 pages
+Creation-Date: 2025-05-14
+Number: 2025-12
+File-URL: https://crest.science/RePEc/wpstorage/2025-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2735810 octets bytes
+Handle: RePEc:crs:wpaper:2025-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marion Brouard
+Author-Email: marion.brouard@ensae.fr
+Author-Workplace-Name: CREST, Ecole polytechnique, Institut Polytechnique de Paris
+Author-Name: Léa Dubreuil
+Author-Email: lea.dubreuil@ensae.fr
+Author-Workplace-Name: CREST, Ecole polytechnique, Institut Polytechnique de Paris, Paris School of Economics Labor Chair
+Title: Unconstrained Choices? Understanding the Post-Birth Decline in Working Hours of Highly Educated Mothers
+Abstract: This paper investigates the respective roles of labor market constraints, childcare constraints, and maternal preferences in driving both the post-childbirth drop in mothers’ working hours and their limited responsiveness to family policies. We develop a labor supply model that incorporates preferences for maternal care and conduct a survey of 1,400 highly educated women. We find that a substantial share of the post-birth decline in hours worked reflects unconstrained choices, suggesting that the reduction in hours for this group is unlikely to be dropped by policies that solely target constraints. We show that while both labor market and childcare constraints shape mothers’ working hours, their effects are heterogeneous and, on average, offsetting, as constraints lead some women to work less than they would like, but others to work more. Consistent with the literature, we find that childcare subsidies have no net effect on hours worked, as heterogeneous constraint effects lead to varied positive and negative responses to the policy, which cancel each other out. Yet, these policies do effectively relax childcare constraints, thereby aligning actual drop in labor supply more closely with mothers’ preferences. Finally, we examine the role of social norms and beliefs and find that perceived returns to maternal care on child well-being significantly influence mothers’ preferences to stay at home.
+Classification-JEL: 
+Keywords: 
+Length: 56 pages
+Creation-Date: 2025-09-15
+Number: 2025-13
+File-URL: https://crest.science/RePEc/wpstorage/2025-13.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1726941 octets bytes
+Handle: RePEc:crs:wpaper:2025-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pauline Rossi
+Author-Email: pauline.rossi@ensae.fr
+Author-Workplace-Name: CREST, Ecole Polytechnique, France
+Author-Name: Yun Xiao
+Author-Email: yun.xiao@economics.gu.se
+Author-Workplace-Name: University of Gothenburg, Sweden
+Title: Left over or opting out? Squeeze, mismatch and surplus in Chinese marriage markets
+Abstract: Marriage is declining in China. Among singles, the probability of marrying in 2019 was half that of marrying in 1999. We estimate a Choo and Siow model using census data to quantify the relative roles of changes in population structure and changes in marital surplus, i.e., the value of marriage. We find that the increase in the supply of educated people explains half of the decline, partly due to a mismatch between highly-educated women and less-educated men. The deterioration of female-to-male ratio, known as marriage squeeze, explains an additional 13% for men. The decrease in surplus accounts for the remainder.
+Classification-JEL: 
+Keywords: Marriage markets, Sex ratio, Education, China
+Length: 42 pages
+Creation-Date: 2025-05-26
+Number: 2025-14
+File-URL: https://crest.science/RePEc/wpstorage/2025-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1734396 octets bytes
+Handle: RePEc:crs:wpaper:2025-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Matéo Moglia
+Author-Email: mateo.moglia@gmail.com
+Author-Workplace-Name: CREST, Ecole Polytechnique, Institut Polytechnique
+Title: The Spatial Impacts of Population Ageing
+Abstract: Rich countries are ageing and will all soon lose population. This paper examines the impact of this major demographic shift on welfare and inequality by taking into account its wide spatial heterogeneity. Using administrative data on population, housing markets, and local public finance in France, I reveal a new trade-off related to population ageing: an increase in housing costs and in local tax revenues. I build and calibrate a quantitative spatial model in which households differ in terms of skill, age, and family size. I then use this model to run counterfactual experiments based on demographic forecasts. The results show small positive impacts on welfare albeit with an increase in spatial inequalities.
+Classification-JEL: J11, J14, R13, R23
+Keywords: Population ageing, Quantitative spatial model, Household sorting, Welfare
+Length: 72 pages
+Creation-Date: 2025-11-15
+Number: 2025-15
+File-URL: https://crest.science/RePEc/wpstorage/2025-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3902634 octets bytes
+Handle: RePEc:crs:wpaper:2025-15
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Marie-Laure Allain
+Author-Email: allain@ensae.fr
+Author-Workplace-Name: CREST, CNRS, Institut Polytechnique de Paris, France
+Author-Name: Marc Bourreau
+Author-Email: marc.bourreau@telecom-paris.fr
+Author-Workplace-Name: Telecom Paris, Institut Polytechnique de Paris, CREST, and CESifo, France
+Author-Name: Pierre-Francois Darlas
+Author-Email: darlas.p.francois@outlook.com
+Author-Workplace-Name: Telecom Paris, Institut Polytechnique de Paris, CREST, France
+Title: Digital Business Models and Quality Investment
+Abstract: In this paper, we study the competition between two horizontally di erentiated digital platforms. Each platform can adopt either a user-funded or an ad-funded business model. The platforms also invest in service quality to attract users. We nd that which business model is more conducive to quality investment depends on the relative value of the platforms services to the marginal multi-homing user compared to the value of the marginal user to advertisers. From a consumer welfare perspective, in equilibrium, platforms tend to adopt the user-funded business model too often and insu ciently di erentiate their business models. Our results also show that regulatory interventions in digital markets aiming at mitigating market power of ad-tech rms or improving privacy protection can induce shifts in business models, with potentially ambiguous e ects on consumer welfare.
+Classification-JEL: L13, L41, L42.
+Keywords: Platform, two-sided markets, business model, quality investment.
+Length: 48 pages
+Creation-Date: 2025-12-01
+Number: 2025-16
+File-URL: https://crest.science/RePEc/wpstorage/2025-16.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1953047 octets bytes
+Handle: RePEc:crs:wpaper:2025-16
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Laurence Bloch
+Author-Email: laurence.bloch@ensae.fr
+Author-Workplace-Name: CREST-ENSAE affiliate, Paris
+Author-Name: Dominique Bureau
+Author-Email: dominique.bureau@sgp.fr.
+Author-Workplace-Name: Corresponding member of the Economic Analysis Council, Paris
+Title: Expanded National Accounts for the Environment
+Abstract: We develop a framework to consistently integrate environment into the national accounts system: on the one hand, environmental assets into the asset accounts, and, on the other hand, the ecosystem services they provide, as well as the degradation or improvement of these assets linked to human activities, into the f low accounts. Based on the methodology proposed by Muller et al. (2011), we use the Pigouvian valuation of externalities: the cost (benefit) of the present and future damages (services) they generate. We specify the building of supply and use balances for these new services and the various adjustments to the different current and asset accounts. We derive adjusted synthetic indicators of economic activity and income, as well as saving, investment, and wealth. Generalized to take into account the rest of the world, this framework integrates cross-border pollution and global public goods such as climate.
+Classification-JEL: D62, E01, H23, H40, I31, I51
+Keywords: national accounts, environmental damages, externalities, global public goods, adjusted aggregates
+Length: 35 pages
+Creation-Date: 2025-12-01
+Number: 2025-17
+File-URL: https://crest.science/RePEc/wpstorage/2025-17.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 979528 octets bytes
+Handle: RePEc:crs:wpaper:2025-17

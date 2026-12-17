@@ -1,0 +1,129 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Constantinos Goutis
+Author-Name: Christian P. Robert
+Title: Choice Among Hypotheses Using Estimation Criteria
+Handle: RePEc:adr:anecst:y:1997:i:46:p:1-22
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 1-22
+File-URL: http://www.jstor.org/stable/20076066
+File-Format: text/html
+Abstract: A rule for choosing among nested models is presented, taking into account that the usual model selection procedure is a sequence of tests, followed by estimation of the parameters that remain in the model. We take a decision theoretical approach and formulate the loss functions and the rules from a Bayesian point of view. The rule resembles a Neyman-Pearson type test but it takes into consideration the estimation loss across different candidate models and reports an estimate together with an associated loss, taking into account the uncertainty in the selection. The method is compared with other existing procedures and illustrated by examples.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Rachid Boumahdi
+Author-Name: Alban Thomas
+Title: Estimation des modèles de données de panel avec régresseurs temporels
+Handle: RePEc:adr:anecst:y:1997:i:46:p:23-48
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 23-48
+File-URL: http://www.jstor.org/stable/20076067
+File-Format: text/html
+Abstract: This paper presents a model for panel data, where regressors may vary across time, across individuals, or both. Some of the regressors are assumed to be endogenous. The objective is here to extend estimation methods for models with a single random effect to the two-effects case. The properties of the IV estimators proposed are investigated using a Monte-Carlo simulation procedure.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Patrice Bertail
+Author-Name: Pierre Combris
+Title: Bootstrap généralisé d'un sondage
+Handle: RePEc:adr:anecst:y:1997:i:46:p:49-83
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 49-83
+File-URL: http://www.jstor.org/stable/20076068
+File-Format: text/html
+Abstract: The generalized bootstrap, introduced by Lo [1991] and further by Mason and Newton [1992] is applied to survey sampling. The idea is to choose adequate random weights (or resampling plans) so as to imitate the initial fluctuations of the probability sampling, maybe taking into account the priorities of the survey statistician, to obtain an estimator of the distribution of the statistics. The method is applied to the construction of confidence intervals for means, ratios and fractiles of food consumption data from the household panel surveys of Secodip.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hubert De La Bruslerie
+Author-Name: Jean Mathis
+Title: Analyse de la relation entre primes de terme et prime de change dans un cadre d'équilibre international
+Handle: RePEc:adr:anecst:y:1997:i:46:p:85-113
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 85-113
+File-URL: http://www.jstor.org/stable/20076069
+File-Format: text/html
+Abstract: The idea of this article is to take in account both the existence of a domestic interest rate risk and an exchange rate risk. In an international context, we can show that the exchange rates premium is linked in a triangular relation with the two domestic term premiums. This equilibrium relation is successfully tested and includes the perfect substitution hypothesis as a special case.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Hubert De La Bruslerie
+Author-Name: Jean Mathis
+Title: L'intégration partielle des marchés financiers internationaux: modélisation et test empirique
+Handle: RePEc:adr:anecst:y:1997:i:46:p:115-139
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 115-139
+File-URL: http://www.jstor.org/stable/20076070
+File-Format: text/html
+Abstract: This article explores one type of financial market segmentation on the basis of the coexistence of two categories of investors, those who have unrestrained access to international markets and those who are limited to their national market alone one account of constraints principally related to obtaining information. We show that there is thus no incoherence between the lack of international diversification on the part of the agents and the acceptance of the international CAPM on the basis of evaluation relations.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marga Peeters
+Title: A Comparison of a Production Smoothing Model and a Dynamic Factor Demand Model with Inventories
+Handle: RePEc:adr:anecst:y:1997:i:46:p:141-160
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 141-160
+File-URL: http://www.jstor.org/stable/20076071
+File-Format: text/html
+Abstract: In literature two types of models exist that aim at describing the production decision(s) of entrepreneurs, taking account of production costs and costs incurred by the existence of inventory stocks of final goods. One type is called the production smoothing models and the other type the factor demand models that include inventories. In this paper both types are discussed, compared with each other and estimated. The main results are that the factor demand model is preferred to the production smoothing model since (i) costs are more "structurally" specified by which more efficient parameter estimates are obtained and (ii) arbitrary normalisation rules are not needed. GMM estimation results obtained with data from French industrial sectors also corroborate the preference of the factor demand model.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Fabien Postel-Vinay
+Author-Name: André Zylberberg
+Title: Insiders et persistance : un réexamen dans un modèle de concurrence monopolistique
+Handle: RePEc:adr:anecst:y:1997:i:46:p:161-181
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 161-181
+File-URL: http://www.jstor.org/stable/20076072
+File-Format: text/html
+Abstract: This article analyzes the effects of different types of transitory shocks on employment, and in particular their persistence. The basic model is of the standard monopolistic competition type, and the wage is determined through collective bargaining between firms and insiders. It appears that the results depend on the type of shock: while the typical finding of agregate employment following a random walk with drift holds when the economy experiences a nominal agregate shock, we show that it behaves in a deterministic way in front of heterogeneous local disturbances. This makes us able to discuss the usual conclusions of the insider-outsider theory.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Marc Bonnisseau
+Author-Name: Janoua Chabchoub
+Title: Une approche générale de l'externalité dans un réseau de communication
+Handle: RePEc:adr:anecst:y:1997:i:46:p:183-202
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 183-202
+File-URL: http://www.jstor.org/stable/20076073
+File-Format: text/html
+Abstract: The existence of a communication network induces an externality among the agents of an economy. In this paper, we study the network externality whithin a new framework which extends models used in the literature. It allows to take into account many features of the interest of the consumers in the network and not only the network size as it was done in previous works. We define the global access demand to the network by using the household disposal to be connected to the network and the maximal surplus provided by the network to the agents. A network state of equilibrium is defined as a fixed-point of the mapping which associates to a network the global access demand. After having shown that the empty state is an equilibrium, we give a necessary and sufficient condition for the existence of a non-empty equilibrium state. We then study the dynamic around an equilibrium state and we give a sufficient condition for local stability.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Thierry Penard
+Title: Choix de capacités et comportements stratégiques
+Handle: RePEc:adr:anecst:y:1997:i:46:p:203-224
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 203-224
+File-URL: http://www.jstor.org/stable/20076074
+File-Format: text/html
+Abstract: This paper tries to give a theoretical foundation to the idea that symmetric markets are more collusive than asymmetric markets. To prove this idea, we use a non cooperative repeated game in which firms choose their capacities in a first stage and then compete infinitely in price in a second stage. We characterise the optimal choices of capacities at the equilibrium. We conclude on the antitrust policy lessons of these results.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Philippe Benilan
+Author-Name: Michel Mougeot
+Author-Name: Florence Naegelen
+Title: Enchères asymétriques: contribution à la détermination numérique des stratégies d'équilibre bayésien
+Handle: RePEc:adr:anecst:y:1997:i:46:p:225-251
+Journal: Annals Of Economics and Statistics
+Year: 1997
+Issue: 46
+Pages: 225-251
+File-URL: http://www.jstor.org/stable/20076075
+File-Format: text/html
+Abstract: In this paper, we drop the symmetry assumption in a model of first price procurement auction. We consider the case of two groups of bidders whose costs are drawn from two different uniform distributions. Conditions of existence of a common minimum bid are exhibited and bayesian equilibrium strategies of firms in both groups are computed. We show that these strategies can be written as the symmetric equilibrium strategies more or less a mark-up resulting from the asymmetry.
+

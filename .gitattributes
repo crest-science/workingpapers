@@ -1,0 +1,3 @@
+# ReDIF files mix encodings (Windows-1252, UTF-8 with BOM) and line endings: never convert them.
+*.rdf -text
+*.redif -text

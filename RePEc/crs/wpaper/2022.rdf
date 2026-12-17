@@ -1,0 +1,478 @@
+﻿Template-Type: ReDIF-Paper 1.0
+Author-Name: Jonathan Eaton
+Author-Email: jxe22@psu.edu
+Author-Workplace-Name: Pennsylvania State University
+Author-Name: Samuel Kortum
+Author-Email: samuel.kortum@yale.edu
+Author-Workplace-Name: Yale University
+Author-Name: Francis Kramarz
+Author-Email: kramarz@ensae.fr
+Author-Workplace-Name: CREST(ENSAE), Institut Polytechnique de Paris
+Title: Firm-to-Firm Trade: Imports, Exports, and the Labor Market
+Abstract: Customs data reveal heterogeneity and granularity of relationships among buyers and sellers. A key insight is how more exports to a destination break down into more firms selling there and more buyers per exporter. We develop a quantitative general equilibrium model of firm-to-firm matching that builds on this insight to separate the roles of iceberg costs and matching frictions in gravity. In the cross section, we find matching frictions as important as iceberg costs in impeding trade, and more sensitive to distance. Because domestic and imported intermediates compete directly with labor in performing production tasks, our model also fits the heterogeneity of labor shares across French producers. Applying the framework to the 2004 expansion of the European Union, reduced iceberg costs and reduced matching frictions contributed equally to the increase in French exports to the new members. While workers benefited overall, those competing most directly with imports gained less, even losing in some countries entering the EU.
+Classification-JEL:
+Keywords: 
+Length: 67 pages
+Creation-Date: 2022-01-16
+Number: 2022-01
+File-URL: https://crest.science/RePEc/wpstorage/2022-01.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2007742 bytes
+Handle: RePEc:crs:wpaper:2022-01
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-Institut Polytechnique Paris
+Author-Name: Pierre Lamarche
+Author-Email: pierre.lamarche@insee.fr
+Author-Workplace-Name: CREST-INSEE
+Author-Name: Fredérique Savignac
+Author-Email: frederique.savignac@banque-france.fr
+Author-Workplace-Name: Banque de France
+Title: Wealth Heterogeneity and the Marginal Propensity to Consume out of Wealth
+Abstract: We provide detailed estimates of how the marginal propensity to consume out of wealth (MPC) varies along the distribution of household wealth and by asset composition, and analyse the sources of MPC heterogeneity across euro area countries. To do this, we i) build a household-level panel dataset combining wealth and consumption surveys for five European countries, and ii) use instrumented household-level panel regressions. First, we find heterogeneity across the wealth distribution with lower MPCs for high-wealth households. Second, we account for asset composition and show the significant role of housing wealth in all countries. We show that our results are indicative of a collateral channel. Third, cross-country differences in MPCs are mostly explained by country-specific institutional and socio-economic characteristics in Germany (compared to Spain) and by differences in consumption behaviours for Belgium, Cyprus and Italy. We show that MPC heterogeneity is related to homeownership rates, mortgage markets, demographics, and wealth inequality. Finally, we investigate to what extent heterogeneous MPC and wealth inequality affect consumption inequality.
+Classification-JEL: D12, E21, C21
+Keywords: consumption, marginal propensity to consume out of wealth, collateral channel, household surveys
+Length: 89 pages
+Creation-Date: 2024-08-15
+Number: 2022-02
+File-URL: https://crest.science/RePEc/wpstorage/2022-02.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1288252 bytes
+Handle: RePEc:crs:wpaper:2022-02
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Baye Matar Kandji
+Author-Email: bayematar.kandji@ensae.fr
+Author-Workplace-Name: 1CREST, ENSAE, Institut Polytechnique de Paris
+Title: Iterated Function Systems driven by non independent sequences: structure and inference
+Abstract: The paper investigates the existence of a strictly stationary solution to an Iterated Function System (IFS) driven by a stationary and ergodic sequence. When the driving sequence is not independent, the strictly stationary solution may admit no moment but we show an exponen- tial control of the trajectories. We exploit these results to prove, under mild conditions, the consistency of the quasi-maximum likelihood es- timator of GARCH models with non independent innovations.
+Classification-JEL: 
+Keywords: Stochastic Recurrence Equation, Semi-strong GARCH, Quasi Maximum Likelihood, inference without moments
+Length: 19 pages
+Creation-Date: 2022-01-26
+Number: 2022-03
+File-URL: https://crest.science/RePEc/wpstorage/2022-03.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 741243 bytes
+Handle: RePEc:crs:wpaper:2022-03
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jose De Sousa
+Author-Email: jose.de-sousa@universite-paris-saclay.fr
+Author-Workplace-Name: U. Paris-Saclay, RITM and Sciences Po, Liepp
+Author-Name: Benoit Schmutz
+Author-Email: benoit.schmutz@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique and CREST
+Title: Peer Competition: Evidence from 5- to 95-Year-olds
+Abstract: Good peers may help you learn, but they may also steal your spotlight. We use the panel of chess players in the French club championship to document this trade-off. With an instrumental variable strategy based on club closures, we show that better clubmates help players improve, but only when they do not monopolize the (good) opportunities to play. For players at the bottom of the club distribution, positive externalities are offset by competition. Junior players, who enjoy a steep learning curve, suffer more from peer competition in the short-run, but they may also reap higher benefits in the long-run.
+Classification-JEL: J24, R23
+Keywords: Peer effects, Competition, Participation
+Length: 65 pages
+Creation-Date: 2022-02-16
+Number: 2022-04
+File-URL: https://crest.science/RePEc/wpstorage/2022-04.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 848895 bytes
+Handle: RePEc:crs:wpaper:2022-04
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Carole Brunet
+Author-Email: Department of Economics, Université Paris 8, France
+Author-Workplace-Name: carole.brunet@univ-paris8.fr
+Author-Name: Thierry Kamionka
+Author-Email: CNRS and CREST, Paris, France
+Author-Workplace-Name: kamionka@ensae.fr
+Author-Name: Guy Lacroix
+Author-Email: Department of Economics, Université Laval, Canada
+Author-Workplace-Name: guy.lacroix@ecn.ulaval.ca
+Title: Home Ownership, Labour Market Transitions and Earnings
+Abstract: The paper investigates the links between home ownership, employment and earnings. The motivation stems from the lack of consensus in the literature linking these outcomes. Our analysis is cast within a dynamic setting and the endogeneity of each outcome is assessed through the estimation of a flexible panel multivariate model with random effects. The data we use are drawn from the French sample of the EU Survey on Income and Living Conditions for the years 2004–2013. Our results show that while homeowners have longer employment and unemployment spells, they must contend with lower earnings than tenants upon reemployment. Importantly, our results highlight the importance of distinguishing between outright and indebted home owners. Indeed, the latter are found to behave more or less like tenants on the labour market. At the aggregate level, thus, the positive relationship between home ownership and unemployment rate, known as Oswald’s conjecture, might thus depend on the share of leveraged homeowners in the population.
+Classification-JEL: J21, J64, J31, C33, C35
+Keywords: Home Ownership, Unemployment, Earnings, Heterogeneity, Simulation base destimation, Paneldata
+Length: 36 pages
+Creation-Date: 2022-03-14
+Number: 2022-05
+File-URL: https://crest.science/RePEc/wpstorage/2022-05.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 644169 bytes
+Handle: RePEc:crs:wpaper:2022-05
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Francq
+Author-Email: christian.francq@univlille3.fr
+Author-Workplace-Name: CREST and University of Lille, France
+Author-Name: Jean-Michel Zakoïan
+Author-Email: zakoian@ensae.fr
+Author-Workplace-Name: University of Lille and CREST, France
+Title: Local Asymptotic Normality of General Conditionally Heteroskedastic and Score-Driven Time-Series Models
+Abstract: The paper establishes the Local Asymptotic Normality (LAN) property for general conditionally heteroskedastic time series models of multiplicative form, ϵt = σt(θ0)ηt, where the volatility σt(θ0) is a parametric function of {ϵs, s<t}, and (ηt) is a sequence of i.i.d. random variables with common density fθ0 . In contrast with earlier results, the  nite dimensional parameter θ0 enters in both the volatility and the density specifications. To deal with non-differentiable functions, we introduce a conditional notion of the familiar quadratic mean differentiability condition which takes into account parameter variation in both the volatility and the errors density. Our results are illustrated on two particular models: the APARCH with Asymmetric Student-t distribution, and the Beta-t-GARCH model, and are extended to handle a conditional mean.
+Classification-JEL:
+Keywords: APARCH, Asymmetric Student-t distribution, Beta-t-GARCH, Conditional heteroskedasticity, LAN in time series, Quadratic mean differentiability
+Length: 32 pages
+Creation-Date: 2022-03-14
+Number: 2022-06
+File-URL: https://crest.science/RePEc/wpstorage/2022-06.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 796126 bytes
+Handle: RePEc:crs:wpaper:2022-06
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Martin Mugnier
+Author-Email: martin.mugnier@ensae.fr
+Author-Workplace-Name: Department of Economics, CREST, ENSAE, Institut Polytechnique de Paris, France
+Title: Make the Difference! computationally Trivial Estimators for Grouped Fixed Effects Models
+Abstract: Novel estimators are proposed for linear grouped fixed effects models. Rather than predicting a single grouping of units, they deliver a collection of groupings with the same flavor as the so-called LASSO regularization path. Mild conditions are found that ensure their asymptotic guarantees are the same as the so-called grouped fixed effects and post-spectral estimators (Bonhomme and Manresa, 2015; Chetverikov and Manresa, 2021). In contrast, the new estimators are computationally straigthforward and do not require prior knowledge of the number of groups. Monte Carlo simulations suggest good finite sample performance. Applying the approach to real data provides new insights on the potential network structure of the unobserved heterogeneity.
+Classification-JEL: C14, C23, C25
+Keywords: panel data, grouped fixed effects, time-varying unobserved heterogeneity, k-means clustering
+Length: 48 pages
+Creation-Date: 2022-03-14
+Number: 2022-07
+File-URL: https://crest.science/RePEc/wpstorage/2022-07.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1409414 bytes
+Handle: RePEc:crs:wpaper:2022-07
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christophe Bellégo
+Author-Email: christophe.bellego@ensae.fr
+Author-Workplace-Name: CREST (UMR 9194), ENSAE, Institut Polytechnique de Paris
+Author-Name: David Benatia
+Author-Email: david.benatia@hec.ca
+Author-Workplace-Name: HEC Montréal, Département d'Economie Appliquée
+Author-Name: Louis-Daniel Pape
+Author-Email: louis.pape@ensae.fr
+Author-Workplace-Name: CREST (UMR 9194), ENSAE, Institut Polytechnique de Paris
+Title: Dealing with Logs and Zeros in Regression Models
+Abstract: Log-linear models are prevalent in empirical research. Yet, how to handle zeros in the dependent variable remains an unsettled issue. This article clarifies it and addresses the “log of zero” by developing a new family of estimators called iterated Ordinary Least Squares (iOLS). This family nests standard approaches such as log-linear and Poisson regressions, offers several computational advantages, and corresponds to the correct way to perform the popular log(Y + 1) transformation. We extend it to the endogenous regressor setting (i2SLS) and overcome other common issues with Poisson models, such as controlling for many fixed-effects. We also develop specification tests to help researchers select between alternative estimators. Finally, our methods are illustrated through numerical simulations and replications of landmark publications.
+Classification-JEL: C26, C52, C55
+Keywords: Contraction mapping, Elasticity, Gravity model, Iterative estimator, Log-linear, Selection bias
+Length: 73 pages
+Creation-Date: 2022-03-22
+Number: 2022-08
+File-URL: https://crest.science/RePEc/wpstorage/2022-08.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1338724 bytes
+Handle: RePEc:crs:wpaper:2022-08
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Francq
+Author-Email: christian.francq@univ-lille3.fr
+Author-Workplace-Name: CREST-ENSAE and University of Lille
+Author-Name: Baye Matar Kandji
+Author-Email: bayematar.kandji@ensae.fr
+Author-Workplace-Name: CREST-ENSAE
+Author-Name: Jean-Michel Zakoian
+Author-Email: zakoian@ensae.fr
+Author-Workplace-Name: University of Lille and CREST-ENSAE
+Title: Inference on Multiplicative Component GARCH without any Small-Order Moment
+Abstract: In multiplicative component GARCH models, the volatility is decomposed into the product of two factors which often received interpretations in terms of "short run" (high frequency) and "long run" (low frequency) components. While two-component volatility models are widely used in applied works, some of their theoretical properties remain unexplored. We show that the strictly stationary solutions of such models do not admit any small-order  nite moment, contrary to classical GARCH. It is shown that the strong consistency and the asymptotic normality of the Quasi-Maximum Likelihood estimator hold despite the absence of moments. Tests for the presence of a long-run volatility relying on the asymptotic theory and a bootstrap procedure are proposed. Our results are illustrated via Monte Carlo experiments and real  nancial data.
+Classification-JEL: C12, C13, C22 and C58
+Keywords: GARCH-MIDAS, Moments existence, QMLE, Residual Bootstrap, Tests on boundary parameters.
+Length: 37 pages
+Creation-Date: 2022-03-18
+Number: 2022-09
+File-URL: https://crest.science/RePEc/wpstorage/2022-09.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1371882 bytes
+Handle: RePEc:crs:wpaper:2022-09
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre C. Boyer
+Author-Email: pierre.boyer@polytechnique.edu
+Author-Workplace-Name: CREST, École polytechnique, Palaiseau, France
+Author-Name: Thibault Ingrand
+Author-Email: thibault.ingrand@polytechnique.edu
+Author-Workplace-Name: CREST, École polytechnique, Palaiseau, France
+Author-Name: Christophe Strassel
+Author-Email: christophe.strassel@ccomptes.fr
+Author-Workplace-Name: Cour des comptes, Paris, France
+Title: Les déterminants du consentement à l’impôt en France : Analyse de l’enquête du Conseil des prélèvements obligatoires 2021
+Abstract: Cet article présente les résultats d’une enquête menée en septembre 2021 auprès d’un échantillon représentatif de Français sur le consentement à l’impôt. Plusieurs mesures du consentement sont définies et mises en regard avec les caractéristiques socio-économiques, le niveau de connaissance du système fiscal, la confiance accordée dans les institutions, la satisfaction quant à l’utilisation de l’argent public et l’imposition du patrimoine, et la perception de la justice du système actuel par les enquêtés. Après une présentation descriptive des réponses, une analyse économétrique révèle que les déterminants socio-économiques du consentement varient d’une mesure à l’autre, mais que les autres déterminants sont communs en signe et en amplitude. La connaissance, la confiance, et la perception d’une bonne utilisation de l’argent public sont fortement corrélées au consentement à l’impôt. La question de la justice fiscale joue aussi un rôle important puisque la perception d’une « juste » redistribution et d’une « juste » contribution des différents niveaux de revenus est positivement corrélée au consentement. A l’inverse, l’impression que certains groupes sont trop mis à contribution et d’autres pas assez est négativement corrélée au consentement à l’impôt.
+Classification-JEL: C83, H20, H50.
+Keywords: : Impôt, consentement, fiscalité, bien public, confiance, inégalité, administration fiscale.
+Length: 96 pages
+Creation-Date: 2022-04-22
+Number: 2022-10
+File-URL: https://crest.science/RePEc/wpstorage/2022-10.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1195298 bytes
+Handle: RePEc:crs:wpaper:2022-10
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Loïc Cantin
+Author-Email: loic.cantin@polytechnique.edu
+Author-Workplace-Name: CREST, 5 Avenue Henri Le Chatelier, 91120 Palaiseau, France
+Author-Name: Christian Francq
+Author-Email: christian.francq@ensae.fr
+Author-Workplace-Name: CREST, 5 Avenue Henri Le Chatelier, 91120 Palaiseau, France
+Author-Name: Jean-Michel Zakoïan
+Author-Email: zakoian@ensae.fr
+Author-Workplace-Name: CREST, 5 Avenue Henri Le Chatelier, 91120 Palaiseau, France
+Title: Estimating dynamic systemic risk measures
+Abstract: We propose a two-step semi-parametric estimation approach for dynamic Conditional VaR (CoVaR), from which other important systemic risk measures such as the Delta-CoVaR can be derived. The CoVaR allows to define reserves for a given financial entity, in order to limit exceeding losses when a system is in distress. We assume that all financial returns in the system follow semi-parametric GARCH-type models. Our estimation method relies on the fact that the dynamic CoVaR is the product of the volatility of the financial entity’s return and a conditional quantile term involving the innovations of the different returns. We show that the latter quantity can be easily estimated from residuals of the GARCH-type models estimated by Quasi-Maximum Likelihood (QML). The study of the asymptotic behaviour of the corresponding estimator and the derivation of asymptotic confidence intervals for the dymanic CoVaR are the main purposes of the paper. Our theoretical results are illustrated via Monte-Carlo experiments and real financial time series.
+Classification-JEL:
+Keywords: conditional CoVaR and Delta-CoVaR, empirical distribution of bivariate residuals, model-free estimation risk, multivariate risks.
+Length: 47 pages
+Creation-Date: 2022-01-24
+Number: 2022-11
+File-URL: https://crest.science/RePEc/wpstorage/2022-11.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1182808 bytes
+Handle: RePEc:crs:wpaper:2022-11
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Belzil
+Author-Email: christian.belzil@ensae.fr
+Author-Workplace-Name: CREST, Paris Polytechnic Institute and IZA and CIRANO
+Author-Name: Jörgen Hansen
+Author-Email: 
+Author-Workplace-Name: Concordia University, CIREQ and IZA
+Author-Name: Xingfei Liu
+Author-Email: 
+Author-Workplace-Name: University of Alberta
+Title: The Evolution of Inequality in Education Trajectories and Graduation Outcomes in the US
+Abstract: We model the joint distribution of (i) individual education trajectories, defined by the allocation of time (semesters) between various combinations of school enrollment with different labor supply modalities and periods of school interruption devoted either to employment or home production and (ii) actual graduation outcomes using two cohorts of the National Longitudinal Survey of Youths which we follow from 16 to 28. We discuss the evolution of family income and ability effects where the latter are decomposed into an academic (cognitive) and a practical (technical-mechanical) latent ability factor component correlated with family income and background variables. We find that the individual cognitive-technical ability differential prevailing at 16 was increasing with income in the early 80's but much less so in the early 2000's. We find no evidence of any income-based "trajectory inequality" in either cohort, after conditioning on abilities. Among all graduation and enrollment outcomes, college graduation is the only for which the effect of income has increased between the 1980's and the early 2000's but it reached a level no more important than the high school graduation income effect. In both cohorts, cognitive and technical abilities were the dominant factors but they affect most dimensions of individual trajectories and all graduation outcomes in opposite directions. However, the cognitive ability factor lost half of its effect on college graduation while the impact of the technical-mechanical factor has been more stable across cohorts.
+Classification-JEL: I2, J1, J3
+Keywords: Education, Inequality, Family Income, Multi-dimensional Abilities, Labor Supply.
+Length: 79 pages
+Creation-Date: 2022-05-29
+Number: 2022-12
+File-URL: https://crest.science/RePEc/wpstorage/2022-12.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1011712 bytes
+Handle: RePEc:crs:wpaper:2022-12
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Héloise Cloléry
+Author-Email: heloise.clolery@polytechnique.edu
+Author-Workplace-Name: CREST-Ecole polytechnique, IP Paris
+Author-Name: Guillaume Hollard
+Author-Email: guillaume.hollard@polytechnique.edu
+Author-Workplace-Name: CREST-Ecole polytechnique, IP Paris and CNRS
+Author-Name: Fabien Perez
+Author-Email: fabien.perez@ensae.fr
+Author-Workplace-Name: CREST-Ensae, IP Paris
+Author-Name: Inès Picard
+Author-Email: ines.picard@ensae.fr
+Author-Workplace-Name: CREST-Genes, IP Paris
+Title: Should we trust measures of trust?
+Abstract: Trust is an important economic variable that may however be subject to measurement error, leading to econometric issues such as attenuation bias or spurious correlations. We use a test/retest protocol to assess the measurement error in the two main tasks that are used to elicit trust, namely survey questions and experimental games. We find that trust measures based on the trust game entail substantial measurement error (with up to 15% of noise), while there is virtually no noise in stated trust measures. Given the specificity of our subject pool (students in a top Engineering school) and the short period of time between the test and the retest, we consider these percentages of noise as lower bounds. We also provide a sub-group analysis based on measures of cognitive ability and effort. We find substantial heterogeneity across sub-groups in trust-game behavior, but none for the survey questions. We finally discuss which measure of trust should be used, and the estimation strategies that can be applied to limit the effect of measurement error.
+Classification-JEL: C18; C26; C91; D91
+Keywords: Trust; Trust Game; Measurement Error; ORIV.
+Length: 41 pages
+Creation-Date: 2022-07-08
+Number: 2022-13
+File-URL: https://crest.science/RePEc/wpstorage/2022-13.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1449464 bytes
+Handle: RePEc:crs:wpaper:2022-13
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gwen-Jiro Clochard
+Author-Email: gwen-jiro.clochard@polytechnique.edu
+Author-Workplace-Name: CREST, Ecole Polytechnique
+Title: Contact Interventions: A Meta-Analysis
+Abstract: For decades, intergroup contact has been viewed as one of the main tools to reduce prejudice and improve intergroup relations. This paper reviews the experimental literature on the contact hypothesis. Based on an analysis of 62 measures from 37 papers, the conclusions are threefold. First, contact interventions are, on average, effective at reducing prejudice. Second, there exists a very large heterogeneity in the type of interventions labelled as contact. Third, characteristics of the experimental context, rather than the intervention itself, seem to matter for the efficacy of contact. Implications for the future of the contact literature are discussed.
+Classification-JEL: C93, C12, C83
+Keywords: contact hypothesis, meta-analysis, prejudice reduction, field experiments
+Length: 31 pages
+Creation-Date: 2022-07-12
+Number: 2022-14
+File-URL: https://crest.science/RePEc/wpstorage/2022-14.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 857487 bytes
+Handle: RePEc:crs:wpaper:2022-14
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Christian Stoltenberg
+Author-Email: c.a.stoltenberg@uva.nl
+Author-Workplace-Name: MInt, Department of Economics, University of Amsterdam and Tinbergen Institutem, The Netherlands
+Author-Name: Arne Uhlendorf
+Author-Email: arne.uhlendorff@ensae.fr
+Author-Workplace-Name: CREST, CNRS, Palaiseau, France
+Title: Consumption Choices and Earnings Expectations: Empirical Evidence and Structural Estimation
+Abstract: In this paper, we document that households’ consumption expenditures depend on their expected earnings – even after controlling for realized earnings and wealth. To explain this evidence, we develop and structurally estimate a standard-incomplete markets model in which rational households possess private advance information on their future earnings. We find that households are better informed about their future earnings than an econometrician and that individual expectations are more relevant for the consumption choices of households in the left tail of the wealth distribution. Furthermore, households with advance information prefer less progressive earnings taxes.
+Classification-JEL: E21, D31, D84, D52
+Keywords: Private information, household consumption, earnings dynamics, incomplete markets, subjective expectations.
+Length: 59 pages
+Creation-Date: 2022-07-19
+Number: 2022-15
+File-URL: https://crest.science/RePEc/wpstorage/2022-15.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2236416 bytes
+Handle: RePEc:crs:wpaper:2022-15
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Olivier Loisel
+Author-Email: olivier.loisel@ensae.fr
+Author-Workplace-Name: CREST, ENSAE Paris, Institut Polytechnique de Paris
+Title: New Principles For Stabilization Policy
+Abstract: In a broad class of discrete-time rational-expectations models, I consider stabilizationpolicy rules making the policy instrument react with coecient ϕ ∈ R to a (past, current, or expected future) generic variable at time horizon h ∈ Z, possibly among other variables. Using two complex-analysis theorems, I establish some simple, necessary or sucient conditions on ϕ and h for these rules to ensure local-equilibrium determinacy. These conditions lead to new, general principles for stabilization policy. Building on these conditions, I characterize the circumstances under which (a generalized version of) the Taylor principle is necessary or sucient for determinacy. I also provide the rst hard guidelines for nding rules with robust determinacy properties across alternative models.
+Classification-JEL: E32, E52.
+Keywords: Stabilization policy, policy-instrument rule, local-equilibrium determinacy, Taylor principle, backward- and forward-looking policy, Rouché's theorem, Erdös-Turán theorem.
+Length: 73 pages
+Creation-Date: 2022-08-18
+Number: 2022-16
+File-URL: https://crest.science/RePEc/wpstorage/2022-16.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3141030 bytes
+Handle: RePEc:crs:wpaper:2022-16
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pierre C. Boyer
+Author-Email: pierre.boyer@polytechnique.edu
+Author-Workplace-Name: CREST, Ecole Polytechnique, Institut Polytechnique de Paris
+Author-Name: Christoph Esslinger
+Author-Email: 
+Author-Workplace-Name: Managing Director VUI.agency
+Author-Name: Brian Roberson
+Author-Email: brobers@purdue.edu
+Author-Workplace-Name: Purdue University, Department of Economics, Krannert School of Management
+Title: Public debt and the political economy of reforms
+Abstract: How do electoral incentives influence the choice to experiment with a policy that generates uncertain future benefits? To answer this question, we examine a two-period model of redistributive politics with uncertain policy outcomes involving a mixture of private and public benefits. In equilibrium, we find that the intertemporal tradeoff between current policy costs and future benefits creates an incentive for politicians to use public debt to smooth spending across periods. The higher the share of policy that are in the form of a public good, the higher the level of available debtrelated spending on targeted policies that is necessary.
+Classification-JEL: C72; D72; D78; H6.
+Keywords: Political Competition; Public Debt; Reforms; Redistributive Politics; Debt and Spending Limits.
+Length: 71 pages
+Creation-Date: 2022-08-15
+Number: 2022-17
+File-URL: https://crest.science/RePEc/wpstorage/2022-17.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 2559714 bytes
+Handle: RePEc:crs:wpaper:2022-17
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Stéphane Auray
+Author-Email: stephane.auray@ensai.fr
+Author-Workplace-Name: CREST-ENSAI, Bruz, France
+Author-Name: Aurélien Eyquem
+Author-Email: aurelien.eyquem@unil.ch
+Author-Workplace-Name: University of Lausanne, Switzerland
+Author-Name: Bertrand Garbinti
+Author-Email: bertrand.garbinti@ensae.fr
+Author-Workplace-Name: CREST-ENSAE-Institut Polytechnique Paris, France
+Author-Name: Jonathan Goupille-Lebret
+Author-Email: jonathan.goupille-lebret@ens-lyon.fr
+Author-Workplace-Name: Univ Lyon, CNRS Ecully and ENS de Lyon, France
+Title: Markups, Taxes, and Rising Inequality
+Abstract: How to explain rising income and wealth inequality? We build an original heterogeneousagent model with three key features: (i) an explicit link between firm’s market power and top income shares, (ii) a granular representation of the tax and transfer system, and (iii) three assets with endogenous portfolio decisions. Using France as an illustration, we look at how changes in markups, taxes, factor productivity, and asset prices affect inequality dynamics over the 1984-2018 period. Rising markups account for the bulk of rising income inequality. Wealth inequality dynamics result mostly from changes in saving rate inequality but only in response to the exogenous changes in taxation and markups. Our results point to the critical importance of endogenous saving decisions in response to exogenous shocks as a key driver of wealth inequality.
+Classification-JEL: D4, E2, H2, O4, O52.
+Keywords: Heterogeneous Agents, Taxes, Market Power, Income Inequality, Wealth Inequality.
+Length: 63 pages
+Creation-Date: 2022-09-19
+Number: 2022-18
+File-URL: https://crest.science/RePEc/wpstorage/2022-18.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3818200 bytes
+Handle: RePEc:crs:wpaper:2022-18
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Jean-Baptiste Michau
+Author-Email: jean-baptiste.michau@polytechnique.edu
+Author-Workplace-Name: Ecole Polytechnique, France
+Title: The Trilemma for Low Interest Rate Macroeconomics
+Abstract: Three desirable goals of macroeconomic policy are: full employment, low inflation, and a low debt level with no Ponzi scheme. This paper shows that, when the natural real interest rate is persistently depressed, at most two of these three goals can be simultaneously achieved. Depending of the parameters of the economy, each of the three possibilities can be the preferred option, resulting in a non-trivial policy trilemma.
+Classification-JEL: E12, E31, E63, H63.
+Keywords: Liquidity trap, Ponzi scheme, Secular stagnation.
+Length: 41 pages
+Creation-Date: 2022-09-27
+Number: 2022-19
+File-URL: https://crest.science/RePEc/wpstorage/2022-19.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 822849 bytes
+Handle: RePEc:crs:wpaper:2022-19
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Ronald Bachmann
+Author-Email: 
+Author-Workplace-Name: RWI – Leibniz Institute for Economic Research, Heinrich Heine University Duesseldorf and IZA, Institute for the Study of Labor, Bonn
+Author-Name: Gökay Demir
+Author-Email: 
+Author-Workplace-Name: RWI – Leibniz Institute for Economic Research and Heinrich Heine University Duesseldorf
+Author-Name: Colin Green
+Author-Email: 
+Author-Workplace-Name: Norwegian University of Science and Technology (NTNU), Trondheim and IZA, Institute for the Study of Labor, Bonn
+Author-Name: Arne Uhlendorff
+Author-Email: 
+Author-Workplace-Name: CREST CNRS, Institute for Employment Research (IAB), Nuremberg and IZA, Institute for the Study of Labor, Bonn
+Title: The Role of Within-Occupation Task Changes in Wage Development
+Abstract: We examine how changes in task content over time condition occupational wage development. Using survey data from Germany, we document substantial heterogeneity in within-occupational changes in task content. Combining this evidence with administrative data on individual employment outcomes over a 25-year period, we find important heterogeneity in wage penalties amongst initially routine intensive jobs. While occupations that remain (relatively) routine intensive generate substantial wage penalties, occupations with a decreasing routine intensity experience stable or even increasing wages. These findings cannot be explained by composition or cohort effects.
+Classification-JEL: J31, J24, E24.
+Keywords: technological progress, polarization, tasks, routine workers, training.
+Length: 43 pages
+Creation-Date: 2022-10-25
+Number: 2022-20
+File-URL: https://crest.science/RePEc/wpstorage/2022-20.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 1548288 bytes
+Handle: RePEc:crs:wpaper:2022-20
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Thierry Madiès 
+Author-Email: thierry.madies@unifr.ch
+Author-Workplace-Name: Université de Fribourg, Switzerland.
+Author-Name: Ornella Tarola
+Author-Email: ornella.tarola@uniroma1.it
+Author-Workplace-Name: DISSE, Rome, Italy
+Author-Name: Emmanuelle Taugourdeau
+Author-Email: emmanuelle.taugourdeau@ensae.fr
+Author-Workplace-Name: CNRS, CREST, Palaiseau, France
+Title: Do International Environmental Agreements Affect Tax and Environmental Competition among Asymmetric Countries?
+Abstract: Developed and developing countries compete using various instruments including corporate taxes and environmental regulations in order to attract firms. They also commit to international environmental agreements with “common but differentiated responsibilities” (CBDR). We investigate how the principles of CBDR and of “in a position to do so” embedded in global environmental agreements affect optimal corporate taxes and environmental standards. We find that the latter depend only on the mitigation burdens imposed by international agreements. In other words, the burden of competition between countries is carried by corporate taxes, which depend among others on the level of firms’ mobility costs and on production cost differentials. Interestingly, we find that developed countries are not necessarily worse-off in terms of payoffs under CBDR, while emerging countries “in a position to do so” are not necessarily harmed by assuming responsibilities.
+Classification-JEL: H2, R3, R5, Q5.
+Keywords: Tax Competition, Capital Integration, Global Pollution, Environmental agreements.
+Length: 29 pages
+Creation-Date: 2022-11-15
+Number: 2022-21
+File-URL: https://crest.science/RePEc/wpstorage/2022-21.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 3822395 bytes
+Handle: RePEc:crs:wpaper:2022-21
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gregory Corcos
+Author-Email: gregory.corcos@polytechnique.edu
+Author-Workplace-Name: Ecole polytechnique, IP Paris & CREST
+Author-Name: Silviano Esteve-Pérez
+Author-Email: 
+Author-Workplace-Name: Universitat de València and INTECO, Spain
+Author-Name: Salvador Gil-Pareja
+Author-Email: 
+Author-Workplace-Name: Universitat de València and INTECO, Spain
+Author-Name: Yuanzhe Tang
+Author-Email: yuanzhe.tang@ensae.fr
+Author-Workplace-Name: Ecole polytechnique, IP Paris & CREST
+Title: Firm-level export and import survival over the business cycle
+Abstract: This paper examines how the duration of new exporters’ spells depends on business cycle conditions, using micro-level data on all spells initiated by French firms over the period 1998-2015. First, we find that exporters’ and importers’ hazard rates of leaving foreign markets are counter-cyclical. Second, new spells initiated during recessions face a lower hazard of leaving export/import markets (cohort effect), suggesting downturns have long-lasting effects on participation in foreign trade. Third, hazard rates are high at entry but fall sharply with spell age, both for cohorts ’born’ at good and bad times. Fourth, using the Full sample, approximately 2/3 (1/2) of aggregate negative age dependence in exports (imports) is related to ”true” age dependence, and 1/3 (1/2) is related to sorting. Finally, the estimation of a bivariate duration model confirms these patterns and reveals a positive association between the duration of import and export spells. Overall, our results suggest that business cycle conditions affect trade participation both in the short- and long-run, with both ’cleansing’ and ’scarring’ effects of recessions at work.
+Classification-JEL: F14, C41, E32
+Keywords: firm export and import survival; business cycle; inflow heterogeneity
+Length: 51 pages
+Creation-Date: 2022-1-12
+Number: 2022-22
+File-URL: https://crest.science/RePEc/wpstorage/2022-22.pdf
+File-Format: Application/pdf
+File-Function: CREST working paper version
+File-Size: 763087 bytes
+Handle: RePEc:crs:wpaper:2022-22

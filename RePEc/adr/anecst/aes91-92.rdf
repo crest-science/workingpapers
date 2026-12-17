@@ -1,0 +1,243 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Denis Fougère
+Author-Name: Bruno Crépon
+Title: Some Thoughts on "The Principles Underlying Evaluation Estimators with an Application to Matching" by James J. Heckman : Foreword
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:3-8
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 3-8
+File-URL: http://www.jstor.org/stable/27917236
+File-Format: text/html
+Abstract: This special issue of Annales d'Economie et de Statistique contains a selection of original papers that were presented at the ADRES meeting on "Econometric Evaluation of Public Policies: Methods and Applications". This meeting was held in Paris from December 14, 2005, to December 16, 2005. It was devoted to advances in econometric methods applied to the evaluation a public policies, including employment, social, fiscal, educational and environmental policies. The objective was to bring together leading international researchers who contribute actively in the development and the application of these methods.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: James J. Heckman
+Title: The Principles Underlying Evaluation Estimators with an Application to Matching
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:9-73
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 9-73
+File-URL: http://www.jstor.org/stable/27917237
+File-Format: text/html
+Abstract: This paper has two objectives. The first is to review the basic principles underlying the identification of conventional econometric evaluation estimators and their recent extensions. The second is to apply the analysis to make explicit the implicit assumptions used in the method of matching.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jean-Pierre Florens
+Title: Discussion of J. Heckman's Lecture : the Principles Underlying Evaluation Estimators with an Application to Matching
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:75-79
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 75-79
+File-URL: http://www.jstor.org/stable/27917238
+File-Format: text/html
+Abstract: The paper of James Heckman is an extremely interesting survey of a huge literature on evaluation estimators with a special attention to matching estimation. The article essentially concentrates on models with two levels of treatment (1 for treated and 0 for non treated). My discussion will consider a slightly larger case with a possible continuous ordered set of treatment levels.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Michael Lechner
+Title: Some Thoughts on "The Principles Underling Evaluation Estimators with an Application to Matching" by James Heckman
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:81-89
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 81-89
+File-URL: http://www.jstor.org/stable/27917239
+File-Format: text/html
+Abstract: In recent years the rapidly expanding field of "programme evaluation" made substantiel advances in providing and understanding (micro-)econometric methods suitable to uncover ceteris paribus effects with a minimum set of assumptions. The actuel use of these methods in applied studies is booming particularly in labour economics. It is probably a fair guess that the knowledge obtained in this subfield already influences many other branches of econometrics as discovering causal relation is and was one of the key aims of almost all empirical econometric work (see the excellent review by HECKMAN [2000]). Probably, these, powerful econometric methods will "conquer" other fields rather soon, if they have net yet done so.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Charles F. Manski
+Title: Studying Treatment Response to Inform Treatment Choice
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:93-105
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 93-105
+File-URL: http://www.jstor.org/stable/27917240
+File-Format: text/html
+Abstract: An important practical objective of empirical studies of treatment response is to provide decision makers with information useful in choosing treatments. Often the decision maker is a planner who must choose treatments for the members of a heterogeneous population; for example, a physician may choose medical treatments for a population of patients. Studies of treatment response cannot provide all the information that planners would like to have, but researchers can be of service by addressing several questions: How should studies be designed in order to be most informative? How should studies report their findings so as to be most useful in decision making? How should planners utilize the information that studies provide? This paper addresses aspects of these broad questions, focusing on pervasive problems of identification that arise when studying treatment response and making treatment choices
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Sophie Langenskiöld
+Author-Name: Donald B. Rubin
+Title: Outcome-free Design of Observational Studies: Peer Influence on Smoking
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:107-125
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 107-125
+File-URL: http://www.jstor.org/stable/27917241
+File-Format: text/html
+Abstract: For estimating causal effects of treatments, randomized experiments are appropriately considered the gold standard, although they are often infeasible for a variety of reasons. Nevertheless, nonrandomized studies can and should be designed to approximate randomized experiments by using only background information to create subgroups of similar treated and control units, where "similar" here refers to their distributions of background variables. This activity should be conducted without access to any outcome data to assure the objectivity of the design. In many situations, these goals can be accomplished using propensity score methods, as illustrated here in the context of a study on whether nonsmoking Harvard freshmen are influenced by their smoking peers. In that study, propensity score methods were used to create matched groups of treated units (rooming with at least one smoker) and control units (rooming with only non-smokers) who are at least as similar with respect to their distributions of observed background characteristics as if they had been randomized, thereby approximating a randomized experiment with respect to the observed covariates.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Thomas D. Cook
+Author-Name: Vivian C. Wong
+Title: Empirical Tests of the Validity of the Regression Discontinuity Design: Implications for its Theory and its Use in Research Practice
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:127-150
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 127-150
+File-URL: http://www.jstor.org/stable/27917242
+File-Format: text/html
+Abstract: This paper reviews the literature on whether regression-discontinuity studies reproduce the results of randomized experiments conducted on the same topic. After briefly reviewing the regression-discontinuity design and its history, we explicate the general conditions necessary for a strong test of correspondence in results when an experiment is used to validate any non-experimental method. In economics, within-study comparisons of this kind are associated with LaLonde [1986], and we elaborate on how to do such studies better than twenty years ago. We identify three cases where regression discontinuity and experimental results with overlapping samples were explicitly contrasted. By criteria of both effect sizes and statistical significance patterns, we then show that each study produced similar results across the experiment and regression-discontinuity study. This correspondence is what theory predicts. But to achieve it in the complex social settings in which these within-study comparisons were carried out suggests that regression-discontinuity results may be generally robust.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: James J. Heckman
+Author-Name: Sergio Urzua
+Author-Name: Edward Vytlacil
+Title: Instrumental Variables in Models with Multiple Outcomes: The General Unordered Case
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:151-174
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 151-174
+File-URL: http://www.jstor.org/stable/27917243
+File-Format: text/html
+Abstract: This paper develops the method of local instrumental variables for models with multiple, unordered treatments when treatment choice is determined by a nonparametric version of the multinomial choice model. Responses to interventions are permitted to be heterogeneous in a general way and agents are allowed to select a treatment (e.g. participate in a program) with at least partial knowledge of the idiosyncratic response to the treatments. We define treatment effects in a general model with multiple treatments as differences in counterfactual outcomes that would have been observed if the agent faced different choice sets. We show how versions of local instrumental variables can identify the corresponding treatment parameters. Direct application of local instrumental variables identifies the marginal treatment effect of one option versus the next best alternative without requiring knowledge of any structural parameters from the choice equation or any large support assumptions. Using local instrumental variables to identify other treatment parameters requires either large support assumptions or knowledge of the latent index function of the multinomial choice model.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alberto Abadie
+Author-Name: Guido W. Imbens
+Title: Estimation of the Conditional Variance in Paired Experiments
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:175-187
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 175-187
+File-URL: http://www.jstor.org/stable/27917244
+File-Format: text/html
+Abstract: In paired randomized experiments units are grouped in pairs, often based on covariate information, with random assignment within the pairs. Average treatment effects are then estimated by averaging the within-pair differences in outcomes. Typically the variance of the average treatment effect estimator is estimated using the sample variance of the within-pair differences. However, conditional on the covariates the variance of the average treatment effect estimator may be substantially smaller. Here we propose a simple way of estimating the conditional variance of the average treatment effect estimator by forming pairs-of-pairs with similar covariate values and estimating the variances within these pairs-of-pairs. Even though these within-pairs-of-pairs variance estimators are not consistent, their average is consistent for the conditional variance of the average treatment effect estimator and leads to asymptotically valid confidence intervals.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jose  C. Galdo
+Author-Name: Jeffrey Smith
+Author-Name: Dan Black
+Title: Bandwidth Selection and the Estimation of  Treatment Effects with Unbalanced Data
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:189-216
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 189-216
+File-URL: http://www.jstor.org/stable/27917245
+File-Format: text/html
+Abstract: This paper addresses the selection of smoothing parameters for estimating the average treatment effect on the treated using matching methods. Because precise estimation of the expected counterfactual is particularly important in regions containing the mass of the treated units, we define and implement weighted cross-validation approaches that improve over conventional methods by considering the location of the treated units in the selection of the smoothing parameters. We also implement a locally varying bandwidth method that uses larger bandwidths in areas where the mass of the treated units is located. A Monte Carlo study compares our proposed methods to the conventional unweighted method and to a related method inspired by BERGEMANN et al. [2005]. The Monte Carlo analysis indicates efficiency gains from all methods that take account of the location of the treated units. We also apply all five methods to bandwidth selection in the context of the data from LALONDE'S [1986] study of the performance of non-experimental estimators using the experimental data from the National Supported Work (NSW) Demonstration program as a benchmark. Overall, both the Monte Carlo analysis and the empirical application show feasible precision gains for the weighted cross-validation and the locally varying bandwidth approaches.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Michael Lechner
+Title: A Note on the Common Support Problem in Applied Evaluation Studies
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:217-235
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 217-235
+File-URL: http://www.jstor.org/stable/27917246
+File-Format: text/html
+Abstract: This paper advocates the use of a nonparametric bounds analysis to check the robustness of the results of applied evaluation studies to the problem of a lack of common support. The typical responses by researchers of either ignoring it, or obtaining estimates only for the subpopulation within the common support, can both be misleading: Ignoring the problem may result in biases because the comparison group may not be comparable. Deleting observations at best yields an estimator that is consistent for the common support only. When treatment effects differ inside and outside the common support this estimator is inconsistent for the parameter of interest. Furthermore, useful information is ignored, because, for example, the response of the treated to the treatment can be estimated even outside the common support. This information can be used to derive bounds with widths depending on the configuration of the data. The application to an evaluation study of Swiss active labour market policies shows that the relevance of the bounds for changing the interpretation of the results depends very much on the particular data configuration.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Robert Moffitt
+Title: Estimating Marginal Treatment Effects in Heterogeneous Populations
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:239-261
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 239-261
+File-URL: http://www.jstor.org/stable/27917247
+File-Format: text/html
+Abstract: This paper proposes a nonparametric method of estimating marginal treatment effects in heterogeneous populations. Building upon an insight of Heckman and Vytlacil, the conventional treatment effects model with heterogeneous effects is shown to imply that outcomes are a nonlinear function of participation probabilities. The degree of this nonlinearity, and hence the shape of the marginal response curve, can be estimated with series methods such as power series or splines. An illustration is provided for the returns to higher education in the U.K, indicating that marginal returns to higher education fall as the proportion of the population with higher education rises, thus providing evidence of heterogeneity in returns.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Petra E. Todd
+Author-Name: Kenneth I. Wolpin
+Title: Ex Ante Evaluation of Social Programs
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:263-291
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 263-291
+File-URL: http://www.jstor.org/stable/27917248
+File-Format: text/html
+Abstract: This paper discusses methods for evaluating the impacts of social programs prior to their implementation. Ex ante evaluation is useful for designing programs that achieve some optimality criteria, such as maximizing impact for a given cost. This paper illustrates the use of behavioral models in predicting the impacts of hypothetical programs in a way that is not functional form dependent. The programs considered are programs that operate by affecting the budget constraint, such as wage subsidy programs, conditional cash transfer programs, and income support programs. In some cases, the behavioral model justifies a completely nonparametric estimation strategy, even when there is no direct variation in the policy instrument. In other cases, stronger assumptions are required to evaluate a program ex ante. We illustrate the application of ex ante evaluation methods using data from the PROGRESA school subsidy randomized experiment in Mexico. We assess the effectiveness of the ex ante prediction method by comparing predictions of program impacts to the impacts measured under the randomized experiment. The subsamples pertain to girls and boys aged 12-15. For the girls, the predicted impacts are fairly similar to the actual impacts, both in magnitude and in replicating the age patterns, with larger impacts observed at higher ages. For boys, the predicted impacts tend to overstate the actual impacts. The ex-ante evaluation method is also used to predict the effects of counterfactual programs that include changes to the subsidy schedule and an unconditional income transfer.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bernard Fortin
+Author-Name: Nicolas Jacquemet
+Author-Name: Bruce Shearer
+Title: Policy Analysis in Health-Services Market: Accounting for Quality and Quantity
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:293-319
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 293-319
+File-URL: http://www.jstor.org/stable/27917249
+File-Format: text/html
+Abstract: We provide a theoretical and empirical framework for evaluating the effects of policy reforms on physician labor supply. We argue that any policy evaluation must account for both the quality and the quantity of services provided. The introduction of quality into the analysis has implications for both the theoretical and empirical analysis of labor supply, and consequently policy evaluation. In particular, endogenous quality choices introduce non-linearities into the budget constraint since the marginal return to an hour of work depends on the quality of services provided. We illustrate by considering a particular example: the recent reform in compensation contracts for specialist physicians in the province of Quebec (Canada). Prior to 1999, most Quebec specialist physicians were paid fee-for-service contracts; they received a piece rate for each clinical service provided. In 1999, the government introduced a mixed remuneration system, under which physicians received a base (half-daily or daily) wage, independent of services provided, and a reduced fee-for-service. Moreover, the government allowed physicians to choose their contract. We derive theoretical results for the effect of the reform on the quantity and quality of services supplied by analyzing "local" prices and virtual income. We propose discretizing the choice set as an empirical approach to policy evaluation in the presence of non-linear budget constraints.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Bernd Fitzenberger
+Author-Name: Aderonke Osikominu
+Author-Name: Robert Völter
+Title: Get Training or Wait? Long-Run Employment Effects of Training Programs for the Unemployed in West Germany
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:321-355
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 321-355
+File-URL: http://www.jstor.org/stable/27917250
+File-Format: text/html
+Abstract: Long-term public sector sponsored training programs often show little or negative short-run employment effects and often it is not possible to assess whether positive long-run effects exist. Based on unique administrative data, this paper estimates the long-run differential employment effects of three different types of training programs in West Germany. We use inflows into unemployment for the years 1986/87 and 1993/94 and apply local linear matching based on the estimated propensity score to estimate the effects of training programs starting during quarters 1 to 2, 3 to 4, and 5 to 8 of unemployment. The results show a negative lock-in effect for the period right after the beginning of the programs and significantly positive treatment effects on employment rates in the medium and long run. The differential effects of the three programs compared to one another are mainly driven by differences in the length of the lock-in periods.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Thierry Kamionka
+Author-Name: Guy Lacroix
+Title: Assessing the External Validity of an Experimental Wage Subsidy
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:357-384
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 357-384
+File-URL: http://www.jstor.org/stable/27917251
+File-Format: text/html
+Abstract: In Canada, a policy aiming at helping single parents on social assistance become self-reliant was implemented on an experimental basis. The Self-Sufficiency Entry Effects Demonstration randomly selected a sample of 4,134 single parents who had applied for welfare between January 1994 and March 1995. It turned out only 3,315 took part in the experiment despite a 50% chance of receiving a generous, time-limited, earnings supplement conditional on finding a full-time job and leaving income assistance within a year. The purpose of this paper is to determine whether a non-response rate of 20% is likely to harm the external validity of the experiment. We compare the estimated impact of the program using experimental data only to that obtained using additional data on individuals not taking part in the experiment. We find strong evidence of non-response bias in the data. When we correct for the bias, we find that estimates that rely on experimental data only significantly underestimate the true impact of the program.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Annette Bergemann
+Author-Name: Gerard J. Van Den Berg
+Title: Active Labor Market Policy Effects for Women in Europe - A Survey
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:385-408
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 385-408
+File-URL: http://www.jstor.org/stable/27917252
+File-Format: text/html
+Abstract: We survey the recent literature on the effects of active labor market policies on individual labor market outcomes like employment and income, for adult female individuals without work in European countries. We consider skill-training programs, monitoring and sanctions, job search assistance, and employment subsidies. The results are remarkably uniform across studies. We relate the results to the relevant level of female labor force participation.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Stacey H. Chen
+Title: Estimating Effective Subsidy Rates of Student Aid Programs
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:409-425
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 409-425
+File-URL: http://www.jstor.org/stable/27917253
+File-Format: text/html
+Abstract: Every year millions of high school students and their parents in the US are asked to fill out complicated financial aid application forms. However, few studies have estimated the responsiveness of government financial aid schemes to changes in financial needs of the students. This paper identifies the effective subsidy rate (ESR) of student aid, as defined by the coefficient of financial needs in the regression of financial aid. The ESR measures the proportion of subsidy of student aid under the assumption that all students who enroll in college apply for financial aid. Problems of self-selected applications are considerable because more than one-third of financial aid applicants are ineligible for any form of financial aid; and because about 10 percent of financially needy students do not apply. I cope with endogenous applications by estimating a Tobit-with-Selection model using maximum likelihood estimation methods. The results show that conventional OLS estimates considerably understate the ESR because a large portion of applicants are from high-income families with no financial needs and are ineligible for any form of aid. My finding suggests that it is important to include endogenous applications for financial aid in evaluations of student aid programs.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christian Belzil
+Title: Testing the Specification of the Mincer Wage Equation
+Handle: RePEc:adr:anecst:y:2008:i:91-92:p:427-451
+Journal: Annals Of Economics and Statistics
+Year: 2008
+Issue: 91-92
+Pages: 427-451
+File-URL: http://www.jstor.org/stable/27917254
+File-Format: text/html
+Abstract: I perform the joint estimation of a reduced-form dynamic model of the transition from one grade level to the next, and a Mincer wage equation, using panel data taken from the NLSY. A very high degree of flexibility is achieved by approximating the distributions of idiosyncractic grade transition shocks and wage shocks with high dimensional normal mixtures. The model rejects all simplifying assumptions common in the empirical literature. In particular, the log wage regression is highly convex, even after conditioning on unobserved and observed skills. Skill heterogeneity is also found to be over-estimated when non-linearity is ignored. After conditioning on skill heterogeneity, I also find evidence of nonseparability between the effect of schooling and experience (schooling has a positive effect on wage growth). Finally, the variance of the idiosyncratic wage shock is reduced by obtaining higher education.
+

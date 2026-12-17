@@ -1,0 +1,131 @@
+Template-Type: ReDIF-Article 1.0
+Author-Name: Stefania Albanesi
+Author-Name: Barbara Rindi
+Title: The Quality of the Italian Treasury Bond Market, Asymmetric Information and Transaction Costs
+Handle: RePEc:adr:anecst:y:2000:i:60:p:1-19
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 1-19
+File-URL: http://www.jstor.org/stable/20076253
+File-Format: text/html
+Abstract: This paper analyzes the microstructure of the Italian secondary bond market and of the effects of the 1994 reform and of the introduction of anonymity in 1997. Based on a microstructure model of price formation, we evaluate the relevance of asymmetric information and other microstructure effects, by estimating the VAR representation of the model. We find that market quality improves over time, which we interpret as resulting from the 1994 reform. This is captured both by decreased first order return autocorrelation and by improvement of our market quality indicators. The introduction of anonymity substantially reduces order fragmentation by investors trying to avoid free-riding by less sophisticated traders. No significant evidence of asymmetric information is found.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Kyung-Ha Cho
+Author-Name: Nicole El Karoui
+Title: Insider Trading and Nonlinear Equilibria: Single Auction Case
+Handle: RePEc:adr:anecst:y:2000:i:60:p:21-41
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 21-41
+File-URL: http://www.jstor.org/stable/20076254
+File-Format: text/html
+Abstract: A nonlinear version of the Kyle [1985] model is studied. If linear structure might work for small orders, it would hardly be the case for large orders. No restriction is made neither on the form of equilibrium nor on the probability distribution of the ex-ante asset value. Equilibrium is characterized as a fixed point of an operator, which depends only on the distribution of the asset value; that is, the equilibrium is fully determined by the probability distribution of the asset value. A necessary and sufficient condition for the existence of the equilibrium is established. Furthermore, some explicit examples of equilibria are explored. In the simple case of Bernoulli distribution (just good news and bad news), it is shown that there is a unique equilibrium in which the price is strongly nonlinear and has plausible empirical counterparts. The problem is more complex if the ex-ante asset value is a continuous random variable. In this case, we restrict ourselves to a class of equilibria in which the price can be obtained explicitly. The existence of a unique equilibrium is then characterized in this class, and this provides Kyle's linear equilibrium as an example. The paper moves to the question on how risk aversion affects the equilibrium. Specifically, we assume that the insider has negative exponential utility, and prove that there exists a unique linear equilibrium, in which both quality of the signal and the initial position play important role. It is not surprising that the price pressure is lower than that in the risk neutral case. As far as the insider's strategy is concerned, insiders taking long-position (such as corporate insiders) want more to sell when the asset price is to go downwards than to buy when the price is to go upwards, and in this case, the price becomes higher than the risk averse price as long as the aggregated market order is smaller than some sufficiently large number. Naturally, the risk averse equilibrium converges uniformly to the risk neutral equilibrium as the risk aversion rate tends to zero.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Christophe Bisière
+Author-Name: Thierry Kamionka
+Title: Timing of Orders, Order Aggressiveness and the Order Book at the Paris Bourse
+Handle: RePEc:adr:anecst:y:2000:i:60:p:43-72
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 43-72
+File-URL: http://www.jstor.org/stable/20076255
+File-Format: text/html
+Abstract: We offer a statistical model of the order flow and estimate it using high frequency data from the Paris Bourse. Our model jointly explains the duration between two consecutive orders and the relative aggressiveness of the orders, depending upon the past ordes and the state of the book. Our results offer evidence of information and liquidity effects, as put forward by market microstructure theories.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Marianne Demarchi
+Author-Name: Thierry Foucault
+Title: Equity Trading Systems in Europe: A Survey of Recent Changes
+Handle: RePEc:adr:anecst:y:2000:i:60:p:73-115
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 73-115
+File-URL: http://www.jstor.org/stable/20076256
+File-Format: text/html
+Abstract: This paper provides a survey of recent changes in the market microstructure of the five largest European Stock Exchanges. We first provide a brief statistical overview of European equity markets. Then, we discuss how the introduction of the Investment Services Directive and the development of institutional trading have prompted European Stock Exchanges to modify their trading systems since 1994. We show that these exchanges have converged to a similar market organization. In this organization, trading takes place in an order-driven market but trading rules can vary according to the type of securities. We also describe the remaining differences between the trading systems, in particular with respect to the consolidation of the order flow and transparency.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Luc Bauwens
+Author-Name: Pierre Giot
+Title: The Logarithmic ACD Model: An Application to the Bid-Ask Quote Process of Three NYSE Stocks
+Handle: RePEc:adr:anecst:y:2000:i:60:p:117-149
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 117-149
+File-URL: http://www.jstor.org/stable/20076257
+File-Format: text/html
+Abstract: This paper introduces the logarithmic autoregressive conditional duration (Log-ACD) model and compares it with the ACD model of Engle and Russell [1998]. The logarithmic version allows to introduce in the model additional variables without sign restrictions on their coefficients. We apply the Log-ACD model to price durations relative to the bid-ask quote process of three securities listed on the New York Stock Exchange, and we investigate the influence of some characteristics of the trade process (trading intensity, average volume per trade and average spread) on the bid-ask quote process.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Alexandros Benos
+Author-Name: Michael Rockinger
+Title: Market Response to Earnings Announcements and Interim Reports: An Analysis of SBF120 Companies
+Handle: RePEc:adr:anecst:y:2000:i:60:p:151-175
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 151-175
+File-URL: http://www.jstor.org/stable/20076258
+File-Format: text/html
+Abstract: Starting in 1995, we follow for three years the 120 most important companies listed on the paris Bourse and examine the link between stock trading characteristics and different measures of earnings' surprises during annual and semi-annual public disclosures. After a short discussion of market organization and the regulation of financial disclosure in France, we assess intraday data to find analysts are overly optimistic of EPS and small companies are less analyzed than large ones. Studying further the evolution of portfolios sorted according to various unexpected earnings' criteria we find that, in some cases, there is a small pre-announcement drift. The study further reveals that there is a strong negative drift in prices before a negative EPS announcement and bad news agitate markets more than good news. More importantly, we find the market responds to a hierarchy of announcement surprises: a positive EPS is not enough to make investors bullish if it is decreasing. Even an increasing EPS is not engough if analysts' expectations are not met. Finally, prices adjust very quickly to public information but there is an imbalance between volume and trading intensity for the time necessary to settle back to their normal levels. This suggests institutional investors follow news more closely than small investors.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Pascal Alphonse
+Title: Efficient Price Discovery in Stock Index Cash and Futures Markets
+Handle: RePEc:adr:anecst:y:2000:i:60:p:177-188
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 177-188
+File-URL: http://www.jstor.org/stable/20076259
+File-Format: text/html
+Abstract: This study is concerned with the aggregation of information in the French stock index cash and futures markets. The results indicate that deviations from the equilibrium relationship linking cash and futures prices originate mainly from information arrivals in the futures market and that at least 95 of the price discovery is achieved in this market. Finally, the results appear relatively independent of the particular choice of price measurement, transaction prices versus quotes.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Eric Ghysels
+Author-Name: Christian Gouriéroux
+Author-Name: Joann Jasiak
+Title: Causality between Returns and Traded Volumes
+Handle: RePEc:adr:anecst:y:2000:i:60:p:189-206
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 189-206
+File-URL: http://www.jstor.org/stable/20076260
+File-Format: text/html
+Abstract: This paper examines causality between the series of returns and transaction volumes in high frequency data. The dynamics of both series is restricted to transitions between a finite number of states. Depending on the state selection criteria, this approach approximates the dynamics of varying market regimes, or in a broader sense reflects the time varying heterogeneity of traders behavior. Our analysis is based on returns and volumes represented by chains with constant or time varying transition probabilities. The univariate return series is examined to identify varying market regimes and determine the impact of state specification on temporal dependence. In the bivariate framework we investigate co-movements between volumes and transaction prices, and propose tests for Granger causality. The trade size threshold yielding a dichotomous process featuring maximum volume-price causality is proposed as a volume classification criterion. We apply our methods to the Alcatel stock data recorded in real and calendar time, and discuss implications of the sampling frequency.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Serge Darolles
+Author-Name: Christian Gouriéroux
+Author-Name: Gaëlle Le Fol
+Title: Intraday Transaction Price Dynamics
+Handle: RePEc:adr:anecst:y:2000:i:60:p:207-238
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 207-238
+File-URL: http://www.jstor.org/stable/20076261
+File-Format: text/html
+Abstract: High frequency transaction prices exhibit two major characteristics: they are discrete in level and only exist at random transaction dates. In this paper, we seek to model transaction price dynamics, taking into account these two features. We specify the transaction price process as a Markov Chain with random transaction dates, and discuss various tools for dynamic analysis like the canonical decomposition, the scale and speed measures. The approach is applied to high frequency data on the stock Elf-Aquitaine traded on the Paris Bourse.
+
+Template-Type: ReDIF-Article 1.0
+Author-Name: Jon Danielsson
+Author-Name: Casper G. De Vries
+Title: Value-at-Risk and Extreme Returns
+Handle: RePEc:adr:anecst:y:2000:i:60:p:239-270
+Journal: Annals Of Economics and Statistics
+Year: 2000
+Issue: 60
+Pages: 239-270
+File-URL: http://www.jstor.org/stable/20076262
+File-Format: text/html
+Abstract: We propose a semi-parametric method for unconditional Value-at-Risk (VaR) evaluation. The largest risks are modelled parametrically, while smaller risks are captured by the non-parametric empirical distribution function. A comparison of methods on a portfolio of stock and option returns reveals that at the 5% level the RiskMetrics analysis is best, but for predictions of low probability worst outcomes, it strongly underpredicts the VaR while the semi-parametric method is the most accurate.
+
